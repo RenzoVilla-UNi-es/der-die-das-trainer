@@ -61,6 +61,16 @@ test('práctica repite una vez la tarjeta fallada sin cambiar el progreso; tecla
  await expect(page.getByRole('heading',{name:'Un paso más, hecho.'})).toBeVisible();await expect(page.locator('.summary-grid')).toContainText('0');
  const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('ddd-trainer-v1')).state);expect(saved.cards['plural:tisch'].box).toBe(1);expect(saved.errors['plural:tisch'].plural.active).toBe(true);
 });
+test('plural dominado se escribe; inicio y camino muestran repasos y dominio',async({page})=>{
+ const state=initialState();state.cards['plural:tisch']={box:3,due:0,correct:2,total:2};state.errors['plural:tisch']={plural:{active:true,count:1,label:'Tisch',stage:'p1'}};
+ await page.addInitScript(state=>{if(!localStorage.getItem('ddd-test-seeded')){localStorage.setItem('ddd-trainer-v1',JSON.stringify({state,words:[]}));localStorage.setItem('ddd-test-seeded','true');}},state);await boot(page);
+ await expect(page.locator('.due-line')).toHaveText('1 repasos pendientes hoy');await expect(page.locator('.week .day')).toHaveCount(7);
+ await page.goto('/#path');await expect(page.locator('.mastery-line').first()).toContainText('1 vistas · 1 dominadas');
+ await page.goto('/#errors');await page.locator('#error-filter').selectOption('plural');await page.locator('[data-action="review-errors"]').click();
+ await expect(page.locator('#answer-input')).toBeFocused();await page.locator('#answer-input').fill('die Tische');await page.keyboard.press('Enter');
+ await expect(page.locator('.feedback')).toContainText('¡Bien!');
+ const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('ddd-trainer-v1')).state);expect(saved.cards['plural:tisch'].box).toBe(4);
+});
 test('tres pasos, pistas, errores separados y persistencia',async({page})=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));await boot(page);
  await page.locator('[data-action="nouns"]').click();await page.getByRole('button',{name:'Prefiero escribir',exact:true}).click();
