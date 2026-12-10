@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 import {readFile} from 'node:fs/promises';
-import {initialState,matches,updateLeitner,parseClassList} from '../js/core.js';
+import {initialState,matches,updateLeitner,parseClassList,currentStreak,reviewOrder,dayKey} from '../js/core.js';
 const catalog=JSON.parse(await readFile('data/catalog.json','utf8'));
 const nouns=(await Promise.all(catalog.nounFiles.map(async f=>JSON.parse(await readFile(f,'utf8'))))).flat();
 const lessons=await Promise.all(catalog.lessonFiles.map(async f=>JSON.parse(await readFile(f,'utf8'))));
@@ -42,6 +42,24 @@ test('reglas de respuesta y Leitner',()=>{
  expect(matches(' TISCH ',['Tisch'])).toBe(true);expect(matches('Tur',['Tür'])).toBe(false);expect(matches('sie',['Sie'],true)).toBe(false);
  expect(updateLeitner({box:4,correct:4,total:4},true,0)).toEqual({box:5,due:1209600000,correct:5,total:5});expect(updateLeitner({box:5},false,0).box).toBe(1);
  expect(parseClassList('der Tisch, die Tische, mesa',x=>x)[0].pluralForms).toEqual(['Tische']);
+});
+test('racha caducada y repasos vencidos antes que tarjetas nuevas',()=>{
+ const now=new Date(2026,11,10,12),state={streak:5,lastDay:dayKey(new Date(2026,11,9))};expect(currentStreak(state,now)).toBe(5);expect(currentStreak({streak:5,lastDay:'2026-12-01'},now)).toBe(0);
+ const pool=['nueva1','nueva2','vencida','pronto','antigua'].map(key=>({key})),cards={vencida:{due:900},antigua:{due:100},pronto:{due:5000}};
+ expect(reviewOrder(pool,cards,1000).map(u=>u.key).filter(k=>!k.startsWith('nueva'))).toEqual(['antigua','vencida','pronto']);
+ expect(reviewOrder(pool,cards,1000).slice(2,4).map(u=>u.key).sort()).toEqual(['nueva1','nueva2']);
+});
+test('práctica repite una vez la tarjeta fallada sin cambiar el progreso; teclado y enlace de salto',async({page})=>{
+ const state=initialState();state.errors['plural:tisch']={plural:{active:true,count:1,label:'Tisch',stage:'p1'}};
+ await page.addInitScript(state=>{if(!localStorage.getItem('ddd-test-seeded')){localStorage.setItem('ddd-trainer-v1',JSON.stringify({state,words:[]}));localStorage.setItem('ddd-test-seeded','true');}},state);await boot(page);
+ await page.goto('/#errors');await page.locator('#error-filter').selectOption('plural');await page.locator('[data-action="review-errors"]').click();
+ await page.locator('.skip').focus();await page.keyboard.press('Enter');await expect(page.locator('.study-card h2')).toContainText('Tisch');
+ await answerCurrent(page,true);await page.locator('#main').focus();await page.keyboard.press('Enter');
+ await expect(page.locator('.notice')).toContainText('Otra vez');await expect(page.locator('.study-card h2')).toContainText('Tisch');
+ const options=await page.locator('.options [data-action]').allTextContents();await page.keyboard.press(String(options.indexOf('Tische')+1));
+ await expect(page.locator('.feedback')).toContainText('¡Bien!');await page.keyboard.press('Enter');
+ await expect(page.getByRole('heading',{name:'Un paso más, hecho.'})).toBeVisible();await expect(page.locator('.summary-grid')).toContainText('0');
+ const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('ddd-trainer-v1')).state);expect(saved.cards['plural:tisch'].box).toBe(1);expect(saved.errors['plural:tisch'].plural.active).toBe(true);
 });
 test('tres pasos, pistas, errores separados y persistencia',async({page})=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));await boot(page);

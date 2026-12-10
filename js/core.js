@@ -10,6 +10,8 @@ export function dayKey(date=new Date()){return `${date.getFullYear()}-${String(d
 export function initialState(){return {version:1,cards:{},errors:{},exams:{},stats:{der:{correct:0,total:0},das:{correct:0,total:0},die:{correct:0,total:0}},days:{},settings:{voice:true,effects:true,speed:.8},streak:0,lastDay:null};}
 export function updateLeitner(previous,correct,now=Date.now(),known=false){const box=correct||known?Math.min(5,(previous?.box||1)+1):1;return {box,due:now+(correct||known?INTERVALS[box-1]:120000),correct:(previous?.correct||0)+(correct?1:0),total:(previous?.total||0)+(known?0:1)};}
 export function unlocked(stageIndex,stages,state){return stageIndex===0||Boolean(state.exams[stages[stageIndex-1].id]?.passed);}
+export function currentStreak(state,date=new Date()){const yesterday=new Date(date);yesterday.setDate(yesterday.getDate()-1);return [dayKey(date),dayKey(yesterday)].includes(state.lastDay)?state.streak:0;}
+export function reviewOrder(pool,cards,now=Date.now()){const seen=pool.filter(u=>cards[u.key]),fresh=pool.filter(u=>!cards[u.key]);const due=shuffle(seen.filter(u=>cards[u.key].due<=now)).sort((a,b)=>cards[a.key].due-cards[b.key].due),later=shuffle(seen.filter(u=>cards[u.key].due>now)).sort((a,b)=>cards[a.key].due-cards[b.key].due);return [...due,...shuffle(fresh),...later];}
 export function recordDay(state){const today=dayKey();if(state.lastDay!==today){const yesterday=new Date();yesterday.setDate(yesterday.getDate()-1);state.streak=state.lastDay===dayKey(yesterday)?state.streak+1:1;state.lastDay=today;}state.days[today]=(state.days[today]||0)+1;}
 export function validateCustom(words){
  if(!Array.isArray(words)||words.length>2000)throw Error('format');
