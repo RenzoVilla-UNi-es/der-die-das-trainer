@@ -8,7 +8,7 @@ export function matches(input,answers,caseSensitive=false){
 export function shuffle(items){return [...items].map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);}
 export function dayKey(date=new Date()){return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;}
 export function initialState(){return {version:1,cards:{},errors:{},exams:{},stats:{der:{correct:0,total:0},das:{correct:0,total:0},die:{correct:0,total:0}},days:{},settings:{voice:true,effects:true,speed:.8},streak:0,lastDay:null};}
-export function updateLeitner(previous,correct,now=Date.now(),known=false){const box=correct||known?Math.min(5,(previous?.box||0)+1):1;return {box,due:now+(correct||known?INTERVALS[box-1]:120000),correct:(previous?.correct||0)+(correct?1:0),total:(previous?.total||0)+(known?0:1)};}
+export function updateLeitner(previous,correct,now=Date.now(),known=false){const box=correct||known?Math.min(5,(previous?.box||1)+1):1;return {box,due:now+(correct||known?INTERVALS[box-1]:120000),correct:(previous?.correct||0)+(correct?1:0),total:(previous?.total||0)+(known?0:1)};}
 export function unlocked(stageIndex,stages,state){return stageIndex===0||Boolean(state.exams[stages[stageIndex-1].id]?.passed);}
 export function recordDay(state){const today=dayKey();if(state.lastDay!==today){const yesterday=new Date();yesterday.setDate(yesterday.getDate()-1);state.streak=state.lastDay===dayKey(yesterday)?state.streak+1:1;state.lastDay=today;}state.days[today]=(state.days[today]||0)+1;}
 export function validateCustom(words){
@@ -21,5 +21,5 @@ export function validateCustom(words){
  });
 }
 export function parseClassList(text,t){
- return text.split(/\r?\n/).filter(x=>x.trim()).map((line,i)=>{const m=line.trim().match(/^(der|das|die)\s+([^,]+),\s*(?:die\s+)?([^,]+),\s*(.+)$/u);if(!m)throw Error(t('pasteError',{line:i+1}));return {word:m[2].trim(),articles:[m[1]],pluralForms:m[3].trim()==='—'?[]:m[3].trim().split('/').map(s=>s.trim().replace(/^die\s+/,'')),singularOnly:m[3].trim()==='—',translation:m[4].trim(),example:t('personalExample',{word:m[2].trim()}),rule:t('personalRule'),lesson:'personal'};});
+ return text.split(/\r?\n/).filter(x=>x.trim()).map((line,i)=>{const m=line.trim().match(/^(der|das|die)\s+([^,]+),\s*(?:die\s+)?([^,]+),\s*(.+)$/u);if(!m){const error=Error(t('pasteError',{line:i+1}));error.name='ClassListError';throw error;}return {word:m[2].trim(),articles:[m[1]],pluralForms:m[3].trim()==='—'?[]:m[3].trim().split('/').map(s=>s.trim().replace(/^die\s+/,'')),singularOnly:m[3].trim()==='—',translation:m[4].trim(),example:t('personalExample',{word:m[2].trim()}),rule:t('personalRule'),lesson:'personal'};});
 }

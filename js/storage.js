@@ -1,12 +1,12 @@
 import {initialState} from './core.js';
 const KEY='ddd-trainer-v1';
 let memory={state:initialState(),words:[]};
-export function read(){try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved?.state?.version===1&&Array.isArray(saved.words)){memory={state:{...initialState(),...saved.state,settings:{...initialState().settings,...saved.state.settings}},words:saved.words};}}catch{}return memory;}
+export function read(){try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(validBackupState(saved?.state)&&Array.isArray(saved.words)){memory={state:{...initialState(),...saved.state,settings:{...initialState().settings,...saved.state.settings}},words:saved.words};}}catch{}return memory;}
 export function save(state,words){memory={state,words};try{localStorage.setItem(KEY,JSON.stringify(memory));return true;}catch{return false;}}
 export function validBackupState(s){
  const map=x=>x&&typeof x==='object'&&!Array.isArray(x);
  if(!s||s.version!==1||!['cards','errors','exams','stats','days'].every(k=>map(s[k]))||!map(s.settings))return false;
- if(!Object.values(s.cards).every(v=>map(v)&&Number.isInteger(v.box)&&v.box>=1&&v.box<=5&&Number.isFinite(v.due)))return false;
+ if(!Object.values(s.cards).every(v=>map(v)&&Number.isInteger(v.box)&&v.box>=1&&v.box<=5&&Number.isFinite(v.due)&&Number.isFinite(v.correct)&&Number.isFinite(v.total)&&v.total>=v.correct&&v.correct>=0))return false;
  if(!Object.values(s.errors).every(v=>map(v)&&Object.values(v).every(e=>map(e)&&typeof e.active==='boolean'&&Number.isFinite(e.count))))return false;
  if(!Object.values(s.exams).every(v=>map(v)&&typeof v.passed==='boolean'&&Number.isFinite(v.score)))return false;
  return ['der','das','die'].every(a=>map(s.stats[a])&&Number.isFinite(s.stats[a].total)&&Number.isFinite(s.stats[a].correct))&&Object.values(s.days).every(n=>Number.isFinite(n)&&n>=0)&&Number.isFinite(s.streak)&&[.7,.8,.85,1].includes(s.settings.speed)&&typeof s.settings.voice==='boolean'&&typeof s.settings.effects==='boolean';
