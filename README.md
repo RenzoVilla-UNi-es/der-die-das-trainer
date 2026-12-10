@@ -2,12 +2,20 @@
 
 Entrenador personal A1 para sesiones de cinco minutos. HTML, CSS y JavaScript puro: sin framework, backend, cuenta ni compilación. Contenido propio sobre los temas de clase, sin copiar Pluspunkt Deutsch de Cornelsen.
 
+## En la web
+
+**https://renzovilla-uni-es.github.io/der-die-das-trainer/**
+
+Publicada con GitHub Pages desde la rama main (carpeta raíz, con `.nojekyll`). Cada `git push` a main la actualiza en uno o dos minutos; recuerda subir VERSION en sw.js para que el teléfono descargue los cambios. En el móvil: abre la URL, espera a «Lista sin conexión» y añádela a la pantalla de inicio.
+
+GitHub Pages no lee `_headers` (es de Cloudflare); la política de seguridad va también en una etiqueta meta de index.html.
+
 ## Probar en este ordenador
 
 Necesitas Node.js 22 o posterior. En PowerShell:
 
 ```powershell
-cd C:\Users\rober\Documents\Aleman.Renzo
+cd ruta\a\der-die-das-trainer
 node scripts/serve.mjs
 ```
 
