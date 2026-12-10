@@ -16,7 +16,7 @@ data/catalog.json es la lista que cargan la app y el service worker. Mantén sch
 - `data/sources.json`: evidencia breve: URL, fecha, formas contrastadas y estado real. No páginas completas.
 - `i18n.json`: interfaz; los enunciados y explicaciones del contenido van en su lección.
 
-Para otro idioma añade un objeto raíz en i18n.json, por ejemplo en, ru o uk, con las mismas claves que es. El selector de Ajustes aparece automáticamente cuando hay más de un idioma. También admite `?lang=en`; las claves no traducidas usan español como respaldo. Esto traduce la interfaz: las explicaciones siguen en español hasta crear sus variantes de contenido.
+La app es solo alemán-español: la interfaz está en i18n.json → es y las explicaciones van en español dentro de cada lección.
 
 Stages válidos iniciales: p1, p2, p3a, p3b, p3c, p3d, p3e, p3f y p4. Una lección nueva participa automáticamente en práctica, repaso y examen de su stage. Puedes añadir una fase al final de stages con id, title y description; necesita al menos diez tarjetas y se abre al aprobar la anterior. No reordenes ni reutilices ids antiguos: el progreso depende de ellos.
 

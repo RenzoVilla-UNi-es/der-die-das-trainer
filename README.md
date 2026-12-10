@@ -27,7 +27,7 @@ El servidor también escucha en la red local. HTTP por LAN sirve para ver el dis
 - Inicio con repasos pendientes de hoy y actividad de los últimos 7 días. Camino con tarjetas vistas y dominadas (caja 3 o más) por fase. Los plurales dominados se piden por escrito en la práctica; en examen siguen siendo de opción.
 - Progreso, meta de 15 tarjetas y racha por día local en localStorage (la racha vuelve a 0 si pasa un día sin practicar); errores de nombre, artículo, plural, verbo y frase. Resumen con aciertos, errores, reglas y hasta cinco cosas para repasar.
 - Palabras propias opcionales, pegar listas, fotos en IndexedDB e importación/exportación JSON. La copia completa incluye progreso y fotos. Exporta antes de borrar datos o cambiar de dispositivo/dominio.
-- Modo oscuro automático según el sistema. Con teclado: 1–9 eligen opción o palabra, Enter comprueba o sigue, Retroceso quita la última palabra.
+- Solo alemán y español. Colores y formas fijos por artículo (▲ der azul, ■ das verde, ● die rojo, ◆ plural) en toda la app. Modo oscuro automático según el sistema. Con teclado: 1–9 eligen opción o palabra, Enter comprueba o sigue, Retroceso quita la última palabra.
 - Al publicar una versión nueva, la app avisa con un botón «Actualizar» (fuera de las sesiones).
 - Sin analítica ni recursos de terceros. La síntesis de voz es del sistema y su implementación puede utilizar servicios de voz del dispositivo.
 

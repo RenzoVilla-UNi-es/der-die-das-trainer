@@ -12,7 +12,7 @@ async function seed(page,stage='p1'){
  const state=initialState();let previous=true;for(const s of catalog.stages){if(s.id===stage)previous=false;if(previous)state.exams[s.id]={passed:true,score:8};}
  await page.addInitScript(saved=>{if(!localStorage.getItem('ddd-test-seeded')){localStorage.setItem('ddd-trainer-v1',JSON.stringify({state:saved,words:[]}));localStorage.setItem('ddd-test-seeded','true');}},state);
 }
-async function boot(page){await page.goto('/');await expect(page.getByRole('heading',{name:'Cinco minutos. Un paso más.'})).toBeVisible();}
+async function boot(page){await page.goto('/');await expect(page.locator('.hero .lockup')).toBeVisible();}
 async function answerCurrent(page,wrong=false){
  // Cada tarjeta tiene su id en el progreso, pero el enunciado o imagen resuelve qué datos usar.
  const image=page.locator('[data-photo]');

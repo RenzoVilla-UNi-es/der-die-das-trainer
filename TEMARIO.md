@@ -31,4 +31,4 @@ Los 115 sustantivos están en data/nouns/: casa.json, aula.json, trabajo.json, c
 
 Hay nueve puertas: 1, 2, 3a, 3b, 3c, 3d, 3e, 3f y 4. Cada mini-examen toma diez tarjetas. Fase 1 equilibra cuatro objetos, tres plurales y tres preguntas de base. Los otros muestrean sus lecciones. Aprobar conserva el desbloqueo aunque luego suspendas; se guardan por separado mejor puntuación y última puntuación.
 
-Pendiente: ajustar el orden al índice/fotos que compartas; ampliar hacia A2/B1 y DTZ; evaluación docente de redacción libre; interfaz en inglés, ruso y ucraniano; revisión de VERIFICAR.md. El material actual no es un simulacro oficial ni un temario completo DTZ.
+Pendiente: ajustar el orden al índice/fotos que compartas; ampliar hacia A2/B1 y DTZ; evaluación docente de redacción libre; revisión de VERIFICAR.md. El material actual no es un simulacro oficial ni un temario completo DTZ.

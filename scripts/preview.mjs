@@ -6,7 +6,7 @@ const browser=await chromium.launch();
 const page=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});
 await page.addInitScript(()=>{if(globalThis.speechSynthesis)speechSynthesis.speak=()=>{};});
 await page.goto('http://localhost:8765');
-await page.getByRole('heading',{name:'Cinco minutos. Un paso más.'}).waitFor();
+await page.locator('.hero .lockup').waitFor();
 await mkdir('test-results/previews',{recursive:true});
 await page.screenshot({path:'test-results/previews/inicio.png',fullPage:true,animations:'disabled'});
 await page.locator('[data-action="nouns"]').click();
