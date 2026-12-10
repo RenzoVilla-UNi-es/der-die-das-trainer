@@ -44,13 +44,16 @@ Wiktionary es una obra colaborativa de sus contribuidores bajo CC BY-SA. Las URL
 
 ## Imágenes posiblemente ambiguas
 
-Los 115 SVG tienen el mismo lienzo y paleta neutral, sin texto, números, personas ni marcas. Son dibujos geométricos originales; no se afirma que un estudiante haya reconocido todos.
+Las 115 tarjetas utilizan ahora imágenes generadas de aspecto fotográfico, con fondo despejado y tonos naturales. Son 113 imágenes diferentes: Kuli/Kugelschreiber comparten el bolígrafo y Kunde/Kundin comparten una asociación de compra. No proceden de una cámara ni del libro. Los prompts se conservan en scripts/photo-prompts.json. Se mantienen los 115 SVG originales como respaldo y después se usa el emoji si también falla el dibujo.
 
-- **Kunde/Kundin y Arzt:** carrito/estetoscopio son asociaciones, no identifican una persona ni su género. Conviene foto permitida o práctica por traducción/contexto.
-- **Wohnung/Zimmer/Haus, Termin/Montag/Januar, Preis, Lieferung, Ware, Lager:** un edificio o calendario no identifica por sí solo el concepto. Confirmar reconocimiento antes de examen visual.
-- **Stift/Bleistift, Kuli/Kugelschreiber, Heft/Buch/Wörterbuch, Papier/Zettel:** objetos parecidos. Los distractores excluyen los alias del bolígrafo, pero una foto de clase puede ser más clara.
-- **Herd/Küche, Spülmaschine/Waschmaschine, Handy/Tablet, Tasche/Tüte:** el detalle y los emojis cambian según tamaño y sistema.
-- **Handtuch/Decke/Kissen, Zahnpasta/Zahnbürste:** confirmar distinción de SVG. Los emojis de respaldo son aproximados.
+Se han reforzado las diferencias visuales entre bolígrafo, lápiz y marcador; libro y cuaderno; lavabo y cocina; manta, toalla y cojín; y los distintos electrodomésticos. Esto no sustituye a una prueba de reconocimiento con un estudiante.
+
+- **Kunde/Kundin y Arzt:** carrito/estetoscopio siguen siendo asociaciones, no representan una persona ni su género. La tarjeta muestra además «cliente (hombre)», «clienta» o «médico» en español para precisar el concepto sin mostrar el nombre alemán.
+- **Wohnung/Zimmer/Haus, Termin/Montag/Januar, Preis, Lieferung, Ware, Lager:** ahora hay escenas fotográficas; las que no identifican por sí solas el concepto incluyen una aclaración en español. Confirmar la utilidad del encuadre con la profesora.
+- **Stift/Bleistift, Kuli/Kugelschreiber, Heft/Buch/Wörterbuch, Papier/Zettel:** las fotos muestran sus diferencias físicas. Stift continúa siendo un nombre genérico; un libro sin texto no demuestra que sea un diccionario, por lo que Wörterbuch lleva aclaración.
+- **Herd/Küche, Spülmaschine/Waschmaschine, Handy/Tablet, Tasche/Tüte:** se distinguen por escena, tamaño, materiales o partes visibles; comprobar reconocimiento al tamaño real del celular.
+- **Handtuch/Decke/Kissen, Zahnpasta/Zahnbürste:** las nuevas fotos destacan textura y forma. Los emojis y dibujos de respaldo siguen siendo aproximaciones.
+- **Documentos, recibos y formularios fotografiados:** son objetos generados con campos sin datos reales y sin texto legible. La apariencia no sirve como modelo de un documento oficial.
 
 «Foto para una palabra existente» permite sustituir un dibujo localmente sin cambiar los datos del curso.
 

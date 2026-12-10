@@ -18,7 +18,7 @@
     "rule": "Los días, meses y estaciones llevan der.",
     "ruleId": "tiempo",
     "exception": false,
-    "image": "images/montag.svg",
+    "image": "images/photos/montag.jpg",
     "emoji": "📅",
     "aliases": [],
     "illustration": "day",
@@ -27,7 +27,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/montag.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "lunes"
   },
   {
     "id": "januar",
@@ -48,7 +51,7 @@
     "rule": "Los días, meses y estaciones llevan der.",
     "ruleId": "tiempo",
     "exception": false,
-    "image": "images/januar.svg",
+    "image": "images/photos/januar.jpg",
     "emoji": "🗓️",
     "aliases": [],
     "illustration": "month",
@@ -57,7 +60,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/januar.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "enero"
   },
   {
     "id": "sommer",
@@ -78,7 +84,7 @@
     "rule": "Los días, meses y estaciones llevan der.",
     "ruleId": "tiempo",
     "exception": false,
-    "image": "images/sommer.svg",
+    "image": "images/photos/sommer.jpg",
     "emoji": "☀️",
     "aliases": [],
     "illustration": "sun",
@@ -87,6 +93,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/sommer.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "verano"
   }
 ]

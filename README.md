@@ -17,7 +17,7 @@ El servidor también escucha en la red local. HTTP por LAN sirve para ver el dis
 
 ## Qué incluye
 
-- 115 sustantivos, de los que 80 son de casa y aula; 115 SVG originales y emojis de respaldo. Paquetes adicionales de trabajo, ciudad, comida y tiempo.
+- 115 sustantivos, de los que 80 son de casa y aula, con imágenes generadas de estilo fotográfico en JPEG de 512 × 512. SVG originales y emojis como respaldo. Paquetes adicionales de trabajo, ciudad, comida y tiempo.
 - 20 lecciones y 498 ejercicios propios, además de las tarjetas dinámicas de nombre/artículo y plural. 19 verbos con las seis formas del presente.
 - Cuatro fases, con seis escalones dentro de la tercera. Cada puerta se abre con al menos 8/10 en el mini-examen anterior. Un examen incompleto no desbloquea nada. El examen mezclado utiliza lo desbloqueado.
 - Sustantivos: identificar el objeto con cuatro opciones o escritura, elegir artículo, ver siempre la corrección con plural, traducción, ejemplo y regla. Pistas progresivas al escribir. Plurales en tarjetas separadas.
@@ -90,6 +90,14 @@ No se ha creado un repositorio remoto ni publicado desde este equipo: la entrega
 Usa el prompt de una línea de [AGREGAR-CONTENIDO.md](AGREGAR-CONTENIDO.md) junto con una foto del índice o una lista de temas. La IA debe crear todo el contenido, revisarlo y actualizar el temario; no tienes que redactarlo tú.
 
 El contenido está en data/, separado por módulo/lección y registrado en data/catalog.json. La interfaz está en i18n.json, preparada para añadir idiomas. Al publicar una actualización, cambia VERSION en sw.js; una caché anterior solo se sustituye cuando la nueva se descarga correctamente. El progreso es independiente de la caché: no borres los datos del navegador para actualizar.
+
+## Imágenes de las tarjetas
+
+Las imágenes de aspecto fotográfico se crearon con la herramienta integrada de generación de imágenes; no son fotografías tomadas con cámara ni proceden del libro. Están guardadas en `images/photos/`, comprimidas localmente para que la colección completa pueda descargarse y funcionar offline. Los prompts exactos están en `scripts/photo-prompts.json`, y las descripciones por objeto en `scripts/photo-subjects.json`.
+
+La foto principal usa fondo despejado, encuadre completo y tonos naturales. Si no carga, se intenta el SVG original y después el emoji. Las fotos personales de IndexedDB siguen teniendo prioridad. Algunos conceptos que una fotografía no identifica de forma inequívoca muestran una breve aclaración en español: por ejemplo cita, precio, médico o cliente/clienta. Son asociaciones visuales, sin personas ni datos personales reales.
+
+`scripts/optimize-photo.ps1` solo reduce y codifica las imágenes generadas como JPEG; no se ejecuta en el navegador ni en Cloudflare. `scripts/install-photos.mjs` comprueba que exista todo el conjunto antes de cambiar las referencias del vocabulario.
 
 Los scripts Python create-*.py son herramientas opcionales utilizadas para crear los archivos iniciales. **No los ejecutes para añadir lecciones**, porque regeneran el material inicial; edita o añade JSON. No se ejecutan en el navegador ni al desplegar. verify-sources.py vuelve a consultar diccionarios y puede dejar una entrada pendiente si una fuente no responde.
 

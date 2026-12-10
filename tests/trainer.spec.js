@@ -110,6 +110,16 @@ test('personalización, foto IndexedDB y JSON exportado',async({page})=>{
  const downloadPromise=page.waitForEvent('download');await page.locator('[data-action="export-words"]').click();const download=await downloadPromise;const exported=JSON.parse(await readFile(await download.path(),'utf8'));expect(exported.words[0].word).toBe('Test');expect(exported.photos[0].data).toContain('data:image/jpeg;base64,');
  await page.locator('#import-words').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{}')});await expect(page.locator('#toast')).toContainText('No se ha importado');
 });
+test('fotos locales y respaldo visual de dos niveles',async({page})=>{
+ await boot(page);await page.locator('[data-action="nouns"]').click();
+ const image=page.locator('[data-photo] img');await expect(image).toHaveAttribute('src',/images\/photos\/.+\.jpg$/);
+ await expect.poll(()=>image.evaluate(img=>img.complete&&img.naturalWidth===512)).toBe(true);
+ await image.evaluate(img=>img.dispatchEvent(new Event('error')));
+ await expect(image).toHaveAttribute('src',/images\/.+\.svg$/);
+ await expect.poll(()=>image.evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);
+ await image.evaluate(img=>img.dispatchEvent(new Event('error')));
+ await expect(image).toBeHidden();await expect(page.locator('[data-photo] .emoji')).toBeVisible();
+});
 test('offline real: recarga y práctica con todas las imágenes y lecciones en caché',async({page,context})=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});await seed(page,'p4');await boot(page);await expect(page.locator('#connection')).toHaveText('Lista sin conexión',{timeout:30000});await page.evaluate(()=>navigator.serviceWorker.ready);await context.setOffline(true);await page.reload();await expect(page.locator('#connection')).toHaveText('Sin conexión');
  await page.locator('[data-action="nouns"]').click();await expect(page.locator('[data-photo] img')).toBeVisible();await expect.poll(()=>page.locator('[data-photo] img').evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);await answerCurrent(page);await page.locator('[data-action="finish"]').click();

@@ -18,7 +18,7 @@
     "rule": "Excepción: termina en -e, pero es der Käse. Truco: imagina el queso con un sombrero de «der».",
     "ruleId": "excepcion-e",
     "exception": true,
-    "image": "images/kaese.svg",
+    "image": "images/photos/kaese.jpg",
     "emoji": "🧀",
     "aliases": [],
     "illustration": "cheese",
@@ -27,7 +27,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/kaese.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "broetchen",
@@ -48,7 +50,7 @@
     "rule": "Los diminutivos con -chen o -lein llevan das.",
     "ruleId": "diminutivo",
     "exception": false,
-    "image": "images/broetchen.svg",
+    "image": "images/photos/broetchen.jpg",
     "emoji": "🥖",
     "aliases": [],
     "illustration": "roll",
@@ -57,7 +59,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/broetchen.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "apfel",
@@ -78,7 +82,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Apfel» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/apfel.svg",
+    "image": "images/photos/apfel.jpg",
     "emoji": "🍎",
     "aliases": [],
     "illustration": "apple",
@@ -87,7 +91,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/apfel.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "brot",
@@ -108,7 +114,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Brot» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/brot.svg",
+    "image": "images/photos/brot.jpg",
     "emoji": "🍞",
     "aliases": [],
     "illustration": "bread",
@@ -117,7 +123,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/brot.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "ei",
@@ -138,7 +146,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Ei» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/ei.svg",
+    "image": "images/photos/ei.jpg",
     "emoji": "🥚",
     "aliases": [],
     "illustration": "egg",
@@ -147,7 +155,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/ei.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "wasser",
@@ -166,7 +176,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Wasser» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/wasser.svg",
+    "image": "images/photos/wasser.jpg",
     "emoji": "💧",
     "aliases": [],
     "illustration": "water",
@@ -175,6 +185,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/wasser.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "agua"
   }
 ]

@@ -18,7 +18,7 @@
     "rule": "Las palabras compuestas toman el artículo de la última palabra: Hof (der).",
     "ruleId": "compuesta",
     "exception": false,
-    "image": "images/bahnhof.svg",
+    "image": "images/photos/bahnhof.jpg",
     "emoji": "🚉",
     "aliases": [],
     "illustration": "station",
@@ -27,7 +27,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/bahnhof.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "bus",
@@ -48,7 +50,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Bus» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/bus.svg",
+    "image": "images/photos/bus.jpg",
     "emoji": "🚌",
     "aliases": [],
     "illustration": "bus",
@@ -57,7 +59,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/bus.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "haltestelle",
@@ -78,7 +82,7 @@
     "rule": "Las palabras compuestas toman el artículo de la última palabra: Stelle (die).",
     "ruleId": "compuesta",
     "exception": false,
-    "image": "images/haltestelle.svg",
+    "image": "images/photos/haltestelle.jpg",
     "emoji": "🚏",
     "aliases": [],
     "illustration": "stop",
@@ -87,7 +91,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/haltestelle.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "termin",
@@ -108,7 +114,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Termin» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/termin.svg",
+    "image": "images/photos/termin.jpg",
     "emoji": "📅",
     "aliases": [],
     "illustration": "calendar",
@@ -117,7 +123,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/termin.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "cita"
   },
   {
     "id": "arzt",
@@ -138,7 +147,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Arzt» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/arzt.svg",
+    "image": "images/photos/arzt.jpg",
     "emoji": "🩺",
     "aliases": [],
     "illustration": "doctor",
@@ -147,7 +156,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/arzt.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "médico"
   },
   {
     "id": "apotheke",
@@ -168,7 +180,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/apotheke.svg",
+    "image": "images/photos/apotheke.jpg",
     "emoji": "💊",
     "aliases": [],
     "illustration": "pharmacy",
@@ -177,7 +189,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/apotheke.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "supermarkt",
@@ -198,7 +212,7 @@
     "rule": "Las palabras compuestas toman el artículo de la última palabra: Markt (der).",
     "ruleId": "compuesta",
     "exception": false,
-    "image": "images/supermarkt.svg",
+    "image": "images/photos/supermarkt.jpg",
     "emoji": "🛒",
     "aliases": [],
     "illustration": "market",
@@ -207,7 +221,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/supermarkt.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "baeckerei",
@@ -228,7 +244,7 @@
     "rule": "Los nombres con el sufijo -ei suelen llevar die.",
     "ruleId": "ei",
     "exception": false,
-    "image": "images/baeckerei.svg",
+    "image": "images/photos/baeckerei.jpg",
     "emoji": "🥐",
     "aliases": [],
     "illustration": "bakery",
@@ -237,7 +253,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/baeckerei.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "bank",
@@ -258,7 +276,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «die Bank» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/bank.svg",
+    "image": "images/photos/bank.jpg",
     "emoji": "🏦",
     "aliases": [],
     "illustration": "bank",
@@ -267,7 +285,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/bank.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "banco (entidad financiera)"
   },
   {
     "id": "post",
@@ -286,7 +307,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «die Post» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/post.svg",
+    "image": "images/photos/post.jpg",
     "emoji": "✉️",
     "aliases": [],
     "illustration": "post",
@@ -295,7 +316,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/post.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "correos; oficina de correos"
   },
   {
     "id": "auto",
@@ -316,7 +340,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Auto» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/auto.svg",
+    "image": "images/photos/auto.jpg",
     "emoji": "🚗",
     "aliases": [],
     "illustration": "car",
@@ -325,7 +349,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/auto.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "fahrrad",
@@ -346,7 +372,7 @@
     "rule": "Las palabras compuestas toman el artículo de la última palabra: Rad (das).",
     "ruleId": "compuesta",
     "exception": false,
-    "image": "images/fahrrad.svg",
+    "image": "images/photos/fahrrad.jpg",
     "emoji": "🚲",
     "aliases": [],
     "illustration": "bike",
@@ -355,6 +381,8 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/fahrrad.svg",
+    "imageStyle": "generated-photo"
   }
 ]

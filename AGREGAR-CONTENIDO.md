@@ -38,7 +38,9 @@ Stages válidos iniciales: p1, p2, p3a, p3b, p3c, p3d, p3e, p3f y p4. Una lecci�
   "rule": "Sin regla: hay que memorizarla. Repite der Tisch e imagina la mesa.",
   "ruleId": "memoria",
   "exception": false,
-  "image": "images/tisch.svg",
+  "image": "images/photos/tisch.jpg",
+  "fallbackImage": "images/tisch.svg",
+  "imageStyle": "generated-photo",
   "emoji": "🪑",
   "aliases": [],
   "illustration": "table",
@@ -47,11 +49,13 @@ Stages válidos iniciales: p1, p2, p3a, p3b, p3c, p3d, p3e, p3f y p4. Una lecci�
 }
 ```
 
-Artículos: der, das o die. Laptop usa `["der", "das"]`. Las variantes de plural van por separado en pluralForms; plural debe ser una de ellas. Para una acepción sin plural habitual: singularOnly true, plural "—", pluralForms [], y explicar el alcance en rule y VERIFICAR.md. Eso no significa que ningún uso de la palabra tenga plural.
+Artículos: der, das o die. Laptop usa `["der", "das"]`. Las variantes de plural van por separado en pluralForms; plural debe ser una de ellas. La app inventa opciones falsas de plural con los patrones alemanes (−e, −er, −(e)n, −s, Umlaut). Si una de esas formas es válida en otro sentido o es otra palabra incómoda, añádela a `notPluralDistractors` (p. ej. Bank → ["Bänke"]). Para una acepción sin plural habitual: singularOnly true, plural "—", pluralForms [], y explicar el alcance en rule y VERIFICAR.md. Eso no significa que ningún uso de la palabra tenga plural.
 
 Categorías iniciales: casa, aula, trabajo, ciudad, comida, tiempo; las personales usan personal. Una categoría nueva necesita etiqueta en i18n.json → es.categories. Lesson es una etiqueta propia, no un capítulo oficial. Aliases solo admite sinónimos legítimos. Las respuestas de nombre ignoran mayúsculas, pero conservan Umlaut.
 
-Cada sustantivo distribuido necesita un SVG existente: minúsculas, ä→ae, ö→oe, ü→ue, ß→ss. Lienzo 240×240, objeto centrado con margen, líneas neutras; sin texto, números, personas, logos ni colores que revelen género. Registra imágenes ambiguas. Las fotos personales se guardan por id en IndexedDB, no en el repositorio.
+El estilo actual es fotográfico: cada sustantivo distribuido usa un JPEG local de 512×512 en images/photos/ y un SVG de respaldo en images/. Nombres en minúsculas, ä→ae, ö→oe, ü→ue, ß→ss. La foto debe mostrar el objeto completo con margen, fondo despejado y tonos naturales, sin texto legible, datos personales ni marcas. Usa los prompts de scripts/photo-prompts.json como referencia de estilo y registra los nuevos. No presentes una imagen generada como foto de cámara.
+
+El SVG de respaldo mantiene lienzo 240×240 y líneas neutras. El validador admite todavía entradas provisionales con SVG principal, pero una ampliación terminada debe seguir el estilo fotográfico. Registra conceptos ambiguos: el campo opcional imageContext contiene una aclaración breve en español, nunca el nombre alemán ni el artículo; por ejemplo «cita». No conviertas una asociación visual en una afirmación de que la imagen representa inequívocamente una persona o concepto. Las fotos personales se guardan por id en IndexedDB, no en el repositorio.
 
 ## Lección y ejercicios
 
@@ -87,6 +91,7 @@ El ejemplo muestra una tarjeta; entrega normalmente diez o más con variedad rea
 | options | 3–4 opciones únicas para choice; [] para otros tipos |
 | explanation | Siempre en español; explicar el porqué |
 | speech | Alemán correcto para leer en la corrección |
+| listen | Opcional: alemán que suena al mostrar la tarjeta y con Escuchar, sin revelar la respuesta escrita (p. ej. la letra «Q» se oye «ku») |
 | errorType | nombre, articulo, plural, verbo o frase |
 | caseSensitive | Opcional: true para distinguir sie de Sie |
 | inputMode | Opcional: numeric para respuestas en cifras |

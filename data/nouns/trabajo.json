@@ -18,7 +18,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/kasse.svg",
+    "image": "images/photos/kasse.jpg",
     "emoji": "🧾",
     "aliases": [],
     "illustration": "register",
@@ -27,7 +27,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/kasse.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "beleg",
@@ -48,7 +50,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Beleg» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/beleg.svg",
+    "image": "images/photos/beleg.jpg",
     "emoji": "🧾",
     "aliases": [],
     "illustration": "receipt",
@@ -57,7 +59,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/beleg.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "comprobante de compra"
   },
   {
     "id": "ausweis",
@@ -78,7 +83,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Ausweis» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/ausweis.svg",
+    "image": "images/photos/ausweis.jpg",
     "emoji": "🪪",
     "aliases": [],
     "illustration": "idcard",
@@ -87,7 +92,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/ausweis.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "documento de identidad"
   },
   {
     "id": "karte",
@@ -108,7 +116,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/karte.svg",
+    "image": "images/photos/karte.jpg",
     "emoji": "💳",
     "aliases": [],
     "illustration": "card",
@@ -117,7 +125,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/karte.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "paket",
@@ -138,7 +148,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Paket» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/paket.svg",
+    "image": "images/photos/paket.jpg",
     "emoji": "📦",
     "aliases": [],
     "illustration": "parcel",
@@ -147,7 +157,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/paket.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "karton",
@@ -169,7 +181,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Karton» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/karton.svg",
+    "image": "images/photos/karton.jpg",
     "emoji": "📦",
     "aliases": [],
     "illustration": "box",
@@ -178,7 +190,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/karton.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "lager",
@@ -199,7 +213,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Lager» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/lager.svg",
+    "image": "images/photos/lager.jpg",
     "emoji": "🏭",
     "aliases": [],
     "illustration": "warehouse",
@@ -208,7 +222,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/lager.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "almacén"
   },
   {
     "id": "rechnung",
@@ -229,7 +246,7 @@
     "rule": "Los sufijos -ung, -heit, -keit, -tät, -schaft e -ion son femeninos: die.",
     "ruleId": "sufijo-femenino",
     "exception": false,
-    "image": "images/rechnung.svg",
+    "image": "images/photos/rechnung.jpg",
     "emoji": "📃",
     "aliases": [],
     "illustration": "invoice",
@@ -238,7 +255,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/rechnung.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "factura"
   },
   {
     "id": "kunde",
@@ -259,7 +279,7 @@
     "rule": "Excepción a la pista -e: der Kunde nombra a un cliente hombre. Acusativo: den Kunden.",
     "ruleId": "excepcion-e",
     "exception": true,
-    "image": "images/kunde.svg",
+    "image": "images/photos/kunde.jpg",
     "emoji": "🛒",
     "aliases": [],
     "illustration": "customer",
@@ -268,7 +288,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/kunde.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "cliente (hombre)"
   },
   {
     "id": "kundin",
@@ -289,7 +312,7 @@
     "rule": "Los nombres de personas femeninas con -in llevan die.",
     "ruleId": "in",
     "exception": false,
-    "image": "images/kundin.svg",
+    "image": "images/photos/kundin.jpg",
     "emoji": "🛒",
     "aliases": [],
     "illustration": "customer",
@@ -298,7 +321,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/kundin.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "clienta"
   },
   {
     "id": "tuete",
@@ -319,7 +345,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/tuete.svg",
+    "image": "images/photos/tuete.jpg",
     "emoji": "🛍️",
     "aliases": [],
     "illustration": "paperbag",
@@ -328,7 +354,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/tuete.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "preis",
@@ -349,7 +377,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Preis» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/preis.svg",
+    "image": "images/photos/preis.jpg",
     "emoji": "🏷️",
     "aliases": [],
     "illustration": "tag",
@@ -358,7 +386,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/preis.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "precio"
   },
   {
     "id": "ware",
@@ -379,7 +410,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/ware.svg",
+    "image": "images/photos/ware.jpg",
     "emoji": "📦",
     "aliases": [],
     "illustration": "goods",
@@ -388,7 +419,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/ware.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "mercancía"
   },
   {
     "id": "lieferung",
@@ -409,7 +443,7 @@
     "rule": "Los sufijos -ung, -heit, -keit, -tät, -schaft e -ion son femeninos: die.",
     "ruleId": "sufijo-femenino",
     "exception": false,
-    "image": "images/lieferung.svg",
+    "image": "images/photos/lieferung.jpg",
     "emoji": "🚚",
     "aliases": [],
     "illustration": "delivery",
@@ -418,6 +452,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/lieferung.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "entrega"
   }
 ]

@@ -18,7 +18,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Tisch» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/tisch.svg",
+    "image": "images/photos/tisch.jpg",
     "emoji": "🪑",
     "aliases": [],
     "illustration": "table",
@@ -27,7 +27,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/tisch.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "stuhl",
@@ -48,7 +50,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Stuhl» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/stuhl.svg",
+    "image": "images/photos/stuhl.jpg",
     "emoji": "🪑",
     "aliases": [],
     "illustration": "chair",
@@ -57,7 +59,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/stuhl.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "sessel",
@@ -78,7 +82,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Sessel» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/sessel.svg",
+    "image": "images/photos/sessel.jpg",
     "emoji": "🛋️",
     "aliases": [],
     "illustration": "armchair",
@@ -87,7 +91,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/sessel.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "schrank",
@@ -108,7 +114,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Schrank» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/schrank.svg",
+    "image": "images/photos/schrank.jpg",
     "emoji": "🚪",
     "aliases": [],
     "illustration": "wardrobe",
@@ -117,7 +123,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/schrank.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "kuehlschrank",
@@ -138,7 +146,7 @@
     "rule": "Las palabras compuestas toman el artículo de la última palabra: Schrank (der).",
     "ruleId": "compuesta",
     "exception": false,
-    "image": "images/kuehlschrank.svg",
+    "image": "images/photos/kuehlschrank.jpg",
     "emoji": "🧊",
     "aliases": [],
     "illustration": "fridge",
@@ -147,7 +155,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/kuehlschrank.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "herd",
@@ -168,7 +178,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Herd» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/herd.svg",
+    "image": "images/photos/herd.jpg",
     "emoji": "🍳",
     "aliases": [],
     "illustration": "stove",
@@ -177,7 +187,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/herd.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "sofa",
@@ -198,7 +210,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Sofa» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/sofa.svg",
+    "image": "images/photos/sofa.jpg",
     "emoji": "🛋️",
     "aliases": [],
     "illustration": "sofa",
@@ -207,7 +219,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/sofa.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "bett",
@@ -228,7 +242,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Bett» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/bett.svg",
+    "image": "images/photos/bett.jpg",
     "emoji": "🛏️",
     "aliases": [],
     "illustration": "bed",
@@ -237,7 +251,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/bett.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "regal",
@@ -258,7 +274,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Regal» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/regal.svg",
+    "image": "images/photos/regal.jpg",
     "emoji": "📚",
     "aliases": [],
     "illustration": "shelf",
@@ -267,7 +283,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/regal.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "bild",
@@ -288,7 +306,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Bild» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/bild.svg",
+    "image": "images/photos/bild.jpg",
     "emoji": "🖼️",
     "aliases": [],
     "illustration": "picture",
@@ -297,7 +315,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/bild.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "fenster",
@@ -318,7 +338,7 @@
     "rule": "Sin regla: hay que memorizarla. Termina en -er, pero no es un nombre de persona ni una pista segura: das Fenster.",
     "ruleId": "memoria",
     "exception": true,
-    "image": "images/fenster.svg",
+    "image": "images/photos/fenster.jpg",
     "emoji": "🪟",
     "aliases": [],
     "illustration": "window",
@@ -327,7 +347,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/fenster.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "lampe",
@@ -348,7 +370,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/lampe.svg",
+    "image": "images/photos/lampe.jpg",
     "emoji": "💡",
     "aliases": [],
     "illustration": "lamp",
@@ -357,7 +379,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/lampe.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "tuer",
@@ -378,7 +402,7 @@
     "rule": "Sin regla: hay que memorizarla. Die Tür no tiene una terminación que prediga su artículo. Truco: «die Tür» abre la puerta. No es una excepción a -e: no termina en -e.",
     "ruleId": "memoria",
     "exception": true,
-    "image": "images/tuer.svg",
+    "image": "images/photos/tuer.jpg",
     "emoji": "🚪",
     "aliases": [],
     "illustration": "door",
@@ -387,7 +411,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/tuer.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "uhr",
@@ -408,7 +434,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «die Uhr» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/uhr.svg",
+    "image": "images/photos/uhr.jpg",
     "emoji": "🕒",
     "aliases": [],
     "illustration": "clock",
@@ -417,7 +443,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/uhr.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "spuelmaschine",
@@ -438,7 +466,7 @@
     "rule": "Las palabras compuestas toman el artículo de la última palabra: Maschine (die).",
     "ruleId": "compuesta",
     "exception": false,
-    "image": "images/spuelmaschine.svg",
+    "image": "images/photos/spuelmaschine.jpg",
     "emoji": "🍽️",
     "aliases": [],
     "illustration": "dishwasher",
@@ -447,7 +475,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/spuelmaschine.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "mikrowelle",
@@ -468,7 +498,7 @@
     "rule": "Las palabras compuestas toman el artículo de la última palabra: Welle (die).",
     "ruleId": "compuesta",
     "exception": false,
-    "image": "images/mikrowelle.svg",
+    "image": "images/photos/mikrowelle.jpg",
     "emoji": "♨️",
     "aliases": [],
     "illustration": "microwave",
@@ -477,7 +507,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/mikrowelle.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "waschmaschine",
@@ -498,7 +530,7 @@
     "rule": "Las palabras compuestas toman el artículo de la última palabra: Maschine (die).",
     "ruleId": "compuesta",
     "exception": false,
-    "image": "images/waschmaschine.svg",
+    "image": "images/photos/waschmaschine.jpg",
     "emoji": "🧺",
     "aliases": [],
     "illustration": "washer",
@@ -507,7 +539,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/waschmaschine.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "teppich",
@@ -528,7 +562,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Teppich» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/teppich.svg",
+    "image": "images/photos/teppich.jpg",
     "emoji": "▱",
     "aliases": [],
     "illustration": "rug",
@@ -537,7 +571,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/teppich.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "fernseher",
@@ -558,7 +594,7 @@
     "rule": "Muchos nombres de personas o aparatos acabados en -er llevan der; no es una regla universal.",
     "ruleId": "er",
     "exception": false,
-    "image": "images/fernseher.svg",
+    "image": "images/photos/fernseher.jpg",
     "emoji": "📺",
     "aliases": [],
     "illustration": "tv",
@@ -567,7 +603,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/fernseher.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "wohnung",
@@ -588,7 +626,7 @@
     "rule": "Los sufijos -ung, -heit, -keit, -tät, -schaft e -ion son femeninos: die.",
     "ruleId": "sufijo-femenino",
     "exception": false,
-    "image": "images/wohnung.svg",
+    "image": "images/photos/wohnung.jpg",
     "emoji": "🏢",
     "aliases": [],
     "illustration": "apartment",
@@ -597,7 +635,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/wohnung.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "vivienda; piso"
   },
   {
     "id": "kueche",
@@ -618,7 +659,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/kueche.svg",
+    "image": "images/photos/kueche.jpg",
     "emoji": "🍳",
     "aliases": [],
     "illustration": "kitchen",
@@ -627,7 +668,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/kueche.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "bad",
@@ -648,7 +691,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Bad» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/bad.svg",
+    "image": "images/photos/bad.jpg",
     "emoji": "🛁",
     "aliases": [],
     "illustration": "bath",
@@ -657,7 +700,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/bad.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "zimmer",
@@ -678,7 +723,7 @@
     "rule": "Sin regla: hay que memorizarla. Termina en -er, pero no es un nombre de persona ni una pista segura: das Zimmer.",
     "ruleId": "memoria",
     "exception": true,
-    "image": "images/zimmer.svg",
+    "image": "images/photos/zimmer.jpg",
     "emoji": "🏠",
     "aliases": [],
     "illustration": "room",
@@ -687,7 +732,10 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/zimmer.svg",
+    "imageStyle": "generated-photo",
+    "imageContext": "habitación"
   },
   {
     "id": "balkon",
@@ -709,7 +757,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Balkon» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/balkon.svg",
+    "image": "images/photos/balkon.jpg",
     "emoji": "🏢",
     "aliases": [],
     "illustration": "balcony",
@@ -718,7 +766,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/balkon.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "garten",
@@ -739,7 +789,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Garten» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/garten.svg",
+    "image": "images/photos/garten.jpg",
     "emoji": "🌳",
     "aliases": [],
     "illustration": "garden",
@@ -748,7 +798,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/garten.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "haus",
@@ -769,7 +821,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Haus» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/haus.svg",
+    "image": "images/photos/haus.jpg",
     "emoji": "🏠",
     "aliases": [],
     "illustration": "house",
@@ -778,7 +830,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/haus.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "spiegel",
@@ -799,7 +853,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Spiegel» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/spiegel.svg",
+    "image": "images/photos/spiegel.jpg",
     "emoji": "🪞",
     "aliases": [],
     "illustration": "mirror",
@@ -808,7 +862,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/spiegel.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "dusche",
@@ -829,7 +885,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/dusche.svg",
+    "image": "images/photos/dusche.jpg",
     "emoji": "🚿",
     "aliases": [],
     "illustration": "shower",
@@ -838,7 +894,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/dusche.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "toilette",
@@ -859,7 +917,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/toilette.svg",
+    "image": "images/photos/toilette.jpg",
     "emoji": "🚽",
     "aliases": [],
     "illustration": "toilet",
@@ -868,7 +926,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/toilette.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "waschbecken",
@@ -889,7 +949,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Waschbecken» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/waschbecken.svg",
+    "image": "images/photos/waschbecken.jpg",
     "emoji": "🚰",
     "aliases": [],
     "illustration": "sink",
@@ -898,7 +958,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/waschbecken.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "handtuch",
@@ -919,7 +981,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Handtuch» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/handtuch.svg",
+    "image": "images/photos/handtuch.jpg",
     "emoji": "🧻",
     "aliases": [],
     "illustration": "towel",
@@ -928,7 +990,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/handtuch.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "seife",
@@ -949,7 +1013,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/seife.svg",
+    "image": "images/photos/seife.jpg",
     "emoji": "🧼",
     "aliases": [],
     "illustration": "soap",
@@ -958,7 +1022,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/seife.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "zahnbuerste",
@@ -979,7 +1045,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/zahnbuerste.svg",
+    "image": "images/photos/zahnbuerste.jpg",
     "emoji": "🪥",
     "aliases": [],
     "illustration": "toothbrush",
@@ -988,7 +1054,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/zahnbuerste.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "zahnpasta",
@@ -1009,7 +1077,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «die Zahnpasta» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/zahnpasta.svg",
+    "image": "images/photos/zahnpasta.jpg",
     "emoji": "🪥",
     "aliases": [],
     "illustration": "toothpaste",
@@ -1018,7 +1086,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/zahnpasta.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "kamm",
@@ -1039,7 +1109,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Kamm» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/kamm.svg",
+    "image": "images/photos/kamm.jpg",
     "emoji": "🪮",
     "aliases": [],
     "illustration": "comb",
@@ -1048,7 +1118,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/kamm.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "foehn",
@@ -1069,7 +1141,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Föhn» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/foehn.svg",
+    "image": "images/photos/foehn.jpg",
     "emoji": "💨",
     "aliases": [],
     "illustration": "dryer",
@@ -1078,7 +1150,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/foehn.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "messer",
@@ -1099,7 +1173,7 @@
     "rule": "Sin regla: hay que memorizarla. Termina en -er, pero no es un nombre de persona ni una pista segura: das Messer.",
     "ruleId": "memoria",
     "exception": true,
-    "image": "images/messer.svg",
+    "image": "images/photos/messer.jpg",
     "emoji": "🔪",
     "aliases": [],
     "illustration": "knife",
@@ -1108,7 +1182,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/messer.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "gabel",
@@ -1129,7 +1205,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «die Gabel» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/gabel.svg",
+    "image": "images/photos/gabel.jpg",
     "emoji": "🍴",
     "aliases": [],
     "illustration": "fork",
@@ -1138,7 +1214,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/gabel.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "loeffel",
@@ -1159,7 +1237,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Löffel» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/loeffel.svg",
+    "image": "images/photos/loeffel.jpg",
     "emoji": "🥄",
     "aliases": [],
     "illustration": "spoon",
@@ -1168,7 +1246,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/loeffel.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "teller",
@@ -1189,7 +1269,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Teller» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/teller.svg",
+    "image": "images/photos/teller.jpg",
     "emoji": "🍽️",
     "aliases": [],
     "illustration": "plate",
@@ -1198,7 +1278,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/teller.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "glas",
@@ -1219,7 +1301,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Glas» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/glas.svg",
+    "image": "images/photos/glas.jpg",
     "emoji": "🥛",
     "aliases": [],
     "illustration": "glass",
@@ -1228,7 +1310,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/glas.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "topf",
@@ -1249,7 +1333,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Topf» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/topf.svg",
+    "image": "images/photos/topf.jpg",
     "emoji": "🍲",
     "aliases": [],
     "illustration": "pot",
@@ -1258,7 +1342,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/topf.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "pfanne",
@@ -1279,7 +1365,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/pfanne.svg",
+    "image": "images/photos/pfanne.jpg",
     "emoji": "🍳",
     "aliases": [],
     "illustration": "pan",
@@ -1288,7 +1374,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/pfanne.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "schuessel",
@@ -1309,7 +1397,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «die Schüssel» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/schuessel.svg",
+    "image": "images/photos/schuessel.jpg",
     "emoji": "🥣",
     "aliases": [],
     "illustration": "bowl",
@@ -1318,7 +1406,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/schuessel.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "wasserkocher",
@@ -1339,7 +1429,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Wasserkocher» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/wasserkocher.svg",
+    "image": "images/photos/wasserkocher.jpg",
     "emoji": "🫖",
     "aliases": [],
     "illustration": "kettle",
@@ -1348,7 +1438,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/wasserkocher.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "toaster",
@@ -1369,7 +1461,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Toaster» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/toaster.svg",
+    "image": "images/photos/toaster.jpg",
     "emoji": "🍞",
     "aliases": [],
     "illustration": "toaster",
@@ -1378,7 +1470,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/toaster.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "kaffeemaschine",
@@ -1399,7 +1493,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/kaffeemaschine.svg",
+    "image": "images/photos/kaffeemaschine.jpg",
     "emoji": "☕",
     "aliases": [],
     "illustration": "coffee",
@@ -1408,7 +1502,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/kaffeemaschine.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "besen",
@@ -1429,7 +1525,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Besen» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/besen.svg",
+    "image": "images/photos/besen.jpg",
     "emoji": "🧹",
     "aliases": [],
     "illustration": "broom",
@@ -1438,7 +1534,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/besen.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "eimer",
@@ -1459,7 +1557,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Eimer» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/eimer.svg",
+    "image": "images/photos/eimer.jpg",
     "emoji": "🪣",
     "aliases": [],
     "illustration": "bucket",
@@ -1468,7 +1566,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/eimer.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "staubsauger",
@@ -1489,7 +1589,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Staubsauger» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/staubsauger.svg",
+    "image": "images/photos/staubsauger.jpg",
     "emoji": "🧹",
     "aliases": [],
     "illustration": "vacuum",
@@ -1498,7 +1598,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/staubsauger.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "kissen",
@@ -1519,7 +1621,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «das Kissen» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/kissen.svg",
+    "image": "images/photos/kissen.jpg",
     "emoji": "🛏️",
     "aliases": [],
     "illustration": "pillow",
@@ -1528,7 +1630,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/kissen.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "decke",
@@ -1549,7 +1653,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/decke.svg",
+    "image": "images/photos/decke.jpg",
     "emoji": "🛏️",
     "aliases": [],
     "illustration": "blanket",
@@ -1558,7 +1662,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/decke.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "kommode",
@@ -1579,7 +1685,7 @@
     "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
     "ruleId": "e",
     "exception": false,
-    "image": "images/kommode.svg",
+    "image": "images/photos/kommode.jpg",
     "emoji": "🗄️",
     "aliases": [],
     "illustration": "dresser",
@@ -1588,7 +1694,9 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/kommode.svg",
+    "imageStyle": "generated-photo"
   },
   {
     "id": "vorhang",
@@ -1609,7 +1717,7 @@
     "rule": "Sin regla: hay que memorizarla. Repite «der Vorhang» e imagina el objeto.",
     "ruleId": "memoria",
     "exception": false,
-    "image": "images/vorhang.svg",
+    "image": "images/photos/vorhang.jpg",
     "emoji": "🪟",
     "aliases": [],
     "illustration": "curtain",
@@ -1618,6 +1726,8 @@
       "grammar": "source-matched",
       "translation": "editorial",
       "curriculum": "custom"
-    }
+    },
+    "fallbackImage": "images/vorhang.svg",
+    "imageStyle": "generated-photo"
   }
 ]

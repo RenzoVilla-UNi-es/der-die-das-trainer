@@ -1,0 +1,1253 @@
+[
+  {
+    "key": "book",
+    "words": [
+      {
+        "id": "buch",
+        "word": "Buch"
+      }
+    ],
+    "destination": "images/photos/buch.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary bound hardcover BOOK open at its middle, visible layers of paper, neutral cloth binding, blank cream pages with absolutely no writing, not a spiral notebook. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "notebook",
+    "words": [
+      {
+        "id": "heft",
+        "word": "Heft"
+      }
+    ],
+    "destination": "images/photos/heft.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one thin school exercise NOTEBOOK open to neatly ruled blank pages, visible center fold and soft gray card cover, clearly a thin exercise book not a thick hardcover. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "pen",
+    "words": [
+      {
+        "id": "kuli",
+        "word": "Kuli"
+      },
+      {
+        "id": "kugelschreiber",
+        "word": "Kugelschreiber"
+      }
+    ],
+    "destination": "images/photos/kuli.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary ballpoint PEN with retractable push button, metal pocket clip and visibly exposed tiny ballpoint writing tip, gray barrel, no lettering. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "marker",
+    "words": [
+      {
+        "id": "stift",
+        "word": "Stift"
+      }
+    ],
+    "destination": "images/photos/stift.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one generic thick felt-tip writing MARKER with its cap placed alongside it and the dark felt tip visible, neutral gray barrel, no lettering, clearly not a sharpened wooden pencil. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "pencil",
+    "words": [
+      {
+        "id": "bleistift",
+        "word": "Bleistift"
+      }
+    ],
+    "destination": "images/photos/bleistift.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one sharpened natural wood graphite PENCIL, hexagonal barrel, exposed wood and graphite tip, a small pale eraser on the other end, no writing on barrel. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "eraser",
+    "words": [
+      {
+        "id": "radiergummi",
+        "word": "Radiergummi"
+      }
+    ],
+    "destination": "images/photos/radiergummi.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one simple rectangular white pencil ERASER with a slightly used beveled corner, no paper sleeve or writing. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "ruler",
+    "words": [
+      {
+        "id": "lineal",
+        "word": "Lineal"
+      }
+    ],
+    "destination": "images/photos/lineal.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one straight transparent school RULER with visible small measurement tick marks but no numerals or letters, isolated three-quarter close view. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "bag",
+    "words": [
+      {
+        "id": "tasche",
+        "word": "Tasche"
+      }
+    ],
+    "destination": "images/photos/tasche.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary structured handbag with two short handles, visibly sewn fabric sides and a zippered opening, neutral beige canvas, clearly not a paper shopping bag or backpack. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "glasses",
+    "words": [
+      {
+        "id": "brille",
+        "word": "Brille"
+      }
+    ],
+    "destination": "images/photos/brille.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one pair of ordinary prescription EYEGLASSES with two clear lenses and thin dark gray frames, arms unfolded, three-quarter view. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "phone",
+    "words": [
+      {
+        "id": "handy",
+        "word": "Handy"
+      }
+    ],
+    "destination": "images/photos/handy.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one modern mobile smartphone upright at slight angle, narrow tall proportions, black frame, blank glass screen and small camera opening, no screen content or logos. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "laptop",
+    "words": [
+      {
+        "id": "laptop",
+        "word": "Laptop"
+      }
+    ],
+    "destination": "images/photos/laptop.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one open laptop computer with visible physical keyboard, hinge and wide blank screen, gray metal case, no letters on keyboard, no branding. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "tablet",
+    "words": [
+      {
+        "id": "tablet",
+        "word": "Tablet"
+      }
+    ],
+    "destination": "images/photos/tablet.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one tablet computer lying slightly tilted horizontally on a small plain neutral support, broad rectangular glass screen, slim frame, much wider and larger than a phone, blank screen, no keyboard or logo. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "board",
+    "words": [
+      {
+        "id": "tafel",
+        "word": "Tafel"
+      }
+    ],
+    "destination": "images/photos/tafel.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one large blank classroom whiteboard with metal frame, a marker tray holding one gray marker and a whiteboard eraser, no writing, no people. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "key",
+    "words": [
+      {
+        "id": "schluessel",
+        "word": "Schlüssel"
+      }
+    ],
+    "destination": "images/photos/schluessel.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary silver metal door KEY with a round head, hole and clearly cut jagged teeth, no engraved letters or digits. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "bottle",
+    "words": [
+      {
+        "id": "flasche",
+        "word": "Flasche"
+      }
+    ],
+    "destination": "images/photos/flasche.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one clear empty glass drinking BOTTLE with a narrow neck and a simple metal screw cap alongside it, no label, no colored liquid. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "cup",
+    "words": [
+      {
+        "id": "tasse",
+        "word": "Tasse"
+      }
+    ],
+    "destination": "images/photos/tasse.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary white ceramic handled coffee CUP, prominent curved handle on one side, empty, no saucer, no writing. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "note",
+    "words": [
+      {
+        "id": "zettel",
+        "word": "Zettel"
+      }
+    ],
+    "destination": "images/photos/zettel.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one small square sticky NOTE paper with one corner curling up, neutral pale cream paper, blank, clearly just one small note rather than a stack of A4 paper. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "dictionary",
+    "words": [
+      {
+        "id": "woerterbuch",
+        "word": "Wörterbuch"
+      }
+    ],
+    "destination": "images/photos/woerterbuch.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one thick hardcover reference DICTIONARY, gray cloth binding, clearly visible stepped thumb-index notches and several neutral index tabs along the page edge, plain completely unlettered cover and spine, no readable text. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "scissors",
+    "words": [
+      {
+        "id": "schere",
+        "word": "Schere"
+      }
+    ],
+    "destination": "images/photos/schere.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one pair of ordinary SCISSORS, two visible finger loops in gray handles, steel blades slightly open, not shears, no branding. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "jacket",
+    "words": [
+      {
+        "id": "jacke",
+        "word": "Jacke"
+      }
+    ],
+    "destination": "images/photos/jacke.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary light gray casual JACKET on an invisible support, full garment visible, long sleeves, collar, front zipper and pockets, no person, no logo. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "flower",
+    "words": [
+      {
+        "id": "blume",
+        "word": "Blume"
+      }
+    ],
+    "destination": "images/photos/blume.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one single white daisy FLOWER with its natural stem and two leaves, no pot, no bouquet, ample white background. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "printer",
+    "words": [
+      {
+        "id": "drucker",
+        "word": "Drucker"
+      }
+    ],
+    "destination": "images/photos/drucker.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary compact home PRINTER with a plain white sheet emerging into the output tray, visible paper-feed tray, gray and white case, no branding or printed letters. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "binder",
+    "words": [
+      {
+        "id": "ordner",
+        "word": "Ordner"
+      }
+    ],
+    "destination": "images/photos/ordner.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one upright school ring BINDER with stiff gray cover slightly open so the internal metal rings and blank divider pages are obvious, no lettering, spine labels or text. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "papers",
+    "words": [
+      {
+        "id": "papier",
+        "word": "Papier"
+      }
+    ],
+    "destination": "images/photos/papier.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one neat small stack of blank white A4 PAPER sheets, corners fanned slightly to show separate thin sheets, no notebook binding, folds, writing or clips. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "backpack",
+    "words": [
+      {
+        "id": "rucksack",
+        "word": "Rucksack"
+      }
+    ],
+    "destination": "images/photos/rucksack.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary school BACKPACK with two clearly visible padded shoulder straps, top carry loop, main zipper and front pocket, neutral gray fabric, no brand or words. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "table",
+    "words": [
+      {
+        "id": "tisch",
+        "word": "Tisch"
+      }
+    ],
+    "destination": "images/photos/tisch.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard photo for a German A1 learning app. Subject: ONE ordinary dining TABLE (German Tisch), clearly identifiable as a table, natural pale wood top and four sturdy legs, no chairs. Medium: convincing real studio PRODUCT PHOTOGRAPHY, authentic wood grain, natural material texture, sharp realistic object, not illustration, not icon, not cartoon, not a 3D render. Composition: entire single table centered, three-quarter angle at ordinary eye level, ample clean margin all around, object occupies about 76% of square image. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. Soft diffuse daylight. Neutral palette: white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No text, letters, numerals, watermarks, logos, labels or people. No decorative objects, no collage. This is the master style for a cohesive set of 115 vocabulary photographs."
+  },
+  {
+    "key": "chair",
+    "words": [
+      {
+        "id": "stuhl",
+        "word": "Stuhl"
+      }
+    ],
+    "destination": "images/photos/stuhl.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary straight-backed wooden dining chair with a firm flat seat, clearly not a padded armchair. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "armchair",
+    "words": [
+      {
+        "id": "sessel",
+        "word": "Sessel"
+      }
+    ],
+    "destination": "images/photos/sessel.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one comfortable upholstered ARMCHAIR for one person, two padded arms, one single seat cushion, oatmeal fabric. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "wardrobe",
+    "words": [
+      {
+        "id": "schrank",
+        "word": "Schrank"
+      }
+    ],
+    "destination": "images/photos/schrank.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one tall freestanding two-door wardrobe for clothes, full-height doors, vertical handles, pale wood. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "fridge",
+    "words": [
+      {
+        "id": "kuehlschrank",
+        "word": "Kühlschrank"
+      }
+    ],
+    "destination": "images/photos/kuehlschrank.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one freestanding white refrigerator with separate top freezer door and main fridge door slightly open enough to reveal white interior shelves. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "stove",
+    "words": [
+      {
+        "id": "herd",
+        "word": "Herd"
+      }
+    ],
+    "destination": "images/photos/herd.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one freestanding domestic electric cooking stove: FOUR round burners visible on top, oven with glass door underneath, white enamel and steel. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "sofa",
+    "words": [
+      {
+        "id": "sofa",
+        "word": "Sofa"
+      }
+    ],
+    "destination": "images/photos/sofa.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one full-size three-seat upholstered SOFA with three obvious seat cushions and two arms, oatmeal fabric, wider than an armchair. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "bed",
+    "words": [
+      {
+        "id": "bett",
+        "word": "Bett"
+      }
+    ],
+    "destination": "images/photos/bett.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one complete made-up double bed, headboard, mattress, folded-back cream duvet and two white pillows, three-quarter angle. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "shelf",
+    "words": [
+      {
+        "id": "regal",
+        "word": "Regal"
+      }
+    ],
+    "destination": "images/photos/regal.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one open freestanding bookcase with four open shelves, a few plain unlabelled books, pale wood, clearly open with no cupboard doors. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "picture",
+    "words": [
+      {
+        "id": "bild",
+        "word": "Bild"
+      }
+    ],
+    "destination": "images/photos/bild.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one simple framed landscape picture leaning upright, dark gray frame, neutral monochrome landscape photograph within it, no writing. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "window",
+    "words": [
+      {
+        "id": "fenster",
+        "word": "Fenster"
+      }
+    ],
+    "destination": "images/photos/fenster.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one complete domestic white-framed casement window set into a small plain wall section, slightly open, glass and handle visible. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "lamp",
+    "words": [
+      {
+        "id": "lampe",
+        "word": "Lampe"
+      }
+    ],
+    "destination": "images/photos/lampe.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one tabletop electric lamp with a cream fabric lampshade, slim metal stem, round base and visible power cord. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "door",
+    "words": [
+      {
+        "id": "tuer",
+        "word": "Tür"
+      }
+    ],
+    "destination": "images/photos/tuer.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one complete white interior door with frame, visibly slightly ajar, silver lever handle, isolated small wall section. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "clock",
+    "words": [
+      {
+        "id": "uhr",
+        "word": "Uhr"
+      }
+    ],
+    "destination": "images/photos/uhr.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one round analog wall clock with plain white dial, charcoal hour and minute hands and tick marks but NO numerals or letters. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "dishwasher",
+    "words": [
+      {
+        "id": "spuelmaschine",
+        "word": "Spülmaschine"
+      }
+    ],
+    "destination": "images/photos/spuelmaschine.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one white domestic DISHWASHER with its hinged front door folded down and lower wire rack pulled out showing several clean plates upright and a cutlery basket, clearly a dishwasher NOT an oven. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "microwave",
+    "words": [
+      {
+        "id": "mikrowelle",
+        "word": "Mikrowelle"
+      }
+    ],
+    "destination": "images/photos/mikrowelle.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one countertop microwave oven, rectangular white body, dark glass window on left and one round control knob on right, blank unmarked controls. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "washer",
+    "words": [
+      {
+        "id": "waschmaschine",
+        "word": "Waschmaschine"
+      }
+    ],
+    "destination": "images/photos/waschmaschine.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one white front-loading washing machine with prominent round glass porthole, a small piece of cream laundry visible inside, detergent drawer and one selector knob. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "rug",
+    "words": [
+      {
+        "id": "teppich",
+        "word": "Teppich"
+      }
+    ],
+    "destination": "images/photos/teppich.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one rectangular woven floor rug lying flat at a three-quarter angle, visible neutral geometric weave and short fringe at the ends, no other furniture. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "tv",
+    "words": [
+      {
+        "id": "fernseher",
+        "word": "Fernseher"
+      }
+    ],
+    "destination": "images/photos/fernseher.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one modern flat-screen television on its two little feet, black bezel and blank dark screen, wide horizontal proportions, no remote or picture on the screen. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "apartment",
+    "words": [
+      {
+        "id": "wohnung",
+        "word": "Wohnung"
+      }
+    ],
+    "destination": "images/photos/wohnung.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic small modern apartment INTERIOR, wide view clearly connecting an open kitchenette and a living area with a sofa and a doorway to another room, neutral walls and furniture, no people, no decoration; a contextual interior scene rather than an isolated building. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "kitchen",
+    "words": [
+      {
+        "id": "kueche",
+        "word": "Küche"
+      }
+    ],
+    "destination": "images/photos/kueche.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a small realistic home KITCHEN interior with countertop, sink, wall cupboards and an electric stove clearly visible, white cabinets and natural pale wood, clean uncluttered room, no people. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "bath",
+    "words": [
+      {
+        "id": "bad",
+        "word": "Bad"
+      }
+    ],
+    "destination": "images/photos/bad.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a small realistic BATHROOM interior with a white bathtub, washbasin and wall mirror clearly visible, pale gray tiles, clean uncluttered room, no people. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "room",
+    "words": [
+      {
+        "id": "zimmer",
+        "word": "Zimmer"
+      }
+    ],
+    "destination": "images/photos/zimmer.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic plain single ROOM with visible walls, floor, one window and one simple desk and chair, neutral beige interior, no kitchenette, no people, broad view of the room itself. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "balcony",
+    "words": [
+      {
+        "id": "balkon",
+        "word": "Balkon"
+      }
+    ],
+    "destination": "images/photos/balkon.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a small projecting residential BALCONY with clearly visible metal railing, outdoor floor and a glass door behind it, neutral concrete apartment facade, close view of balcony, no people. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "garden",
+    "words": [
+      {
+        "id": "garten",
+        "word": "Garten"
+      }
+    ],
+    "destination": "images/photos/garten.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a small residential garden, gravel path bordered by low leafy plants and simple stone planters with white flowers, softly overcast daylight, neutral stone and restrained natural foliage, no people, no text. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "house",
+    "words": [
+      {
+        "id": "haus",
+        "word": "Haus"
+      }
+    ],
+    "destination": "images/photos/haus.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one small detached ordinary HOUSE, clear pitched roof, front door, windows, complete exterior including ground, pale plaster and neutral gray roof, no people, house number, lettering or signs. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "mirror",
+    "words": [
+      {
+        "id": "spiegel",
+        "word": "Spiegel"
+      }
+    ],
+    "destination": "images/photos/spiegel.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one complete ordinary oval bathroom MIRROR with thin silver frame, reflecting only a plain light wall and soft daylight, no people, faces or extra objects. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "shower",
+    "words": [
+      {
+        "id": "dusche",
+        "word": "Dusche"
+      }
+    ],
+    "destination": "images/photos/dusche.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one clearly identifiable bathroom SHOWER with chrome shower head spraying fine streams of clear water, wall rail and mixer visible against neutral tile, no bath, person or writing. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "toilet",
+    "words": [
+      {
+        "id": "toilette",
+        "word": "Toilette"
+      }
+    ],
+    "destination": "images/photos/toilette.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary modern white ceramic TOILET with cistern, oval seat and lid raised enough to identify it, flush button without lettering, isolated and clean. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "sink",
+    "words": [
+      {
+        "id": "waschbecken",
+        "word": "Waschbecken"
+      }
+    ],
+    "destination": "images/photos/waschbecken.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary white ceramic bathroom WASHBASIN with chrome tap and drain visible, no countertop clutter, no kitchen, no mirror, no person. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "towel",
+    "words": [
+      {
+        "id": "handtuch",
+        "word": "Handtuch"
+      }
+    ],
+    "destination": "images/photos/handtuch.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one soft terrycloth HAND TOWEL neatly draped over a short wall rail, visible fluffy texture and woven border stripe, cream fabric, clearly not a blanket. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "soap",
+    "words": [
+      {
+        "id": "seife",
+        "word": "Seife"
+      }
+    ],
+    "destination": "images/photos/seife.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one small plain oval bar of white hand SOAP with a few natural little soap bubbles at its base, no packaging, embossed letters or logo. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "toothbrush",
+    "words": [
+      {
+        "id": "zahnbuerste",
+        "word": "Zahnbürste"
+      }
+    ],
+    "destination": "images/photos/zahnbuerste.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary manual TOOTHBRUSH with a slim pale gray handle and a small clearly bristled head, full brush visible diagonally, no toothpaste tube or lettering. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "toothpaste",
+    "words": [
+      {
+        "id": "zahnpasta",
+        "word": "Zahnpasta"
+      }
+    ],
+    "destination": "images/photos/zahnpasta.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one squeeze tube of TOOTHPASTE with its screw cap placed alongside it and a small smooth ribbon of white toothpaste emerging from the narrow nozzle, completely blank pale gray tube, no toothbrush, writing or logo. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "comb",
+    "words": [
+      {
+        "id": "kamm",
+        "word": "Kamm"
+      }
+    ],
+    "destination": "images/photos/kamm.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary black-gray hair COMB with many clearly spaced teeth, full comb visible at an angle, no brush, hair, person or writing. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "dryer",
+    "words": [
+      {
+        "id": "foehn",
+        "word": "Föhn"
+      }
+    ],
+    "destination": "images/photos/foehn.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one handheld electric HAIR DRYER with obvious circular air intake grille, short tapered blowing nozzle, downward handle and black power cord, pale gray casing, no words or logo. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "knife",
+    "words": [
+      {
+        "id": "messer",
+        "word": "Messer"
+      }
+    ],
+    "destination": "images/photos/messer.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary stainless-steel table KNIFE with gray handle and long gently pointed blade, full knife visible diagonally, no food, person or writing. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "fork",
+    "words": [
+      {
+        "id": "gabel",
+        "word": "Gabel"
+      }
+    ],
+    "destination": "images/photos/gabel.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary stainless-steel dining FORK with four clear tines and long handle, isolated diagonally, no food or text. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "spoon",
+    "words": [
+      {
+        "id": "loeffel",
+        "word": "Löffel"
+      }
+    ],
+    "destination": "images/photos/loeffel.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary stainless-steel tablespoon with clearly concave oval bowl and long handle, isolated diagonally, no food or text. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "plate",
+    "words": [
+      {
+        "id": "teller",
+        "word": "Teller"
+      }
+    ],
+    "destination": "images/photos/teller.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary empty white ceramic dinner PLATE with clearly visible raised rim, three-quarter top view so depth and circular shape are clear, no pattern or writing. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "glass",
+    "words": [
+      {
+        "id": "glas",
+        "word": "Glas"
+      }
+    ],
+    "destination": "images/photos/glas.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one empty clear drinking GLASS tumbler standing upright, subtle rim, transparent side walls and thick glass base clearly visible, no water or label, not a bottle. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "pot",
+    "words": [
+      {
+        "id": "topf",
+        "word": "Topf"
+      }
+    ],
+    "destination": "images/photos/topf.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary stainless-steel cooking POT with two short side handles, matching lid slightly tilted so the pot opening is visible, no food, person or writing. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "pan",
+    "words": [
+      {
+        "id": "pfanne",
+        "word": "Pfanne"
+      }
+    ],
+    "destination": "images/photos/pfanne.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary round shallow FRYING PAN with one long handle and dark inner cooking surface, top three-quarter view, no food or text. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "bowl",
+    "words": [
+      {
+        "id": "schuessel",
+        "word": "Schüssel"
+      }
+    ],
+    "destination": "images/photos/schuessel.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary empty white ceramic deep BOWL with smooth curved sides and clearly visible interior, three-quarter view, no handles or writing. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "kettle",
+    "words": [
+      {
+        "id": "wasserkocher",
+        "word": "Wasserkocher"
+      }
+    ],
+    "destination": "images/photos/wasserkocher.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary electric water KETTLE with a short pouring spout, handle, lid and small power base with cord, white body and steel accents, not a teapot, no text or markings. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "toaster",
+    "words": [
+      {
+        "id": "toaster",
+        "word": "Toaster"
+      }
+    ],
+    "destination": "images/photos/toaster.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary countertop two-slot electric TOASTER with two slices of pale toast protruding from its two slots, visible lowering lever and power cord, white and steel, no logo or words. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "coffee",
+    "words": [
+      {
+        "id": "kaffeemaschine",
+        "word": "Kaffeemaschine"
+      }
+    ],
+    "destination": "images/photos/kaffeemaschine.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary domestic drip-filter COFFEE MACHINE with obvious glass coffee carafe under a filter compartment, white and steel body, no cups, lettering or logos. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "broom",
+    "words": [
+      {
+        "id": "besen",
+        "word": "Besen"
+      }
+    ],
+    "destination": "images/photos/besen.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one complete ordinary household BROOM with a long wooden handle and visibly fanned straw bristles at the head, isolated diagonally, no dustpan or text. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "bucket",
+    "words": [
+      {
+        "id": "eimer",
+        "word": "Eimer"
+      }
+    ],
+    "destination": "images/photos/eimer.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary empty gray plastic BUCKET with an arched carrying handle and visible open interior, three-quarter view, no lettering or contents. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "vacuum",
+    "words": [
+      {
+        "id": "staubsauger",
+        "word": "Staubsauger"
+      }
+    ],
+    "destination": "images/photos/staubsauger.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one complete ordinary canister VACUUM CLEANER with visible flexible hose, rigid wand, floor suction head, main wheeled body and power cord, neutral gray, no logo or lettering. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "pillow",
+    "words": [
+      {
+        "id": "kissen",
+        "word": "Kissen"
+      }
+    ],
+    "destination": "images/photos/kissen.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one plump soft rectangular bed PILLOW with visible sewn edge and slightly indented fabric corners, plain off-white cotton, no bed or other textiles. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "blanket",
+    "words": [
+      {
+        "id": "decke",
+        "word": "Decke"
+      }
+    ],
+    "destination": "images/photos/decke.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one thick woven throw BLANKET loosely folded with a portion softly draping down and clear fringed edges, oatmeal knit texture, no rail, no pillow or bed, visibly heavier than a towel. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "dresser",
+    "words": [
+      {
+        "id": "kommode",
+        "word": "Kommode"
+      }
+    ],
+    "destination": "images/photos/kommode.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary low three-drawer wooden chest of DRAWERS, all three full-width horizontal drawers and their handles clearly visible, pale wood, no wardrobe doors or mirror. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "curtain",
+    "words": [
+      {
+        "id": "vorhang",
+        "word": "Vorhang"
+      }
+    ],
+    "destination": "images/photos/vorhang.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one pair of plain fabric window CURTAINS hanging from a simple rod, visible fabric folds and hem, drawn apart just enough to see a plain white window behind, neutral cream textiles. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "station",
+    "words": [
+      {
+        "id": "bahnhof",
+        "word": "Bahnhof"
+      }
+    ],
+    "destination": "images/photos/bahnhof.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic small railway STATION platform with a stationary passenger train visible beside the platform and canopy, no people, no readable signs, numbers or logos, neutral overcast daylight. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "bus",
+    "words": [
+      {
+        "id": "bus",
+        "word": "Bus"
+      }
+    ],
+    "destination": "images/photos/bus.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary modern city BUS, white and gray body, full vehicle at three-quarter angle, wide passenger windows and doors, blank destination panel and blank numberplate, no people or logos. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "stop",
+    "words": [
+      {
+        "id": "haltestelle",
+        "word": "Haltestelle"
+      }
+    ],
+    "destination": "images/photos/haltestelle.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic BUS STOP shelter with a bench beside a curb and a plain circular bus-stop pole marker, no bus, no people, absolutely no writing or numerals, neutral overcast daylight. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "calendar",
+    "words": [
+      {
+        "id": "termin",
+        "word": "Termin"
+      }
+    ],
+    "destination": "images/photos/termin.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a small tabletop appointment CALENDAR open beside one gray pen, neat blank grid with exactly one small discreet dark check mark, no letters or numbers anywhere, no hand or person; contextual association for an appointment. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "doctor",
+    "words": [
+      {
+        "id": "arzt",
+        "word": "Arzt"
+      }
+    ],
+    "destination": "images/photos/arzt.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic doctor's STETHOSCOPE neatly resting on a folded plain white medical coat, no doctor or person present, no text, logos or symbols; contextual association for a doctor, not just an isolated generic circle. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "pharmacy",
+    "words": [
+      {
+        "id": "apotheke",
+        "word": "Apotheke"
+      }
+    ],
+    "destination": "images/photos/apotheke.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic pharmacy INTERIOR with clean white counter, drawers and shelves holding generic completely unlabelled medicine cartons, one plain mortar and pestle clearly visible, no people, signage, logos or readable text. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "market",
+    "words": [
+      {
+        "id": "supermarkt",
+        "word": "Supermarkt"
+      }
+    ],
+    "destination": "images/photos/supermarkt.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic small grocery SUPERMARKET interior aisle with shelves of generic unbranded packaged food and a produce display at one end, neutral fixtures, no customers, labels or readable signs. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "bakery",
+    "words": [
+      {
+        "id": "baeckerei",
+        "word": "Bäckerei"
+      }
+    ],
+    "destination": "images/photos/baeckerei.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic bakery display COUNTER with several plain loaves and bread rolls behind clean glass, wicker bread baskets and neutral tiled wall, no people, prices, labels or signs. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "bank",
+    "words": [
+      {
+        "id": "bank",
+        "word": "Bank"
+      }
+    ],
+    "destination": "images/photos/bank.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic neutral bank BRANCH entrance with one obvious ATM inset next to glass entrance doors, blank dark ATM screen and unlabeled keypad, no people, logos, signs, numbers or readable writing. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "post",
+    "words": [
+      {
+        "id": "post",
+        "word": "Post"
+      }
+    ],
+    "destination": "images/photos/post.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic post-office service COUNTER with a few blank envelopes, plain parcel boxes and empty letter-sorting compartments behind, neutral gray and white, no people, logos, stamps or readable writing. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "car",
+    "words": [
+      {
+        "id": "auto",
+        "word": "Auto"
+      }
+    ],
+    "destination": "images/photos/auto.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one small ordinary modern passenger CAR with gray body and four wheels, full car three-quarter angle, blank license plate, no people, visible brand symbols or writing. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "bike",
+    "words": [
+      {
+        "id": "fahrrad",
+        "word": "Fahrrad"
+      }
+    ],
+    "destination": "images/photos/fahrrad.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one complete ordinary city BICYCLE with two wheels, pedals, saddle and handlebar, gray steel frame, no rider, logo or lettering, three-quarter angle. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "cheese",
+    "words": [
+      {
+        "id": "kaese",
+        "word": "Käse"
+      }
+    ],
+    "destination": "images/photos/kaese.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one triangular wedge of pale ivory firm CHEESE with a few natural holes and a natural rind, neutral white background, no plate or knife, no labels. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "roll",
+    "words": [
+      {
+        "id": "broetchen",
+        "word": "Brötchen"
+      }
+    ],
+    "destination": "images/photos/broetchen.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one small plain crusty BREAD ROLL with a central baked score and flour-dusted pale golden crust, clearly a single small roll not a long baguette or full loaf. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "apple",
+    "words": [
+      {
+        "id": "apfel",
+        "word": "Apfel"
+      }
+    ],
+    "destination": "images/photos/apfel.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one whole fresh pale yellow APPLE with a small brown stem, natural skin texture, isolated, no leaves, no stickers, not strongly red or green. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "bread",
+    "words": [
+      {
+        "id": "brot",
+        "word": "Brot"
+      }
+    ],
+    "destination": "images/photos/brot.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one ordinary rustic loaf of BREAD with two cut slices leaning against the loaf so the crumb is clearly visible, pale flour-dusted brown crust, no board or labels. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "egg",
+    "words": [
+      {
+        "id": "ei",
+        "word": "Ei"
+      }
+    ],
+    "destination": "images/photos/ei.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one whole white chicken EGG lying at a slight diagonal, naturally matte white shell, no egg cup, no cracks, no writing. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "water",
+    "words": [
+      {
+        "id": "wasser",
+        "word": "Wasser"
+      }
+    ],
+    "destination": "images/photos/wasser.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: clear drinking WATER pouring in a short delicate stream into a simple transparent tumbler, visible ripples and droplets, no bottle, hand, labels or people, neutral white studio backdrop. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "day",
+    "words": [
+      {
+        "id": "montag",
+        "word": "Montag"
+      }
+    ],
+    "destination": "images/photos/montag.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic plain weekly paper planner open on a desk with seven unlabelled columns, the first column discreetly marked by a small dark clip, NO words or numbers, no people; contextual association for Monday, not a literal readable calendar. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "month",
+    "words": [
+      {
+        "id": "januar",
+        "word": "Januar"
+      }
+    ],
+    "destination": "images/photos/januar.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic small frost-covered residential window with a completely unlettered blank desktop calendar standing beside it and soft winter light outside, no people, no readable text or digits; contextual winter scene for January. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "sun",
+    "words": [
+      {
+        "id": "sommer",
+        "word": "Sommer"
+      }
+    ],
+    "destination": "images/photos/sommer.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic quiet SUMMER scene: one light beige beach parasol and one empty pale folding chair on a bright sandy beach under strong gentle sunlight, no people, no text, neutral cream tones, restrained sky. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "register",
+    "words": [
+      {
+        "id": "kasse",
+        "word": "Kasse"
+      }
+    ],
+    "destination": "images/photos/kasse.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one compact retail cash REGISTER, tactile blank keys, small blank display and cash drawer slightly open showing empty compartments, gray and white, no text or numerals. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "receipt",
+    "words": [
+      {
+        "id": "beleg",
+        "word": "Beleg"
+      }
+    ],
+    "destination": "images/photos/beleg.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one small narrow thermal-paper purchase RECEIPT with a gently curled end and torn serrated edge, blank faint gray horizontal rules only, no readable writing, no digits, no money. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "idcard",
+    "words": [
+      {
+        "id": "ausweis",
+        "word": "Ausweis"
+      }
+    ],
+    "destination": "images/photos/ausweis.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one neutral plastic personal identity CARD inside a clear protective sleeve, gray placeholder rectangle where a photo would be, subtle blank ruled fields, absolutely no face, readable text, numbers, emblems or logos. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "card",
+    "words": [
+      {
+        "id": "karte",
+        "word": "Karte"
+      }
+    ],
+    "destination": "images/photos/karte.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one unbranded bank payment CARD with an obvious metallic smart chip and magnetic strip visible on a second edge turned slightly, matte gray, no text, digits or logos, no person. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "parcel",
+    "words": [
+      {
+        "id": "paket",
+        "word": "Paket"
+      }
+    ],
+    "destination": "images/photos/paket.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one sealed brown cardboard PARCEL ready to mail, clearly visible packing tape across the top and a completely blank white shipping-label rectangle on front, three-quarter angle. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "box",
+    "words": [
+      {
+        "id": "karton",
+        "word": "Karton"
+      }
+    ],
+    "destination": "images/photos/karton.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one empty brown corrugated cardboard BOX with all four top flaps open, visible hollow interior and cardboard edges, no labels or writing. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "warehouse",
+    "words": [
+      {
+        "id": "lager",
+        "word": "Lager"
+      }
+    ],
+    "destination": "images/photos/lager.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a realistic warehouse STORAGE interior with long metal shelving aisles holding neat plain cardboard boxes, no products on display for shoppers, no people, signs or lettering, soft daylight. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "invoice",
+    "words": [
+      {
+        "id": "rechnung",
+        "word": "Rechnung"
+      }
+    ],
+    "destination": "images/photos/rechnung.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one A4 commercial INVOICE sheet on a plain surface, blank gray column rules and header blocks suggesting an invoice but absolutely no readable letters, words or digits, paper clip at upper corner. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "customer",
+    "words": [
+      {
+        "id": "kunde",
+        "word": "Kunde"
+      },
+      {
+        "id": "kundin",
+        "word": "Kundin"
+      }
+    ],
+    "destination": "images/photos/kunde.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one realistic neutral shopping cart with an ordinary unbranded paper shopping bag inside it, empty shop entrance softly out of focus behind, no people, faces, writing or logos; contextual association for customer, NOT a person portrait. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "paperbag",
+    "words": [
+      {
+        "id": "tuete",
+        "word": "Tüte"
+      }
+    ],
+    "destination": "images/photos/tuete.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one upright kraft PAPER SHOPPING BAG with twisted paper handles and visible folded gussets, no logo, no writing, clearly paper not fabric. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "tag",
+    "words": [
+      {
+        "id": "preis",
+        "word": "Preis"
+      }
+    ],
+    "destination": "images/photos/preis.jpg",
+    "prompt": "Use case: product-mockup. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one plain hanging PRICE TAG with a punched hole and a thin string, gray-white card, absolutely blank with no currency symbol, words or numbers; contextual association for price. Backdrop: seamless clean warm-white studio background with a very soft natural contact shadow. One primary object only, apart from the essential parts explicitly described."
+  },
+  {
+    "key": "goods",
+    "words": [
+      {
+        "id": "ware",
+        "word": "Ware"
+      }
+    ],
+    "destination": "images/photos/ware.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: a small neat group of unbranded retail GOODS: a folded neutral towel, a sealed plain white bottle and two small plain cardboard packages on a neutral shop shelf, no writing or people. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  },
+  {
+    "key": "delivery",
+    "words": [
+      {
+        "id": "lieferung",
+        "word": "Lieferung"
+      }
+    ],
+    "destination": "images/photos/lieferung.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: square vocabulary flashcard image for a German A1 learning app. Style: convincing real photography, authentic natural materials and textures, sharp recognizable subject, NOT illustration, icon, vector graphic, cartoon or 3D render. Composition: entire subject visible, centered with clean generous margin, fills about 75% of square image, easy to identify on a phone. Lighting: soft diffuse daylight. Palette: neutral white, gray, natural beige/light wood; do not make blue, green, red or orange dominant. No readable text, letters, numerals, watermarks, logos, brand marks, price labels, people or faces. No collage or split panels. Keep the specific object's anatomy and real-world construction accurate. Subject: one freshly delivered sealed cardboard parcel resting neatly on a doormat beside a closed residential front door, ordinary real-life DELIVERY scene, no person, text or numbers. Backdrop: the realistic minimal environment needed for this subject, neutral and uncluttered; no unrelated decorative props."
+  }
+]
