@@ -1,5 +1,5 @@
 /* Cambia VERSION al publicar una actualización de archivos o contenido. */
-const VERSION='ddd-trainer-v1.3.1';
+const VERSION='ddd-trainer-v1.4.0';
 const BASE=new URL('./',self.location.href);
 const absolute=path=>new URL(path,BASE).href;
 const SHELL=['./','index.html','styles.css','i18n.json','manifest.webmanifest','js/app.js','js/core.js','js/storage.js','js/audio.js','images/icon.svg','images/icon-180.png','images/icon-192.png','images/icon-512.png','data/catalog.json','data/sources.json'];

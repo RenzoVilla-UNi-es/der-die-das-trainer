@@ -1,0 +1,533 @@
+{
+  "id": "21-vivienda",
+  "title": "Anuncios de vivienda: abreviaturas",
+  "stage": "p4",
+  "notes": "Los anuncios de pisos usan abreviaturas. Casi todas salen de las primeras letras de cada parte de la palabra, porque el alemán junta palabras: Einbau + Küche = EBK.\n\nTres formas de abreviar:\n1. Iniciales de cada parte: EFH, EBK, ZH, NK, EG, DG, ZKB.\n2. Cortar la palabra y poner punto: Zi. (Zimmer), Kü. (Küche).\n3. Letras sueltas de la palabra: Whg. (Wohnung), BLK (Balkon).\n\nPisos: todos terminan en G de Geschoss (nivel). EG = Erdgeschoss, planta baja (Erde = tierra). OG = Obergeschoss, piso de arriba (ober = arriba). DG = Dachgeschoss, ático (Dach = techo). Ojo: 1. OG es el primer piso encima de la planta baja; en Perú y gran parte de Latinoamérica se le llama segundo piso.\n\nZimmer: «3 Zi.» cuenta el salón y los dormitorios, no la cocina ni el baño. ZKB = Zimmer, Küche, Bad.\n\nDinero y tamaño: KM = Kaltmiete (alquiler sin gastos). NK = Nebenkosten (agua, calefacción, basura…). WM = Warmmiete = KM + NK. qm = Quadratmeter (m²).",
+  "cards": [
+    {
+      "id": "21-vivienda-001",
+      "type": "choice",
+      "prompt": "Un anuncio dice «EG». ¿En qué planta está la vivienda?",
+      "answers": [
+        "en la planta baja"
+      ],
+      "options": [
+        "en la planta baja",
+        "en el primer piso, encima de la planta baja",
+        "en el ático",
+        "en el sótano"
+      ],
+      "explanation": "EG = Erdgeschoss. Erde = tierra: es el piso a nivel del suelo. Termina en G de Geschoss (nivel).",
+      "speech": "EG: Erdgeschoss.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-002",
+      "type": "choice",
+      "prompt": "¿Qué significa «DG» en un anuncio?",
+      "answers": [
+        "ático"
+      ],
+      "options": [
+        "ático",
+        "planta baja",
+        "primer piso",
+        "garaje"
+      ],
+      "explanation": "DG = Dachgeschoss. Dach = techo: el piso que está bajo el techo.",
+      "speech": "DG: Dachgeschoss.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-003",
+      "type": "choice",
+      "prompt": "¿Qué significa «2. OG»?",
+      "answers": [
+        "el segundo piso encima de la planta baja"
+      ],
+      "options": [
+        "el segundo piso encima de la planta baja",
+        "dos habitaciones",
+        "dos baños",
+        "el segundo sótano"
+      ],
+      "explanation": "OG = Obergeschoss. Ober = arriba. Se cuenta desde la planta baja (EG): 1. OG, 2. OG… Ojo: 1. OG es el primer piso encima de la planta baja; en Perú y gran parte de Latinoamérica se le llama segundo piso. En Perú, 2. OG sería el «tercer piso».",
+      "speech": "zweites Obergeschoss.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-004",
+      "type": "text",
+      "prompt": "Escribe la abreviatura de «Erdgeschoss».",
+      "answers": [
+        "EG"
+      ],
+      "options": [],
+      "explanation": "Erd + Geschoss: la E de Erde y la G de Geschoss.",
+      "speech": "EG: Erdgeschoss.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-005",
+      "type": "text",
+      "prompt": "Escribe la abreviatura de «Dachgeschoss».",
+      "answers": [
+        "DG"
+      ],
+      "options": [],
+      "explanation": "Dach + Geschoss: la D de Dach y la G de Geschoss.",
+      "speech": "DG: Dachgeschoss.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-006",
+      "type": "choice",
+      "prompt": "EG, OG y DG: ¿qué tienen en común?",
+      "answers": [
+        "todas terminan en G de Geschoss (nivel)"
+      ],
+      "options": [
+        "todas terminan en G de Geschoss (nivel)",
+        "todas terminan en G de Garten (jardín)",
+        "todas terminan en G de Gebäude (edificio)",
+        "todas terminan en G de Garage (garaje)"
+      ],
+      "explanation": "Truco: la G final siempre es Geschoss = nivel. Solo cambia la primera letra: Erde (tierra), Ober (arriba), Dach (techo).",
+      "speech": "Erdgeschoss, Obergeschoss, Dachgeschoss.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-007",
+      "type": "choice",
+      "prompt": "¿Qué significa «EFH»?",
+      "answers": [
+        "casa para una familia"
+      ],
+      "options": [
+        "casa para una familia",
+        "piso con cocina empotrada",
+        "edificio para varias familias",
+        "habitación en un piso compartido"
+      ],
+      "explanation": "EFH = Einfamilienhaus: Ein (una) + Familie + Haus. Iniciales de cada parte.",
+      "speech": "EFH: Einfamilienhaus.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-008",
+      "type": "text",
+      "prompt": "¿Cómo se abrevia «Einfamilienhaus» en un anuncio?",
+      "answers": [
+        "EFH"
+      ],
+      "options": [],
+      "explanation": "Ein + Familien + Haus: E, F y H.",
+      "speech": "EFH: Einfamilienhaus.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-009",
+      "type": "choice",
+      "prompt": "«Whg.» es la abreviatura de…",
+      "answers": [
+        "Wohnung"
+      ],
+      "options": [
+        "Wohnung",
+        "Wohnzimmer",
+        "Waschmaschine",
+        "Warmmiete"
+      ],
+      "explanation": "Whg. = Wohnung (vivienda, piso o departamento). Aquí no son iniciales: son letras sueltas de la palabra, W-h-g, con punto.",
+      "speech": "Whg: Wohnung.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-010",
+      "type": "choice",
+      "prompt": "Un anuncio dice «3 Zi.». ¿Qué significa?",
+      "answers": [
+        "3 cuartos: salón y dormitorios, sin contar cocina ni baño"
+      ],
+      "options": [
+        "3 cuartos: salón y dormitorios, sin contar cocina ni baño",
+        "3 dormitorios, además del salón",
+        "3 cuartos contando cocina y baño",
+        "vivienda en el tercer piso"
+      ],
+      "explanation": "Zi. = Zimmer. En Alemania se cuentan el salón y los dormitorios; la cocina y el baño no. «3 Zi.» suele ser salón + 2 dormitorios.",
+      "speech": "drei Zimmer.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-011",
+      "type": "text",
+      "prompt": "Abrevia «Zimmer» como en los anuncios.",
+      "answers": [
+        "Zi.",
+        "Zi"
+      ],
+      "options": [],
+      "explanation": "Se corta la palabra y se pone un punto: Zi.",
+      "speech": "Zi: Zimmer.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-012",
+      "type": "choice",
+      "prompt": "«2 ZKB» en un anuncio significa…",
+      "answers": [
+        "2 cuartos, cocina y baño"
+      ],
+      "options": [
+        "2 cuartos, cocina y baño",
+        "2 cuartos con calefacción y balcón",
+        "2 cocinas y baño",
+        "zona centro, cocina y balcón"
+      ],
+      "explanation": "ZKB = Zimmer, Küche, Bad: cuarto(s), cocina y baño. Iniciales de tres palabras.",
+      "speech": "zwei Zimmer, Küche, Bad.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-013",
+      "type": "choice",
+      "prompt": "«Kü.» en un anuncio es…",
+      "answers": [
+        "Küche"
+      ],
+      "options": [
+        "Küche",
+        "Kühlschrank",
+        "Kunde",
+        "Kuchen"
+      ],
+      "explanation": "Kü. = Küche (cocina). Se corta la palabra y se pone un punto.",
+      "speech": "Kü: Küche.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-014",
+      "type": "choice",
+      "prompt": "¿Qué significa «EBK»?",
+      "answers": [
+        "cocina empotrada: ya viene instalada con muebles y aparatos"
+      ],
+      "options": [
+        "cocina empotrada: ya viene instalada con muebles y aparatos",
+        "cocina pequeña sin aparatos",
+        "cocina compartida con otros vecinos",
+        "comedor separado de la cocina"
+      ],
+      "explanation": "EBK = Einbauküche: Einbau (instalado dentro) + Küche. Iniciales de cada parte: E, B, K.",
+      "speech": "EBK: Einbauküche.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-015",
+      "type": "text",
+      "prompt": "¿Cómo se abrevia «Einbauküche»?",
+      "answers": [
+        "EBK"
+      ],
+      "options": [],
+      "explanation": "Ein + Bau + Küche: E, B y K.",
+      "speech": "EBK: Einbauküche.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-016",
+      "type": "choice",
+      "prompt": "¿Por qué conviene buscar «EBK» en un anuncio en Alemania?",
+      "answers": [
+        "porque muchas viviendas se alquilan sin cocina"
+      ],
+      "options": [
+        "porque muchas viviendas se alquilan sin cocina",
+        "porque significa que la cocina es nueva",
+        "porque solo las casas EFH tienen cocina",
+        "porque la cocina está en otra planta"
+      ],
+      "explanation": "En Alemania es frecuente que el piso se alquile sin cocina: hay que comprarla e instalarla. Con EBK ya viene puesta.",
+      "speech": "Die Wohnung hat eine Einbauküche.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-017",
+      "type": "choice",
+      "prompt": "«BLK» en un anuncio es…",
+      "answers": [
+        "balcón"
+      ],
+      "options": [
+        "balcón",
+        "baño",
+        "bloque de pisos",
+        "bodega"
+      ],
+      "explanation": "BLK = Balkon. Letras sueltas de la palabra: B-L-K. También verás «Blk.» o «Balk.».",
+      "speech": "Balkon.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-018",
+      "type": "choice",
+      "prompt": "¿Qué significa «ZH»?",
+      "answers": [
+        "calefacción central"
+      ],
+      "options": [
+        "calefacción central",
+        "zona centro",
+        "cuarto central",
+        "dos habitaciones"
+      ],
+      "explanation": "ZH = Zentralheizung: Zentral + Heizung (calefacción). Iniciales de cada parte.",
+      "speech": "ZH: Zentralheizung.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-019",
+      "type": "text",
+      "prompt": "¿Cómo se abrevia «Zentralheizung»?",
+      "answers": [
+        "ZH"
+      ],
+      "options": [],
+      "explanation": "Zentral + Heizung: Z y H.",
+      "speech": "ZH: Zentralheizung.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-020",
+      "type": "choice",
+      "prompt": "«NK» en un anuncio son…",
+      "answers": [
+        "gastos adicionales: agua, calefacción, basura…"
+      ],
+      "options": [
+        "gastos adicionales: agua, calefacción, basura…",
+        "el alquiler sin gastos",
+        "la fianza",
+        "el número de cuartos"
+      ],
+      "explanation": "NK = Nebenkosten: Neben (al lado, adicional) + Kosten (costes). Se pagan además del alquiler.",
+      "speech": "NK: Nebenkosten.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-021",
+      "type": "choice",
+      "prompt": "«KM» (Kaltmiete) es…",
+      "answers": [
+        "el alquiler sin gastos adicionales"
+      ],
+      "options": [
+        "el alquiler sin gastos adicionales",
+        "el alquiler con todos los gastos",
+        "solo la calefacción",
+        "la fianza"
+      ],
+      "explanation": "KM = Kaltmiete: alquiler «frío», sin agua, calefacción ni otros gastos (NK).",
+      "speech": "KM: Kaltmiete.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-022",
+      "type": "choice",
+      "prompt": "«WM» (Warmmiete) es…",
+      "answers": [
+        "el alquiler con los gastos: KM + NK"
+      ],
+      "options": [
+        "el alquiler con los gastos: KM + NK",
+        "el alquiler sin gastos",
+        "solo el agua caliente",
+        "el precio por metro cuadrado"
+      ],
+      "explanation": "WM = Warmmiete: alquiler «caliente», con los gastos incluidos. Warmmiete = Kaltmiete + Nebenkosten.",
+      "speech": "Warmmiete ist Kaltmiete plus Nebenkosten.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-023",
+      "type": "text",
+      "prompt": "Anuncio: «KM 620 € + 180 € NK». ¿Cuánto pagas al mes en total (WM), en euros?",
+      "answers": [
+        "800"
+      ],
+      "options": [],
+      "explanation": "620 € de alquiler (KM) + 180 € de gastos (NK) = 800 € de Warmmiete.",
+      "speech": "Achthundert Euro Warmmiete.",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "21-vivienda-024",
+      "type": "choice",
+      "prompt": "«qm» en un anuncio significa…",
+      "answers": [
+        "metros cuadrados"
+      ],
+      "options": [
+        "metros cuadrados",
+        "cuartos",
+        "plantas",
+        "metros de altura"
+      ],
+      "explanation": "qm = Quadratmeter: Q de Quadrat y m de Meter. También se escribe m².",
+      "speech": "Quadratmeter.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-025",
+      "type": "choice",
+      "prompt": "¿Qué forma de abreviar usa «Zi.»?",
+      "answers": [
+        "cortar la palabra y poner punto"
+      ],
+      "options": [
+        "cortar la palabra y poner punto",
+        "iniciales de cada parte",
+        "letras sueltas de la palabra"
+      ],
+      "explanation": "Zi. viene de Zimmer: se corta y se pone punto. Igual que Kü. (Küche).",
+      "speech": "Zi: Zimmer.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-026",
+      "type": "choice",
+      "prompt": "¿Qué forma de abreviar usa «EBK»?",
+      "answers": [
+        "iniciales de cada parte"
+      ],
+      "options": [
+        "iniciales de cada parte",
+        "cortar la palabra y poner punto",
+        "letras sueltas de la palabra"
+      ],
+      "explanation": "Ein + Bau + Küche: la primera letra de cada parte. Igual que EFH, ZH, NK, EG y DG.",
+      "speech": "EBK: Einbauküche.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-027",
+      "type": "choice",
+      "prompt": "¿Qué forma de abreviar usa «Whg.»?",
+      "answers": [
+        "letras sueltas de la palabra"
+      ],
+      "options": [
+        "letras sueltas de la palabra",
+        "iniciales de cada parte",
+        "cortar la palabra y poner punto"
+      ],
+      "explanation": "Wohnung es una sola palabra; se toman letras sueltas: W-h-g. Igual que BLK (Balkon).",
+      "speech": "Whg: Wohnung.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-028",
+      "type": "choice",
+      "prompt": "Anuncio: «3-Zi.-Whg., 1. OG, 72 qm, EBK, BLK, KM 690 € + 170 € NK». ¿En qué planta está?",
+      "answers": [
+        "en el primer piso encima de la planta baja"
+      ],
+      "options": [
+        "en el primer piso encima de la planta baja",
+        "en la planta baja",
+        "en el ático",
+        "en el tercer piso"
+      ],
+      "explanation": "1. OG = erstes Obergeschoss. Ojo: 1. OG es el primer piso encima de la planta baja; en Perú y gran parte de Latinoamérica se le llama segundo piso.",
+      "speech": "Die Wohnung liegt im ersten Obergeschoss.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-029",
+      "type": "choice",
+      "prompt": "Anuncio: «3-Zi.-Whg., 1. OG, 72 qm, EBK, BLK, KM 690 € + 170 € NK». ¿Tiene cocina?",
+      "answers": [
+        "sí, cocina empotrada (EBK)"
+      ],
+      "options": [
+        "sí, cocina empotrada (EBK)",
+        "no, solo tiene balcón",
+        "no lo dice el anuncio",
+        "sí, pero sin aparatos"
+      ],
+      "explanation": "EBK = Einbauküche: la cocina ya viene instalada con muebles y aparatos.",
+      "speech": "Die Wohnung hat eine Einbauküche.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-030",
+      "type": "text",
+      "prompt": "Anuncio: «3-Zi.-Whg., 1. OG, 72 qm, EBK, BLK, KM 690 € + 170 € NK». ¿Cuánto es la Warmmiete, en euros?",
+      "answers": [
+        "860"
+      ],
+      "options": [],
+      "explanation": "Warmmiete = KM + NK = 690 € + 170 € = 860 €.",
+      "speech": "Achthundertsechzig Euro Warmmiete.",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "21-vivienda-031",
+      "type": "choice",
+      "prompt": "Anuncio: «EFH, 120 qm, 4 Zi., Garten, ZH». ¿Qué tipo de vivienda es?",
+      "answers": [
+        "una casa para una familia"
+      ],
+      "options": [
+        "una casa para una familia",
+        "un piso en un edificio",
+        "una habitación compartida",
+        "un ático"
+      ],
+      "explanation": "EFH = Einfamilienhaus. Además: 120 metros cuadrados, 4 cuartos, jardín y calefacción central.",
+      "speech": "Ein Einfamilienhaus mit Garten.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-032",
+      "type": "order",
+      "prompt": "Ordena la frase: «El piso está en la planta baja.»",
+      "answers": [
+        "Die Wohnung liegt im Erdgeschoss."
+      ],
+      "options": [],
+      "tokens": [
+        "Die",
+        "Wohnung",
+        "liegt",
+        "im",
+        "Erdgeschoss."
+      ],
+      "explanation": "El verbo conjugado (liegt) va en segunda posición. Im = in dem.",
+      "speech": "Die Wohnung liegt im Erdgeschoss.",
+      "errorType": "frase"
+    },
+    {
+      "id": "21-vivienda-033",
+      "type": "order",
+      "prompt": "Ordena la frase: «El piso tiene cocina empotrada.»",
+      "answers": [
+        "Die Wohnung hat eine Einbauküche."
+      ],
+      "options": [],
+      "tokens": [
+        "Die",
+        "Wohnung",
+        "hat",
+        "eine",
+        "Einbauküche."
+      ],
+      "explanation": "Hat va en segunda posición. Einbauküche es femenina (die); después de haben va en acusativo y eine no cambia.",
+      "speech": "Die Wohnung hat eine Einbauküche.",
+      "errorType": "frase"
+    }
+  ]
+}

@@ -42,6 +42,18 @@ Wiktionary es una obra colaborativa de sus contribuidores bajo CC BY-SA. Las URL
 | Mensajes | Modelos delimitados y huecos, no corrección de cualquier redacción. Confirmar trato, saludo y despedida exigidos. |
 | Nivel y orden | No se recibió el índice real. Acusativo, formularios y mensajes son introducciones. Confirmar cuándo enseñarlos. |
 
+### Anuncios de vivienda (21-vivienda.json)
+
+Abreviaturas contrastadas el 10-12-2026 con glosarios universitarios de búsqueda de piso: [TUM](https://www.tum.de/en/studies/during-your-studies/living-and-working/accommodations/tips-for-finding-accommodation/glossary-of-abbreviations), [Uni Heidelberg](https://www.uni-heidelberg.de/de/lexikon-der-wohnungssuche), [KIT](https://bgu.kit.edu/english/4588.php) y [Uni Münster](https://www.uni-muenster.de/leben/abkuerzungsverzeichnis.html). Coinciden en EG, OG, DG, Whg., Zi., ZKB, EBK, ZH, NK y qm.
+
+| Asunto | Decisión actual y punto a confirmar |
+| --- | --- |
+| Zimmer | «3 Zi.» cuenta salón y dormitorios, no cocina ni baño. Se explica así porque «habitaciones» en español suele entenderse como dormitorios. |
+| Numeración de pisos | 1. OG = primer piso encima de la planta baja; en Perú y gran parte de Latinoamérica, «segundo piso». Confirmar cómo lo explica el curso. |
+| BLK | Los anuncios también usan Blk. o Balk.; la tarjeta usa BLK como en el material de clase. |
+| KM, WM, ZKB | Añadidas porque son necesarias para leer el precio y la distribución; no venían en la lista inicial. |
+| Ejercicio 22 del libro | No se copió su anuncio; los anuncios de práctica son propios. |
+
 ## Imágenes posiblemente ambiguas
 
 Las 115 tarjetas utilizan ahora imágenes generadas de aspecto fotográfico, con fondo despejado y tonos naturales. Son 113 imágenes diferentes: Kuli/Kugelschreiber comparten el bolígrafo y Kunde/Kundin comparten una asociación de compra. No proceden de una cámara ni del libro. Los prompts se conservan en scripts/photo-prompts.json. Se mantienen los 115 SVG originales como respaldo y después se usa el emoji si también falla el dibujo.

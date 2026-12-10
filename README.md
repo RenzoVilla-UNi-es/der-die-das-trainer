@@ -26,7 +26,7 @@ El servidor también escucha en la red local. HTTP por LAN sirve para ver el dis
 ## Qué incluye
 
 - 115 sustantivos, de los que 80 son de casa y aula, con imágenes generadas de estilo fotográfico en JPEG de 512 × 512. SVG originales y emojis como respaldo. Paquetes adicionales de trabajo, ciudad, comida y tiempo.
-- 20 lecciones y 498 ejercicios propios, además de las tarjetas dinámicas de nombre/artículo y plural. 19 verbos con las seis formas del presente.
+- 21 lecciones y 531 ejercicios propios (incluye abreviaturas de anuncios de vivienda), además de las tarjetas dinámicas de nombre/artículo y plural. 19 verbos con las seis formas del presente.
 - Cuatro fases, con seis escalones dentro de la tercera. Cada puerta se abre con al menos 8/10 en el mini-examen anterior. Un examen incompleto no desbloquea nada. El examen mezclado utiliza lo desbloqueado.
 - Sustantivos: identificar el objeto con cuatro opciones o escritura, elegir artículo, ver siempre la corrección con plural, traducción, ejemplo y regla. Pistas progresivas al escribir. Plurales en tarjetas separadas.
 - Verbos: significado antes de conjugación, comenzando por sein/haben; selector dentro de su lección. Frases para ordenar, preguntas, negación, acusativo introductorio, formularios ficticios y mensajes con huecos.

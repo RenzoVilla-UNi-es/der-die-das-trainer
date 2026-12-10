@@ -24,8 +24,9 @@ Contenido original para un estudiante hispanohablante A1 inicial. No se ha recib
 | Los 14 campos de un formulario ficticio | 18-formularios.json | 4 | Introducción, 28 tarjetas |
 | Enfermedad, cancelar cita y presentación | 19-mensajes.json | 4 | Modelos y huecos, 12 tarjetas |
 | Caja de tienda/gasolinera | 20-caja.json | 4 | Incluido, 4 tarjetas adicionales |
+| Anuncios de vivienda: EG/OG/DG, EFH, Whg., Zi., Kü., EBK, BLK, ZH, NK, qm (+ KM, WM, ZKB) | 21-vivienda.json | 4 | Incluido, 33 tarjetas; anuncios de práctica propios |
 
-Total: **498 ejercicios en 20 lecciones**. Las cuatro tarjetas de caja se incluyen en el examen de fase 4 junto con las otras lecciones; no forman una puerta propia.
+Total: **531 ejercicios en 21 lecciones**. Las cuatro tarjetas de caja se incluyen en el examen de fase 4 junto con las otras lecciones; no forman una puerta propia.
 
 Los 115 sustantivos están en data/nouns/: casa.json, aula.json, trabajo.json, ciudad.json, comida.json y tiempo.json. Casa y aula suman exactamente 80. Cada sustantivo genera una tarjeta de nombre/artículo y, cuando hay plural en el sentido elegido, otra de plural. Todos tienen ilustración, emoji de respaldo, traducción, ejemplo y regla o recurso de memoria.
 
