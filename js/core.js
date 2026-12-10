@@ -25,3 +25,38 @@ export function validateCustom(words){
 export function parseClassList(text,t){
  return text.split(/\r?\n/).filter(x=>x.trim()).map((line,i)=>{const m=line.trim().match(/^(der|das|die)\s+([^,]+),\s*(?:die\s+)?([^,]+),\s*(.+)$/u);if(!m){const error=Error(t('pasteError',{line:i+1}));error.name='ClassListError';throw error;}return {word:m[2].trim(),articles:[m[1]],pluralForms:m[3].trim()==='—'?[]:m[3].trim().split('/').map(s=>s.trim().replace(/^die\s+/,'')),singularOnly:m[3].trim()==='—',translation:m[4].trim(),example:t('personalExample',{word:m[2].trim()}),rule:t('personalRule'),lesson:'personal'};});
 }
+// Plurales: distractores creíbles de la misma palabra y patrón para explicar la corrección.
+const UMLAUT={a:'ä',o:'ö',u:'ü',A:'Ä',O:'Ö',U:'Ü'};
+const lowDe=s=>String(s).toLocaleLowerCase('de-DE');
+export function umlaut(word){
+ const end=(word.match(/(e|el|er|en|em)$/u)||[''])[0],stem=word.slice(0,word.length-end.length);
+ // Préstamos y sufijos que nunca llevan Umlaut en plural: Sofa, Karton, Wohnung, Toaster…
+ if(/[aeiouy]$/iu.test(stem)||/oa|ea|ee/iu.test(stem)||/(ung|ion|in|ei|heit|keit|schaft|on|al|at|et|ett|ent|op|od|ik|ur|ar|or)$/iu.test(stem))return null;
+ const last=[...stem.matchAll(/au|äu|eu|ei|ie|[aeiouäöüy]/giu)].at(-1);if(!last)return null;
+ const g=last[0],r=/^au$/iu.test(g)?(g[0]==='A'?'Ä':'ä')+g[1]:UMLAUT[g];if(!r)return null;
+ return stem.slice(0,last.index)+r+stem.slice(last.index+g.length)+end;
+}
+const removeUmlaut=w=>w.replace(/[äöüÄÖÜ]/gu,c=>({ä:'a',ö:'o',ü:'u',Ä:'A',Ö:'O',Ü:'U'})[c]);
+export function pluralDistractors(w,count=3,random=Math.random){
+ const s=w.word,p=w.plural,u=umlaut(s),blocked=new Set([...w.pluralForms,...(w.notPluralDistractors||[])].map(lowDe));
+ const mix=list=>list.filter(Boolean).map(x=>[random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+ let strong,weak;
+ const plusS=/[sßxz]$/u.test(s)?null:s+'s';
+ if(/e$/u.test(s)){strong=[s,plusS,s+'r',s+'n',u,u&&u+'n'];weak=[];}
+ else if(/(el|er)$/u.test(s)){strong=[s,s+'n',plusS,u,u&&u+'n'];weak=[s+'e',s+'er'];}
+ else if(/en$/u.test(s)){strong=[s,plusS,u,u&&u+'s'];weak=[s+'e',s+'er',s+'en'];}
+ else{strong=[s,s+'e',s+'er',s+'en',plusS,u,u&&u+'e',u&&u+'er'];weak=[];}
+ // Casi aciertos: el plural correcto con el Umlaut cambiado o con -n de más.
+ const near=mix([/[äöü]/iu.test(p)?removeUmlaut(p):u&&umlaut(p),/(e|el|er)$/u.test(p)?p+'n':null]);
+ const picked=[],seen=new Set(blocked);const add=x=>{if(x&&!seen.has(lowDe(x))){seen.add(lowDe(x));picked.push(x);}};
+ add(near[0]);mix(strong).forEach(add);near.slice(1).forEach(add);mix(weak).forEach(add);
+ return picked.slice(0,count);
+}
+export function pluralPattern(singular,plural){
+ const s=lowDe(singular),p=lowDe(plural),u=umlaut(singular)&&lowDe(umlaut(singular));
+ if(p===s)return {type:'same'};
+ if(u&&p===u)return {type:'umlaut'};
+ if(u&&p.startsWith(u))return {type:'umlautSuffix',suffix:plural.slice(u.length)};
+ if(p.startsWith(s))return {type:'suffix',suffix:plural.slice(s.length)};
+ return null;
+}

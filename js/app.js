@@ -1,4 +1,4 @@
-import {TYPES,normalize,matches,shuffle,dayKey,updateLeitner,unlocked,recordDay,currentStreak,reviewOrder,validateCustom,parseClassList} from './core.js';
+import {TYPES,normalize,matches,shuffle,dayKey,updateLeitner,unlocked,recordDay,currentStreak,reviewOrder,validateCustom,parseClassList,pluralDistractors,pluralPattern} from './core.js';
 import {read,save,getPhoto,putPhoto,removePhoto,compressPhoto,allPhotos,validBackupState} from './storage.js';
 import * as audio from './audio.js';
 
@@ -8,7 +8,7 @@ const attr=escape;
 let strings,catalog,nouns,lessons,verbs,exerciseMap,state,custom,session=null,current=null,view='home',lastSummary=null,photoUrl=null,installPrompt=null,offlineReady=false,updatePending=false,timer;
 let filters={category:'',lesson:''};
 function selectLocale(data){document.documentElement.lang='es';return data.es;}
-function t(key,params={}){let value=key.split('.').reduce((x,k)=>x?.[k],strings);if(typeof value!=='string')return key;return value.replace(/\{(\w+)\}/g,(_,k)=>params[k]??'');}
+function t(key,params={}){const lookup=k=>k.split('.').reduce((x,part)=>x?.[part],strings);let value=params.count===1&&typeof lookup(key+'One')==='string'?lookup(key+'One'):lookup(key);if(typeof value!=='string')return key;return value.replace(/\{(\w+)\}/g,(_,k)=>params[k]??'');}
 const e=(key,params)=>escape(t(key,params));
 function toast(key,params,raw=false){const node=$('#toast');node.textContent=raw?key:t(key,params);node.hidden=false;clearTimeout(toast.timeout);toast.timeout=setTimeout(()=>node.hidden=true,4500);}
 function persist(){if(!save(state,custom))toast('storageError');}
@@ -67,7 +67,7 @@ function startSession(mode,stageId=null,lessonId=null,errorType=null){
  view='study';if(location.hash!=='#study')location.hash='study';newCard();clearInterval(timer);timer=setInterval(tick,1000);
 }
 function tick(){if(!session)return;const left=Math.max(0,Math.ceil((session.deadline-Date.now())/1000));const clock=$('#clock');if(clock)clock.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');if(!left){toast('timeUp');finishSession();}}
-function newCard(){if(!session)return;if(session.index>=session.queue.length){finishSession();return;}const unit=session.queue[session.index];current={unit,attempts:0,nameOK:true,articleOK:true,choice:null,answer:'',phase:unit.kind==='noun'?(unit.articleOnly?'article':'name'):'question',tokens:[],responded:false,typing:unit.kind==='plural'&&!session.exam&&(state.cards[unit.key]?.box||0)>=3};study();if(current.typing)$('#answer-input')?.focus();if(unit.kind==='listening')audio.speak(unit.word.word);}
+function newCard(){if(!session)return;if(session.index>=session.queue.length){finishSession();return;}const unit=session.queue[session.index];current={unit,attempts:0,nameOK:true,articleOK:true,choice:null,answer:'',phase:unit.kind==='noun'?(unit.articleOnly?'article':'name'):'question',tokens:[],responded:false,typing:unit.kind==='plural'&&!session.exam&&(state.cards[unit.key]?.box||0)>=3};study();if(current.typing)$('#answer-input')?.focus();if(unit.kind==='listening')audio.speak(unit.word.word);else if(unit.card?.listen)audio.speak(unit.card.listen);}
 function sessionTop(){return `<div class="session-bar"><span>${e(session.exam?'exam':'session')} · ${e('countProgress',{count:session.index+1,total:session.queue.length})}</span><span id="clock">5:00</span>${button('finish','finish','','small quiet')}</div><progress value="${session.index}" max="${session.queue.length}" aria-label="${e('session')}"></progress>`;}
 function object(w){return `<div class="object" data-photo="${attr(w.id)}">${w.image?`<img src="${attr(w.image)}" ${w.fallbackImage?`data-fallback="${attr(w.fallbackImage)}"`:''} alt="${e('imageAlt')}"><span class="emoji" role="img" aria-label="${e('imageAlt')}" hidden>${escape(w.emoji)}</span>`:`<span class="emoji" role="img" aria-label="${e('imageAlt')}">${escape(w.emoji)}</span>`}</div>${w.imageContext?`<p class="image-context">${e('imageContext',{context:w.imageContext})}</p>`:''}`;}
 function characters(){return `<div class="chars" aria-label="ä ö ü ß">${['ä','ö','ü','ß'].map(c=>`<button type="button" data-action="char" data-char="${c}">${c}</button>`).join('')}</div>`;}
@@ -84,7 +84,7 @@ function study(){
  }else if(u.kind==='listening')body=`<p class="step">${e('articleStep')}</p><div class="object" aria-hidden="true"><span class="emoji">♫</span></div><h2>${e('soundPrompt')}</h2>${button('listen','listen-question','','full')}<p class="hint" id="speech-status"></p>${articleOptions()}`;
  else if(u.kind==='plural'&&current.typing)body=`<p class="step">${e('pluralLabel')}</p><h2>${e('pluralPrompt',{word:w.word})}</h2>${textForm('pluralWrite')}`;
  else if(u.kind==='plural'){
-  const opts=current.options||(current.options=shuffle([w.plural,...shuffle(allNouns().filter(n=>!n.singularOnly&&!w.pluralForms.includes(n.plural))).slice(0,3).map(n=>n.plural)]));body=`<p class="step">${e('pluralLabel')}</p><h2>${e('pluralPrompt',{word:w.word})}</h2>${choices(opts)}`;
+  const opts=current.options||(current.options=shuffle([w.plural,...pluralDistractors(w)]));body=`<p class="step">${e('pluralLabel')}</p><h2>${e('pluralPrompt',{word:w.word})}</h2>${choices(opts)}`;
  }else{
   const c=u.card;body=`<p class="step">${escape(u.lesson.title)}</p><h2>${escape(c.prompt)}</h2>`;
   if(c.type==='choice')body+=choices(current.options||(current.options=shuffle(c.options)));
@@ -93,7 +93,7 @@ function study(){
    body+=`<p class="muted">${e('order')}</p><div class="sentence" aria-live="polite">${current.tokens.map(i=>`<button data-action="remove-token" data-index="${i}">${escape(c.tokens[i])}</button>`).join('')}</div><div class="token-bank">${current.orderOptions.map(({text,i})=>`<button data-action="token" data-index="${i}" ${current.tokens.includes(i)?'disabled':''}>${escape(text)}</button>`).join('')}</div><div class="row">${button('clear','clear-tokens')}${button('check','order-check','','primary')}</div>`;
   }else body+=textForm('answer',c.inputMode==='numeric');
  }
- render(sessionTop()+`<section class="card study-card">${u.retry?`<p class="notice">${e('retryNotice')}</p>`:session.advance?`<p class="notice">${e('advanceReview')}</p>`:''}${body}${!session.exam?`<div class="row between" style="margin-top:20px">${button('known','known','','small quiet')}${u.kind==='exercise'?button('listen','listen-question','','small quiet'):''}</div>`:''}</section>`,true);tick();
+ render(sessionTop()+`<section class="card study-card">${u.retry?`<p class="notice">${e('retryNotice')}</p>`:session.advance?`<p class="notice">${e('advanceReview')}</p>`:''}${body}${!session.exam?`<div class="row between" style="margin-top:20px">${button('known','known','','small quiet')}${u.kind==='exercise'&&u.card.listen?button('listen','listen-question','','small quiet'):''}</div>`:''}</section>`,true);tick();
 }
 function imageFailed(event){const img=event.currentTarget;if(img.dataset.fallback){const fallback=img.dataset.fallback;delete img.dataset.fallback;img.src=fallback;return;}img.hidden=true;if(img.nextElementSibling)img.nextElementSibling.hidden=false;img.removeEventListener('error',imageFailed);}
 async function bindImages(){const images=$('#main').querySelectorAll('img');images.forEach(img=>img.addEventListener('error',imageFailed));const target=$('[data-photo]');if(!target)return;const id=target.dataset.photo;try{const blob=await getPhoto(id);if(blob&&target.isConnected){photoUrl=URL.createObjectURL(blob);target.innerHTML=`<img src="${photoUrl}" alt="${e('imageAlt')}">`;}}catch{}}
@@ -114,7 +114,8 @@ function answer(value){if(!session||current.responded)return;const u=current.uni
  }
  recordDay(state);session.consecutive=ok?session.consecutive+1:0;audio.effect(ok,session.consecutive);persist();correction();
 }
-function correction(){const u=current.unit,w=u.word;let detail='',speech='';if(w){const article=w.articles[0];detail=`<div class="word ${article}" lang="de">${shape(article)} ${escape(article)} ${escape(w.word)}</div>${w.articles.length>1?`<p class="${w.articles[1]}" lang="de">${escape(w.articles[1])} ${escape(w.word)} ✓</p>`:''}<p class="plural answer-line" lang="de">${shape('plural')} ${w.singularOnly?e('singularOnly'):'die '+w.pluralForms.map(escape).join(' / die ')}</p><p>${escape(w.translation)}</p><p lang="de">${escape(w.example)}</p><p class="rule">${escape(w.rule)}</p>`;speech=article+' '+w.word+'. '+(w.singularOnly?'':'Die '+w.plural+'.');}
+function patternMarkup(w){if(w.singularOnly)return '';const p=pluralPattern(w.word,w.plural);if(!p)return '';const label=p.type==='same'?t('patternSame'):p.type==='umlaut'?t('patternUmlaut'):p.type==='umlautSuffix'?t('patternUmlautSuffix',{suffix:'-'+p.suffix}):'-'+p.suffix;return `<p class="pattern">${e('pluralPattern',{pattern:label})} <span lang="de">(${escape(w.word)} → ${escape(w.plural)})</span></p>`;}
+function correction(){const u=current.unit,w=u.word;let detail='',speech='';if(w){const article=w.articles[0];detail=`<div class="word ${article}" lang="de">${shape(article)} ${escape(article)} ${escape(w.word)}</div>${w.articles.length>1?`<p class="${w.articles[1]}" lang="de">${escape(w.articles[1])} ${escape(w.word)} ✓</p>`:''}<p class="plural answer-line" lang="de">${shape('plural')} ${w.singularOnly?e('singularOnly'):'die '+w.pluralForms.map(escape).join(' / die ')}</p>${patternMarkup(w)}<p>${escape(w.translation)}</p><p lang="de">${escape(w.example)}</p><p class="rule">${escape(w.rule)}</p>`;speech=article+' '+w.word+'. '+(w.singularOnly?'':'Die '+w.plural+'.');}
  else{const c=u.card;detail=`<p class="answer-line" lang="de">${escape(c.answers[0])}</p><p class="rule">${escape(c.explanation)}</p>`;speech=c.speech;}
  const failedValue=u.kind==='noun'?(current.articleOK?current.wrongName:current.choice):current.choice;
  const failedChoice=!current.ok&&failedValue&&failedValue!=='__unknown'?`<p class="correction-choice">${e('yourChoice')}: <s>${escape(failedValue)}</s></p>`:'';
@@ -139,9 +140,9 @@ document.addEventListener('click',async event=>{
  else if(a==='finish')finishSession();else if(a==='next')next();else if(a==='name')submitName(b.dataset.value);else if(a==='article'||a==='answer')answer(b.dataset.value);else if(a==='unknown'){if(current?.unit.kind==='noun'&&current.phase==='name')submitName('__unknown');else answer('__unknown');}
  else if(a==='input-mode'){current.typing=!current.typing;study();if(current.typing)$('#answer-input')?.focus();}
  else if(a==='char'){const input=$('#answer-input');if(input){const start=input.selectionStart,end=input.selectionEnd;input.setRangeText(b.dataset.char,start,end,'end');input.focus();}}
- else if(a==='known'&&!session.exam){const u=current.unit;state.cards[u.key]=updateLeitner(state.cards[u.key],false,Date.now(),true);persist();toast('knowNote');next();}
+ else if(a==='known'&&!session.exam){const u=current.unit;if(!u.retry){state.cards[u.key]=updateLeitner(state.cards[u.key],false,Date.now(),true);persist();toast('knowNote');}next();}
  else if(a==='token'){const i=Number(b.dataset.index);if(!current.tokens.includes(i))current.tokens.push(i);study();}else if(a==='remove-token'){current.tokens=current.tokens.filter(i=>i!==Number(b.dataset.index));study();}else if(a==='clear-tokens'){current.tokens=[];study();}else if(a==='order-check')answer(current.tokens.map(i=>current.unit.card.tokens[i]).join(' '));
- else if(a==='repeat')audio.speak(current.speech,true);else if(a==='listen-question'){const u=current.unit;audio.speak(u.kind==='listening'?u.word.word:u.card?.prompt||u.word?.word,true);}else if(a==='test-audio')audio.speak('Guten Tag. Der Tisch. Die Tische.',true);
+ else if(a==='repeat')audio.speak(current.speech,true);else if(a==='listen-question'){const u=current.unit;audio.speak(u.kind==='listening'?u.word.word:u.card?.listen||u.word?.word,true);}else if(a==='test-audio')audio.speak('Guten Tag. Der Tisch. Die Tische.',true);
  else if(a==='paste'){try{const added=addCustom(parseClassList($('#class-list').value,t));wordsPage();toast('addedCount',{count:added});}catch(err){toast(err.name==='ClassListError'?err.message:t('invalidWord'),{},true);}}
  else if(a==='delete-photo'){try{await removePhoto(new FormData($('#photo-form')).get('word'));toast('photoRemoved');}catch{toast('storageError');}}
  else if(a==='export-words')await exportData(false);else if(a==='export-all')await exportData(true);else if(a==='reload')location.reload();else if(a==='install'&&installPrompt){await installPrompt.prompt();installPrompt=null;settingsPage();}

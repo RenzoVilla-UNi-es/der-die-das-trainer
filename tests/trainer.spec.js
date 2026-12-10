@@ -64,8 +64,8 @@ test('práctica repite una vez la tarjeta fallada sin cambiar el progreso; tecla
 test('plural dominado se escribe; inicio y camino muestran repasos y dominio',async({page})=>{
  const state=initialState();state.cards['plural:tisch']={box:3,due:0,correct:2,total:2};state.errors['plural:tisch']={plural:{active:true,count:1,label:'Tisch',stage:'p1'}};
  await page.addInitScript(state=>{if(!localStorage.getItem('ddd-test-seeded')){localStorage.setItem('ddd-trainer-v1',JSON.stringify({state,words:[]}));localStorage.setItem('ddd-test-seeded','true');}},state);await boot(page);
- await expect(page.locator('.due-line')).toHaveText('1 repasos pendientes hoy');await expect(page.locator('.week .day')).toHaveCount(7);
- await page.goto('/#path');await expect(page.locator('.mastery-line').first()).toContainText('1 vistas · 1 dominadas');
+ await expect(page.locator('.due-line')).toHaveText('1 repaso pendiente hoy');await expect(page.locator('.week .day')).toHaveCount(7);
+ await page.goto('/#path');await expect(page.locator('.mastery-line').first()).toContainText('Vistas: 1 · Dominadas: 1');
  await page.goto('/#errors');await page.locator('#error-filter').selectOption('plural');await page.locator('[data-action="review-errors"]').click();
  await expect(page.locator('#answer-input')).toBeFocused();await page.locator('#answer-input').fill('die Tische');await page.keyboard.press('Enter');
  await expect(page.locator('.feedback')).toContainText('¡Bien!');
@@ -105,7 +105,7 @@ test('verbos: significado antes de conjugación y reglas visibles',async({page})
  await seed(page,'p2');await boot(page);await page.goto('/#lesson/11-verbos');await page.locator('#verb-filter').selectOption('heißen');await page.locator('[data-action="lesson-start"]').click();await expect(page.locator('.study-card h2')).toHaveText('¿Qué significa heißen?');await answerCurrent(page);await page.locator('[data-action="next"]').click();await expect(page.locator('.study-card h2')).toHaveText('ich ___ (heißen)');await page.locator('#answer-input').fill('heiße');await page.locator('[data-action="submit"]').click();await expect(page.locator('.rule')).toContainText('du añade -t');
 });
 test('personalización, foto IndexedDB y JSON exportado',async({page})=>{
- await boot(page);await page.goto('/#words');await page.locator('#class-list').fill('der Test, die Tests, prueba');await page.locator('[data-action="paste"]').click();await expect(page.getByText('1 palabras personales',{exact:true})).toBeVisible();
+ await boot(page);await page.goto('/#words');await page.locator('#class-list').fill('der Test, die Tests, prueba');await page.locator('[data-action="paste"]').click();await expect(page.getByText('1 palabra personal',{exact:true})).toBeVisible();
  await page.locator('#photo-form select').selectOption('custom-test');await page.locator('#photo-form input[type="file"]').setInputFiles('images/icon-192.png');await page.locator('[data-action="save-photo"]').click();await expect(page.locator('#toast')).toHaveText('Foto guardada en este dispositivo');
  const downloadPromise=page.waitForEvent('download');await page.locator('[data-action="export-words"]').click();const download=await downloadPromise;const exported=JSON.parse(await readFile(await download.path(),'utf8'));expect(exported.words[0].word).toBe('Test');expect(exported.photos[0].data).toContain('data:image/jpeg;base64,');
  await page.locator('#import-words').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{}')});await expect(page.locator('#toast')).toContainText('No se ha importado');

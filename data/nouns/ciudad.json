@@ -34,6 +34,9 @@
   {
     "id": "bus",
     "word": "Bus",
+    "notPluralDistractors": [
+      "Busen"
+    ],
     "articles": [
       "der"
     ],
@@ -260,6 +263,9 @@
   {
     "id": "bank",
     "word": "Bank",
+    "notPluralDistractors": [
+      "Bänke"
+    ],
     "articles": [
       "die"
     ],

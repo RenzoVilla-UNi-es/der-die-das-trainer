@@ -197,6 +197,9 @@
   {
     "id": "lager",
     "word": "Lager",
+    "notPluralDistractors": [
+      "Läger"
+    ],
     "articles": [
       "das"
     ],
