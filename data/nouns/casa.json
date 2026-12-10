@@ -1,0 +1,1623 @@
+[
+  {
+    "id": "tisch",
+    "word": "Tisch",
+    "articles": [
+      "der"
+    ],
+    "plural": "Tische",
+    "pluralForms": [
+      "Tische"
+    ],
+    "singularOnly": false,
+    "translation": "mesa",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Tisch ist groß.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Tisch» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/tisch.svg",
+    "emoji": "🪑",
+    "aliases": [],
+    "illustration": "table",
+    "source": "https://de.wiktionary.org/wiki/Tisch",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "stuhl",
+    "word": "Stuhl",
+    "articles": [
+      "der"
+    ],
+    "plural": "Stühle",
+    "pluralForms": [
+      "Stühle"
+    ],
+    "singularOnly": false,
+    "translation": "silla",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Stuhl ist frei.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Stuhl» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/stuhl.svg",
+    "emoji": "🪑",
+    "aliases": [],
+    "illustration": "chair",
+    "source": "https://de.wiktionary.org/wiki/Stuhl",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "sessel",
+    "word": "Sessel",
+    "articles": [
+      "der"
+    ],
+    "plural": "Sessel",
+    "pluralForms": [
+      "Sessel"
+    ],
+    "singularOnly": false,
+    "translation": "sillón",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Sessel ist bequem.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Sessel» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/sessel.svg",
+    "emoji": "🛋️",
+    "aliases": [],
+    "illustration": "armchair",
+    "source": "https://de.wiktionary.org/wiki/Sessel",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "schrank",
+    "word": "Schrank",
+    "articles": [
+      "der"
+    ],
+    "plural": "Schränke",
+    "pluralForms": [
+      "Schränke"
+    ],
+    "singularOnly": false,
+    "translation": "armario",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Schrank ist weiß.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Schrank» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/schrank.svg",
+    "emoji": "🚪",
+    "aliases": [],
+    "illustration": "wardrobe",
+    "source": "https://de.wiktionary.org/wiki/Schrank",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "kuehlschrank",
+    "word": "Kühlschrank",
+    "articles": [
+      "der"
+    ],
+    "plural": "Kühlschränke",
+    "pluralForms": [
+      "Kühlschränke"
+    ],
+    "singularOnly": false,
+    "translation": "nevera",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Kühlschrank ist voll.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Schrank (der).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/kuehlschrank.svg",
+    "emoji": "🧊",
+    "aliases": [],
+    "illustration": "fridge",
+    "source": "https://de.wiktionary.org/wiki/Kühlschrank",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "herd",
+    "word": "Herd",
+    "articles": [
+      "der"
+    ],
+    "plural": "Herde",
+    "pluralForms": [
+      "Herde"
+    ],
+    "singularOnly": false,
+    "translation": "cocina (aparato)",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Herd ist neu.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Herd» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/herd.svg",
+    "emoji": "🍳",
+    "aliases": [],
+    "illustration": "stove",
+    "source": "https://de.wiktionary.org/wiki/Herd",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "sofa",
+    "word": "Sofa",
+    "articles": [
+      "das"
+    ],
+    "plural": "Sofas",
+    "pluralForms": [
+      "Sofas"
+    ],
+    "singularOnly": false,
+    "translation": "sofá",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Sofa ist bequem.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Sofa» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/sofa.svg",
+    "emoji": "🛋️",
+    "aliases": [],
+    "illustration": "sofa",
+    "source": "https://de.wiktionary.org/wiki/Sofa",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "bett",
+    "word": "Bett",
+    "articles": [
+      "das"
+    ],
+    "plural": "Betten",
+    "pluralForms": [
+      "Betten"
+    ],
+    "singularOnly": false,
+    "translation": "cama",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Bett ist groß.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Bett» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/bett.svg",
+    "emoji": "🛏️",
+    "aliases": [],
+    "illustration": "bed",
+    "source": "https://de.wiktionary.org/wiki/Bett",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "regal",
+    "word": "Regal",
+    "articles": [
+      "das"
+    ],
+    "plural": "Regale",
+    "pluralForms": [
+      "Regale"
+    ],
+    "singularOnly": false,
+    "translation": "estantería",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Regal ist leer.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Regal» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/regal.svg",
+    "emoji": "📚",
+    "aliases": [],
+    "illustration": "shelf",
+    "source": "https://de.wiktionary.org/wiki/Regal",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "bild",
+    "word": "Bild",
+    "articles": [
+      "das"
+    ],
+    "plural": "Bilder",
+    "pluralForms": [
+      "Bilder"
+    ],
+    "singularOnly": false,
+    "translation": "cuadro; imagen",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Bild ist schön.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Bild» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/bild.svg",
+    "emoji": "🖼️",
+    "aliases": [],
+    "illustration": "picture",
+    "source": "https://de.wiktionary.org/wiki/Bild",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "fenster",
+    "word": "Fenster",
+    "articles": [
+      "das"
+    ],
+    "plural": "Fenster",
+    "pluralForms": [
+      "Fenster"
+    ],
+    "singularOnly": false,
+    "translation": "ventana",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Fenster ist offen.",
+    "rule": "Sin regla: hay que memorizarla. Termina en -er, pero no es un nombre de persona ni una pista segura: das Fenster.",
+    "ruleId": "memoria",
+    "exception": true,
+    "image": "images/fenster.svg",
+    "emoji": "🪟",
+    "aliases": [],
+    "illustration": "window",
+    "source": "https://de.wiktionary.org/wiki/Fenster",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "lampe",
+    "word": "Lampe",
+    "articles": [
+      "die"
+    ],
+    "plural": "Lampen",
+    "pluralForms": [
+      "Lampen"
+    ],
+    "singularOnly": false,
+    "translation": "lámpara",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Lampe ist an.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/lampe.svg",
+    "emoji": "💡",
+    "aliases": [],
+    "illustration": "lamp",
+    "source": "https://de.wiktionary.org/wiki/Lampe",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "tuer",
+    "word": "Tür",
+    "articles": [
+      "die"
+    ],
+    "plural": "Türen",
+    "pluralForms": [
+      "Türen"
+    ],
+    "singularOnly": false,
+    "translation": "puerta",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Tür ist zu.",
+    "rule": "Sin regla: hay que memorizarla. Die Tür no tiene una terminación que prediga su artículo. Truco: «die Tür» abre la puerta. No es una excepción a -e: no termina en -e.",
+    "ruleId": "memoria",
+    "exception": true,
+    "image": "images/tuer.svg",
+    "emoji": "🚪",
+    "aliases": [],
+    "illustration": "door",
+    "source": "https://de.wiktionary.org/wiki/Tür",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "uhr",
+    "word": "Uhr",
+    "articles": [
+      "die"
+    ],
+    "plural": "Uhren",
+    "pluralForms": [
+      "Uhren"
+    ],
+    "singularOnly": false,
+    "translation": "reloj",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Uhr ist neu.",
+    "rule": "Sin regla: hay que memorizarla. Repite «die Uhr» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/uhr.svg",
+    "emoji": "🕒",
+    "aliases": [],
+    "illustration": "clock",
+    "source": "https://de.wiktionary.org/wiki/Uhr",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "spuelmaschine",
+    "word": "Spülmaschine",
+    "articles": [
+      "die"
+    ],
+    "plural": "Spülmaschinen",
+    "pluralForms": [
+      "Spülmaschinen"
+    ],
+    "singularOnly": false,
+    "translation": "lavavajillas",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Spülmaschine ist voll.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Maschine (die).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/spuelmaschine.svg",
+    "emoji": "🍽️",
+    "aliases": [],
+    "illustration": "dishwasher",
+    "source": "https://de.wiktionary.org/wiki/Spülmaschine",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "mikrowelle",
+    "word": "Mikrowelle",
+    "articles": [
+      "die"
+    ],
+    "plural": "Mikrowellen",
+    "pluralForms": [
+      "Mikrowellen"
+    ],
+    "singularOnly": false,
+    "translation": "microondas",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Mikrowelle ist neu.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Welle (die).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/mikrowelle.svg",
+    "emoji": "♨️",
+    "aliases": [],
+    "illustration": "microwave",
+    "source": "https://de.wiktionary.org/wiki/Mikrowelle",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "waschmaschine",
+    "word": "Waschmaschine",
+    "articles": [
+      "die"
+    ],
+    "plural": "Waschmaschinen",
+    "pluralForms": [
+      "Waschmaschinen"
+    ],
+    "singularOnly": false,
+    "translation": "lavadora",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Waschmaschine ist an.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Maschine (die).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/waschmaschine.svg",
+    "emoji": "🧺",
+    "aliases": [],
+    "illustration": "washer",
+    "source": "https://de.wiktionary.org/wiki/Waschmaschine",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "teppich",
+    "word": "Teppich",
+    "articles": [
+      "der"
+    ],
+    "plural": "Teppiche",
+    "pluralForms": [
+      "Teppiche"
+    ],
+    "singularOnly": false,
+    "translation": "alfombra",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Teppich ist weich.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Teppich» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/teppich.svg",
+    "emoji": "▱",
+    "aliases": [],
+    "illustration": "rug",
+    "source": "https://de.wiktionary.org/wiki/Teppich",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "fernseher",
+    "word": "Fernseher",
+    "articles": [
+      "der"
+    ],
+    "plural": "Fernseher",
+    "pluralForms": [
+      "Fernseher"
+    ],
+    "singularOnly": false,
+    "translation": "televisor",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Fernseher ist aus.",
+    "rule": "Muchos nombres de personas o aparatos acabados en -er llevan der; no es una regla universal.",
+    "ruleId": "er",
+    "exception": false,
+    "image": "images/fernseher.svg",
+    "emoji": "📺",
+    "aliases": [],
+    "illustration": "tv",
+    "source": "https://de.wiktionary.org/wiki/Fernseher",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "wohnung",
+    "word": "Wohnung",
+    "articles": [
+      "die"
+    ],
+    "plural": "Wohnungen",
+    "pluralForms": [
+      "Wohnungen"
+    ],
+    "singularOnly": false,
+    "translation": "vivienda; piso",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Wohnung ist klein.",
+    "rule": "Los sufijos -ung, -heit, -keit, -tät, -schaft e -ion son femeninos: die.",
+    "ruleId": "sufijo-femenino",
+    "exception": false,
+    "image": "images/wohnung.svg",
+    "emoji": "🏢",
+    "aliases": [],
+    "illustration": "apartment",
+    "source": "https://de.wiktionary.org/wiki/Wohnung",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "kueche",
+    "word": "Küche",
+    "articles": [
+      "die"
+    ],
+    "plural": "Küchen",
+    "pluralForms": [
+      "Küchen"
+    ],
+    "singularOnly": false,
+    "translation": "cocina (habitación)",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Küche ist sauber.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/kueche.svg",
+    "emoji": "🍳",
+    "aliases": [],
+    "illustration": "kitchen",
+    "source": "https://de.wiktionary.org/wiki/Küche",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "bad",
+    "word": "Bad",
+    "articles": [
+      "das"
+    ],
+    "plural": "Bäder",
+    "pluralForms": [
+      "Bäder"
+    ],
+    "singularOnly": false,
+    "translation": "baño",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Bad ist klein.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Bad» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/bad.svg",
+    "emoji": "🛁",
+    "aliases": [],
+    "illustration": "bath",
+    "source": "https://de.wiktionary.org/wiki/Bad",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "zimmer",
+    "word": "Zimmer",
+    "articles": [
+      "das"
+    ],
+    "plural": "Zimmer",
+    "pluralForms": [
+      "Zimmer"
+    ],
+    "singularOnly": false,
+    "translation": "habitación",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Zimmer ist hell.",
+    "rule": "Sin regla: hay que memorizarla. Termina en -er, pero no es un nombre de persona ni una pista segura: das Zimmer.",
+    "ruleId": "memoria",
+    "exception": true,
+    "image": "images/zimmer.svg",
+    "emoji": "🏠",
+    "aliases": [],
+    "illustration": "room",
+    "source": "https://de.wiktionary.org/wiki/Zimmer",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "balkon",
+    "word": "Balkon",
+    "articles": [
+      "der"
+    ],
+    "plural": "Balkone",
+    "pluralForms": [
+      "Balkone",
+      "Balkons"
+    ],
+    "singularOnly": false,
+    "translation": "balcón",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Balkon ist klein.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Balkon» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/balkon.svg",
+    "emoji": "🏢",
+    "aliases": [],
+    "illustration": "balcony",
+    "source": "https://de.wiktionary.org/wiki/Balkon",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "garten",
+    "word": "Garten",
+    "articles": [
+      "der"
+    ],
+    "plural": "Gärten",
+    "pluralForms": [
+      "Gärten"
+    ],
+    "singularOnly": false,
+    "translation": "jardín",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Garten ist schön.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Garten» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/garten.svg",
+    "emoji": "🌳",
+    "aliases": [],
+    "illustration": "garden",
+    "source": "https://de.wiktionary.org/wiki/Garten",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "haus",
+    "word": "Haus",
+    "articles": [
+      "das"
+    ],
+    "plural": "Häuser",
+    "pluralForms": [
+      "Häuser"
+    ],
+    "singularOnly": false,
+    "translation": "casa",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Haus ist klein.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Haus» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/haus.svg",
+    "emoji": "🏠",
+    "aliases": [],
+    "illustration": "house",
+    "source": "https://de.wiktionary.org/wiki/Haus",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "spiegel",
+    "word": "Spiegel",
+    "articles": [
+      "der"
+    ],
+    "plural": "Spiegel",
+    "pluralForms": [
+      "Spiegel"
+    ],
+    "singularOnly": false,
+    "translation": "espejo",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Spiegel ist sauber.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Spiegel» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/spiegel.svg",
+    "emoji": "🪞",
+    "aliases": [],
+    "illustration": "mirror",
+    "source": "https://de.wiktionary.org/wiki/Spiegel",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "dusche",
+    "word": "Dusche",
+    "articles": [
+      "die"
+    ],
+    "plural": "Duschen",
+    "pluralForms": [
+      "Duschen"
+    ],
+    "singularOnly": false,
+    "translation": "ducha",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Dusche ist neu.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/dusche.svg",
+    "emoji": "🚿",
+    "aliases": [],
+    "illustration": "shower",
+    "source": "https://de.wiktionary.org/wiki/Dusche",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "toilette",
+    "word": "Toilette",
+    "articles": [
+      "die"
+    ],
+    "plural": "Toiletten",
+    "pluralForms": [
+      "Toiletten"
+    ],
+    "singularOnly": false,
+    "translation": "inodoro; aseo",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Toilette ist sauber.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/toilette.svg",
+    "emoji": "🚽",
+    "aliases": [],
+    "illustration": "toilet",
+    "source": "https://de.wiktionary.org/wiki/Toilette",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "waschbecken",
+    "word": "Waschbecken",
+    "articles": [
+      "das"
+    ],
+    "plural": "Waschbecken",
+    "pluralForms": [
+      "Waschbecken"
+    ],
+    "singularOnly": false,
+    "translation": "lavabo",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Waschbecken ist sauber.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Waschbecken» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/waschbecken.svg",
+    "emoji": "🚰",
+    "aliases": [],
+    "illustration": "sink",
+    "source": "https://de.wiktionary.org/wiki/Waschbecken",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "handtuch",
+    "word": "Handtuch",
+    "articles": [
+      "das"
+    ],
+    "plural": "Handtücher",
+    "pluralForms": [
+      "Handtücher"
+    ],
+    "singularOnly": false,
+    "translation": "toalla",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Handtuch ist weich.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Handtuch» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/handtuch.svg",
+    "emoji": "🧻",
+    "aliases": [],
+    "illustration": "towel",
+    "source": "https://de.wiktionary.org/wiki/Handtuch",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "seife",
+    "word": "Seife",
+    "articles": [
+      "die"
+    ],
+    "plural": "Seifen",
+    "pluralForms": [
+      "Seifen"
+    ],
+    "singularOnly": false,
+    "translation": "jabón",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Seife ist hier.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/seife.svg",
+    "emoji": "🧼",
+    "aliases": [],
+    "illustration": "soap",
+    "source": "https://de.wiktionary.org/wiki/Seife",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "zahnbuerste",
+    "word": "Zahnbürste",
+    "articles": [
+      "die"
+    ],
+    "plural": "Zahnbürsten",
+    "pluralForms": [
+      "Zahnbürsten"
+    ],
+    "singularOnly": false,
+    "translation": "cepillo de dientes",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Zahnbürste ist neu.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/zahnbuerste.svg",
+    "emoji": "🪥",
+    "aliases": [],
+    "illustration": "toothbrush",
+    "source": "https://de.wiktionary.org/wiki/Zahnbürste",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "zahnpasta",
+    "word": "Zahnpasta",
+    "articles": [
+      "die"
+    ],
+    "plural": "Zahnpasten",
+    "pluralForms": [
+      "Zahnpasten"
+    ],
+    "singularOnly": false,
+    "translation": "pasta de dientes",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Zahnpasta ist hier.",
+    "rule": "Sin regla: hay que memorizarla. Repite «die Zahnpasta» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/zahnpasta.svg",
+    "emoji": "🪥",
+    "aliases": [],
+    "illustration": "toothpaste",
+    "source": "https://de.wiktionary.org/wiki/Zahnpasta",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "kamm",
+    "word": "Kamm",
+    "articles": [
+      "der"
+    ],
+    "plural": "Kämme",
+    "pluralForms": [
+      "Kämme"
+    ],
+    "singularOnly": false,
+    "translation": "peine",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Kamm ist hier.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Kamm» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/kamm.svg",
+    "emoji": "🪮",
+    "aliases": [],
+    "illustration": "comb",
+    "source": "https://de.wiktionary.org/wiki/Kamm",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "foehn",
+    "word": "Föhn",
+    "articles": [
+      "der"
+    ],
+    "plural": "Föhne",
+    "pluralForms": [
+      "Föhne"
+    ],
+    "singularOnly": false,
+    "translation": "secador de pelo",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Föhn ist neu.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Föhn» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/foehn.svg",
+    "emoji": "💨",
+    "aliases": [],
+    "illustration": "dryer",
+    "source": "https://de.wiktionary.org/wiki/Föhn",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "messer",
+    "word": "Messer",
+    "articles": [
+      "das"
+    ],
+    "plural": "Messer",
+    "pluralForms": [
+      "Messer"
+    ],
+    "singularOnly": false,
+    "translation": "cuchillo",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Messer ist scharf.",
+    "rule": "Sin regla: hay que memorizarla. Termina en -er, pero no es un nombre de persona ni una pista segura: das Messer.",
+    "ruleId": "memoria",
+    "exception": true,
+    "image": "images/messer.svg",
+    "emoji": "🔪",
+    "aliases": [],
+    "illustration": "knife",
+    "source": "https://de.wiktionary.org/wiki/Messer",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "gabel",
+    "word": "Gabel",
+    "articles": [
+      "die"
+    ],
+    "plural": "Gabeln",
+    "pluralForms": [
+      "Gabeln"
+    ],
+    "singularOnly": false,
+    "translation": "tenedor",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Gabel ist sauber.",
+    "rule": "Sin regla: hay que memorizarla. Repite «die Gabel» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/gabel.svg",
+    "emoji": "🍴",
+    "aliases": [],
+    "illustration": "fork",
+    "source": "https://de.wiktionary.org/wiki/Gabel",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "loeffel",
+    "word": "Löffel",
+    "articles": [
+      "der"
+    ],
+    "plural": "Löffel",
+    "pluralForms": [
+      "Löffel"
+    ],
+    "singularOnly": false,
+    "translation": "cuchara",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Löffel ist hier.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Löffel» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/loeffel.svg",
+    "emoji": "🥄",
+    "aliases": [],
+    "illustration": "spoon",
+    "source": "https://de.wiktionary.org/wiki/Löffel",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "teller",
+    "word": "Teller",
+    "articles": [
+      "der"
+    ],
+    "plural": "Teller",
+    "pluralForms": [
+      "Teller"
+    ],
+    "singularOnly": false,
+    "translation": "plato",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Teller ist leer.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Teller» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/teller.svg",
+    "emoji": "🍽️",
+    "aliases": [],
+    "illustration": "plate",
+    "source": "https://de.wiktionary.org/wiki/Teller",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "glas",
+    "word": "Glas",
+    "articles": [
+      "das"
+    ],
+    "plural": "Gläser",
+    "pluralForms": [
+      "Gläser"
+    ],
+    "singularOnly": false,
+    "translation": "vaso",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Glas ist leer.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Glas» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/glas.svg",
+    "emoji": "🥛",
+    "aliases": [],
+    "illustration": "glass",
+    "source": "https://de.wiktionary.org/wiki/Glas",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "topf",
+    "word": "Topf",
+    "articles": [
+      "der"
+    ],
+    "plural": "Töpfe",
+    "pluralForms": [
+      "Töpfe"
+    ],
+    "singularOnly": false,
+    "translation": "olla",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Topf ist groß.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Topf» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/topf.svg",
+    "emoji": "🍲",
+    "aliases": [],
+    "illustration": "pot",
+    "source": "https://de.wiktionary.org/wiki/Topf",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "pfanne",
+    "word": "Pfanne",
+    "articles": [
+      "die"
+    ],
+    "plural": "Pfannen",
+    "pluralForms": [
+      "Pfannen"
+    ],
+    "singularOnly": false,
+    "translation": "sartén",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Pfanne ist heiß.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/pfanne.svg",
+    "emoji": "🍳",
+    "aliases": [],
+    "illustration": "pan",
+    "source": "https://de.wiktionary.org/wiki/Pfanne",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "schuessel",
+    "word": "Schüssel",
+    "articles": [
+      "die"
+    ],
+    "plural": "Schüsseln",
+    "pluralForms": [
+      "Schüsseln"
+    ],
+    "singularOnly": false,
+    "translation": "cuenco; bol",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Schüssel ist voll.",
+    "rule": "Sin regla: hay que memorizarla. Repite «die Schüssel» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/schuessel.svg",
+    "emoji": "🥣",
+    "aliases": [],
+    "illustration": "bowl",
+    "source": "https://de.wiktionary.org/wiki/Schüssel",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "wasserkocher",
+    "word": "Wasserkocher",
+    "articles": [
+      "der"
+    ],
+    "plural": "Wasserkocher",
+    "pluralForms": [
+      "Wasserkocher"
+    ],
+    "singularOnly": false,
+    "translation": "hervidor de agua",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Wasserkocher ist an.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Wasserkocher» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/wasserkocher.svg",
+    "emoji": "🫖",
+    "aliases": [],
+    "illustration": "kettle",
+    "source": "https://de.wiktionary.org/wiki/Wasserkocher",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "toaster",
+    "word": "Toaster",
+    "articles": [
+      "der"
+    ],
+    "plural": "Toaster",
+    "pluralForms": [
+      "Toaster"
+    ],
+    "singularOnly": false,
+    "translation": "tostadora",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Toaster ist neu.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Toaster» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/toaster.svg",
+    "emoji": "🍞",
+    "aliases": [],
+    "illustration": "toaster",
+    "source": "https://de.wiktionary.org/wiki/Toaster",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "kaffeemaschine",
+    "word": "Kaffeemaschine",
+    "articles": [
+      "die"
+    ],
+    "plural": "Kaffeemaschinen",
+    "pluralForms": [
+      "Kaffeemaschinen"
+    ],
+    "singularOnly": false,
+    "translation": "cafetera",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Kaffeemaschine ist an.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/kaffeemaschine.svg",
+    "emoji": "☕",
+    "aliases": [],
+    "illustration": "coffee",
+    "source": "https://de.wiktionary.org/wiki/Kaffeemaschine",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "besen",
+    "word": "Besen",
+    "articles": [
+      "der"
+    ],
+    "plural": "Besen",
+    "pluralForms": [
+      "Besen"
+    ],
+    "singularOnly": false,
+    "translation": "escoba",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Besen ist hier.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Besen» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/besen.svg",
+    "emoji": "🧹",
+    "aliases": [],
+    "illustration": "broom",
+    "source": "https://de.wiktionary.org/wiki/Besen",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "eimer",
+    "word": "Eimer",
+    "articles": [
+      "der"
+    ],
+    "plural": "Eimer",
+    "pluralForms": [
+      "Eimer"
+    ],
+    "singularOnly": false,
+    "translation": "cubo",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Eimer ist leer.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Eimer» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/eimer.svg",
+    "emoji": "🪣",
+    "aliases": [],
+    "illustration": "bucket",
+    "source": "https://de.wiktionary.org/wiki/Eimer",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "staubsauger",
+    "word": "Staubsauger",
+    "articles": [
+      "der"
+    ],
+    "plural": "Staubsauger",
+    "pluralForms": [
+      "Staubsauger"
+    ],
+    "singularOnly": false,
+    "translation": "aspiradora",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Staubsauger ist neu.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Staubsauger» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/staubsauger.svg",
+    "emoji": "🧹",
+    "aliases": [],
+    "illustration": "vacuum",
+    "source": "https://de.wiktionary.org/wiki/Staubsauger",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "kissen",
+    "word": "Kissen",
+    "articles": [
+      "das"
+    ],
+    "plural": "Kissen",
+    "pluralForms": [
+      "Kissen"
+    ],
+    "singularOnly": false,
+    "translation": "cojín; almohada",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Das Kissen ist weich.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Kissen» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/kissen.svg",
+    "emoji": "🛏️",
+    "aliases": [],
+    "illustration": "pillow",
+    "source": "https://de.wiktionary.org/wiki/Kissen",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "decke",
+    "word": "Decke",
+    "articles": [
+      "die"
+    ],
+    "plural": "Decken",
+    "pluralForms": [
+      "Decken"
+    ],
+    "singularOnly": false,
+    "translation": "manta",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Decke ist warm.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/decke.svg",
+    "emoji": "🛏️",
+    "aliases": [],
+    "illustration": "blanket",
+    "source": "https://de.wiktionary.org/wiki/Decke",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "kommode",
+    "word": "Kommode",
+    "articles": [
+      "die"
+    ],
+    "plural": "Kommoden",
+    "pluralForms": [
+      "Kommoden"
+    ],
+    "singularOnly": false,
+    "translation": "cómoda",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Die Kommode ist neu.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/kommode.svg",
+    "emoji": "🗄️",
+    "aliases": [],
+    "illustration": "dresser",
+    "source": "https://de.wiktionary.org/wiki/Kommode",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "vorhang",
+    "word": "Vorhang",
+    "articles": [
+      "der"
+    ],
+    "plural": "Vorhänge",
+    "pluralForms": [
+      "Vorhänge"
+    ],
+    "singularOnly": false,
+    "translation": "cortina",
+    "category": "casa",
+    "lesson": "1",
+    "photoId": null,
+    "example": "Der Vorhang ist lang.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Vorhang» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/vorhang.svg",
+    "emoji": "🪟",
+    "aliases": [],
+    "illustration": "curtain",
+    "source": "https://de.wiktionary.org/wiki/Vorhang",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  }
+]

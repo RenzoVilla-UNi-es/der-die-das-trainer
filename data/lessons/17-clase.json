@@ -1,0 +1,132 @@
+{
+  "id": "17-clase",
+  "title": "Frases útiles para clase",
+  "stage": "p4",
+  "notes": "Puedes usar estas frases completas. Bitte suaviza una petición; Entschuldigung sirve para disculparse o llamar la atención educadamente.",
+  "cards": [
+    {
+      "id": "17-clase-001",
+      "type": "text",
+      "prompt": "¿Cómo se dice eso en alemán?",
+      "answers": [
+        "Wie sagt man das auf Deutsch?"
+      ],
+      "options": [],
+      "explanation": "Expresión lista para clase: Wie sagt man das auf Deutsch?",
+      "speech": "Wie sagt man das auf Deutsch?",
+      "errorType": "frase"
+    },
+    {
+      "id": "17-clase-002",
+      "type": "text",
+      "prompt": "¿Qué significa eso?",
+      "answers": [
+        "Was bedeutet das?"
+      ],
+      "options": [],
+      "explanation": "Expresión lista para clase: Was bedeutet das?",
+      "speech": "Was bedeutet das?",
+      "errorType": "frase"
+    },
+    {
+      "id": "17-clase-003",
+      "type": "text",
+      "prompt": "¿Puede repetirlo, por favor?",
+      "answers": [
+        "Können Sie das bitte wiederholen?"
+      ],
+      "options": [],
+      "explanation": "Expresión lista para clase: Können Sie das bitte wiederholen?",
+      "speech": "Können Sie das bitte wiederholen?",
+      "errorType": "frase"
+    },
+    {
+      "id": "17-clase-004",
+      "type": "text",
+      "prompt": "Otra vez, por favor.",
+      "answers": [
+        "Noch einmal, bitte."
+      ],
+      "options": [],
+      "explanation": "Expresión lista para clase: Noch einmal, bitte.",
+      "speech": "Noch einmal, bitte.",
+      "errorType": "frase"
+    },
+    {
+      "id": "17-clase-005",
+      "type": "text",
+      "prompt": "Más despacio, por favor.",
+      "answers": [
+        "Langsamer, bitte."
+      ],
+      "options": [],
+      "explanation": "Expresión lista para clase: Langsamer, bitte.",
+      "speech": "Langsamer, bitte.",
+      "errorType": "frase"
+    },
+    {
+      "id": "17-clase-006",
+      "type": "text",
+      "prompt": "No entiendo eso.",
+      "answers": [
+        "Ich verstehe das nicht."
+      ],
+      "options": [],
+      "explanation": "Expresión lista para clase: Ich verstehe das nicht.",
+      "speech": "Ich verstehe das nicht.",
+      "errorType": "frase"
+    },
+    {
+      "id": "17-clase-007",
+      "type": "text",
+      "prompt": "¿Cómo se escribe eso?",
+      "answers": [
+        "Wie schreibt man das?"
+      ],
+      "options": [],
+      "explanation": "Expresión lista para clase: Wie schreibt man das?",
+      "speech": "Wie schreibt man das?",
+      "errorType": "frase"
+    },
+    {
+      "id": "17-clase-008",
+      "type": "text",
+      "prompt": "¿En qué página?",
+      "answers": [
+        "Auf welcher Seite?"
+      ],
+      "options": [],
+      "explanation": "Expresión lista para clase: Auf welcher Seite?",
+      "speech": "Auf welcher Seite?",
+      "errorType": "frase"
+    },
+    {
+      "id": "17-clase-009",
+      "type": "text",
+      "prompt": "Perdón, llego tarde.",
+      "answers": [
+        "Entschuldigung, ich bin zu spät."
+      ],
+      "options": [],
+      "explanation": "Expresión lista para clase: Entschuldigung, ich bin zu spät.",
+      "speech": "Entschuldigung, ich bin zu spät.",
+      "errorType": "frase"
+    },
+    {
+      "id": "17-clase-010",
+      "type": "choice",
+      "prompt": "Completa: Wie sagt man „mesa“ ___ Deutsch?",
+      "answers": [
+        "auf"
+      ],
+      "options": [
+        "auf",
+        "aus",
+        "in"
+      ],
+      "explanation": "La expresión fija es auf Deutsch.",
+      "speech": "Wie sagt man Tisch auf Deutsch?",
+      "errorType": "frase"
+    }
+  ]
+}

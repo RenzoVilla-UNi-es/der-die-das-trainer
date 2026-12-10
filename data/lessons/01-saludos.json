@@ -1,0 +1,258 @@
+{
+  "id": "01-saludos",
+  "title": "Saludos y despedidas",
+  "stage": "p1",
+  "notes": "Sie es formal; du es informal. Gute Nacht se usa para despedirse antes de dormir, no para saludar por la noche.",
+  "cards": [
+    {
+      "id": "01-saludos-001",
+      "type": "choice",
+      "prompt": "¿Qué significa «Hallo»?",
+      "answers": [
+        "Hola"
+      ],
+      "options": [
+        "Hola",
+        "Hasta mañana",
+        "Hasta luego (formal)"
+      ],
+      "explanation": "Saludo cotidiano e informal.",
+      "speech": "Hallo",
+      "errorType": "frase"
+    },
+    {
+      "id": "01-saludos-002",
+      "type": "choice",
+      "prompt": "¿Qué significa «Guten Morgen»?",
+      "answers": [
+        "Buenos días (por la mañana)"
+      ],
+      "options": [
+        "Hola",
+        "Hasta mañana",
+        "Hasta luego (formal)",
+        "Buenos días (por la mañana)"
+      ],
+      "explanation": "Morgen es la mañana.",
+      "speech": "Guten Morgen",
+      "errorType": "frase"
+    },
+    {
+      "id": "01-saludos-003",
+      "type": "choice",
+      "prompt": "¿Qué significa «Guten Tag»?",
+      "answers": [
+        "Buenos días; buen día"
+      ],
+      "options": [
+        "Hola",
+        "Hasta mañana",
+        "Hasta luego (formal)",
+        "Buenos días; buen día"
+      ],
+      "explanation": "Saludo durante el día.",
+      "speech": "Guten Tag",
+      "errorType": "frase"
+    },
+    {
+      "id": "01-saludos-004",
+      "type": "choice",
+      "prompt": "¿Qué significa «Guten Abend»?",
+      "answers": [
+        "Buenas tardes/noches (al llegar)"
+      ],
+      "options": [
+        "Hola",
+        "Hasta mañana",
+        "Hasta luego (formal)",
+        "Buenas tardes/noches (al llegar)"
+      ],
+      "explanation": "Abend es la tarde-noche; sirve para saludar.",
+      "speech": "Guten Abend",
+      "errorType": "frase"
+    },
+    {
+      "id": "01-saludos-005",
+      "type": "choice",
+      "prompt": "¿Qué significa «Gute Nacht»?",
+      "answers": [
+        "Buenas noches (al ir a dormir)"
+      ],
+      "options": [
+        "Hola",
+        "Hasta mañana",
+        "Hasta luego (formal)",
+        "Buenas noches (al ir a dormir)"
+      ],
+      "explanation": "Es una despedida antes de dormir.",
+      "speech": "Gute Nacht",
+      "errorType": "frase"
+    },
+    {
+      "id": "01-saludos-006",
+      "type": "choice",
+      "prompt": "¿Qué significa «Tschüss»?",
+      "answers": [
+        "Adiós (informal)"
+      ],
+      "options": [
+        "Hola",
+        "Hasta mañana",
+        "Hasta luego (formal)",
+        "Adiós (informal)"
+      ],
+      "explanation": "Despedida cotidiana.",
+      "speech": "Tschüss",
+      "errorType": "frase"
+    },
+    {
+      "id": "01-saludos-007",
+      "type": "choice",
+      "prompt": "¿Qué significa «Auf Wiedersehen»?",
+      "answers": [
+        "Hasta luego (formal)"
+      ],
+      "options": [
+        "Hola",
+        "Hasta mañana",
+        "Hasta luego (formal)"
+      ],
+      "explanation": "Despedida educada.",
+      "speech": "Auf Wiedersehen",
+      "errorType": "frase"
+    },
+    {
+      "id": "01-saludos-008",
+      "type": "choice",
+      "prompt": "¿Qué significa «Bis morgen»?",
+      "answers": [
+        "Hasta mañana"
+      ],
+      "options": [
+        "Hola",
+        "Hasta mañana",
+        "Hasta luego (formal)"
+      ],
+      "explanation": "Bis significa hasta; morgen aquí es mañana.",
+      "speech": "Bis morgen",
+      "errorType": "frase"
+    },
+    {
+      "id": "01-saludos-009",
+      "type": "text",
+      "prompt": "Traduce: ¿Cómo está usted?",
+      "answers": [
+        "Wie geht es Ihnen?"
+      ],
+      "options": [],
+      "explanation": "Aprende la expresión completa. Ihnen corresponde al trato formal; dir al trato con du.",
+      "speech": "Wie geht es Ihnen?",
+      "errorType": "frase",
+      "acceptedPunctuation": true
+    },
+    {
+      "id": "01-saludos-010",
+      "type": "text",
+      "prompt": "Traduce: ¿Cómo estás?",
+      "answers": [
+        "Wie geht’s?"
+      ],
+      "options": [],
+      "explanation": "Aprende la expresión completa. Ihnen corresponde al trato formal; dir al trato con du.",
+      "speech": "Wie geht’s?",
+      "errorType": "frase",
+      "acceptedPunctuation": true
+    },
+    {
+      "id": "01-saludos-011",
+      "type": "text",
+      "prompt": "Traduce: bien",
+      "answers": [
+        "gut"
+      ],
+      "options": [],
+      "explanation": "Aprende la expresión completa. Ihnen corresponde al trato formal; dir al trato con du.",
+      "speech": "gut",
+      "errorType": "frase",
+      "acceptedPunctuation": true
+    },
+    {
+      "id": "01-saludos-012",
+      "type": "text",
+      "prompt": "Traduce: muy bien",
+      "answers": [
+        "super"
+      ],
+      "options": [],
+      "explanation": "Aprende la expresión completa. Ihnen corresponde al trato formal; dir al trato con du.",
+      "speech": "super",
+      "errorType": "frase",
+      "acceptedPunctuation": true
+    },
+    {
+      "id": "01-saludos-013",
+      "type": "text",
+      "prompt": "Traduce: más o menos",
+      "answers": [
+        "es geht"
+      ],
+      "options": [],
+      "explanation": "Aprende la expresión completa. Ihnen corresponde al trato formal; dir al trato con du.",
+      "speech": "es geht",
+      "errorType": "frase",
+      "acceptedPunctuation": true
+    },
+    {
+      "id": "01-saludos-014",
+      "type": "text",
+      "prompt": "Traduce: no muy bien",
+      "answers": [
+        "nicht gut"
+      ],
+      "options": [],
+      "explanation": "Aprende la expresión completa. Ihnen corresponde al trato formal; dir al trato con du.",
+      "speech": "nicht gut",
+      "errorType": "frase",
+      "acceptedPunctuation": true
+    },
+    {
+      "id": "01-saludos-015",
+      "type": "text",
+      "prompt": "Traduce: mal",
+      "answers": [
+        "schlecht"
+      ],
+      "options": [],
+      "explanation": "Aprende la expresión completa. Ihnen corresponde al trato formal; dir al trato con du.",
+      "speech": "schlecht",
+      "errorType": "frase",
+      "acceptedPunctuation": true
+    },
+    {
+      "id": "01-saludos-016",
+      "type": "text",
+      "prompt": "Traduce: ¿Y usted?",
+      "answers": [
+        "Und Ihnen?"
+      ],
+      "options": [],
+      "explanation": "Aprende la expresión completa. Ihnen corresponde al trato formal; dir al trato con du.",
+      "speech": "Und Ihnen?",
+      "errorType": "frase",
+      "acceptedPunctuation": true
+    },
+    {
+      "id": "01-saludos-017",
+      "type": "text",
+      "prompt": "Traduce: ¿Y tú?",
+      "answers": [
+        "Und dir?"
+      ],
+      "options": [],
+      "explanation": "Aprende la expresión completa. Ihnen corresponde al trato formal; dir al trato con du.",
+      "speech": "Und dir?",
+      "errorType": "frase",
+      "acceptedPunctuation": true
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "13-orden",
+  "title": "Frases: verbo en segunda posición",
+  "stage": "p3b",
+  "notes": "En una afirmación, el verbo conjugado ocupa la segunda posición. Una posición puede contener varias palabras: Am Montag lerne ich Deutsch.",
+  "cards": [
+    {
+      "id": "13-orden-001",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "Ich wohne in Berlin."
+      ],
+      "options": [],
+      "explanation": "El verbo conjugado ocupa la segunda posición: Ich wohne in Berlin.",
+      "speech": "Ich wohne in Berlin.",
+      "errorType": "frase",
+      "tokens": [
+        "Ich",
+        "wohne",
+        "in",
+        "Berlin."
+      ]
+    },
+    {
+      "id": "13-orden-002",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "Du lernst Deutsch."
+      ],
+      "options": [],
+      "explanation": "El verbo conjugado ocupa la segunda posición: Du lernst Deutsch.",
+      "speech": "Du lernst Deutsch.",
+      "errorType": "frase",
+      "tokens": [
+        "Du",
+        "lernst",
+        "Deutsch."
+      ]
+    },
+    {
+      "id": "13-orden-003",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "Er kommt aus Peru."
+      ],
+      "options": [],
+      "explanation": "El verbo conjugado ocupa la segunda posición: Er kommt aus Peru.",
+      "speech": "Er kommt aus Peru.",
+      "errorType": "frase",
+      "tokens": [
+        "Er",
+        "kommt",
+        "aus",
+        "Peru."
+      ]
+    },
+    {
+      "id": "13-orden-004",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "Sie arbeitet heute."
+      ],
+      "options": [],
+      "explanation": "El verbo conjugado ocupa la segunda posición: Sie arbeitet heute.",
+      "speech": "Sie arbeitet heute.",
+      "errorType": "frase",
+      "tokens": [
+        "Sie",
+        "arbeitet",
+        "heute."
+      ]
+    },
+    {
+      "id": "13-orden-005",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "Wir sprechen Spanisch."
+      ],
+      "options": [],
+      "explanation": "El verbo conjugado ocupa la segunda posición: Wir sprechen Spanisch.",
+      "speech": "Wir sprechen Spanisch.",
+      "errorType": "frase",
+      "tokens": [
+        "Wir",
+        "sprechen",
+        "Spanisch."
+      ]
+    },
+    {
+      "id": "13-orden-006",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "Ihr habt ein Buch."
+      ],
+      "options": [],
+      "explanation": "El verbo conjugado ocupa la segunda posición: Ihr habt ein Buch.",
+      "speech": "Ihr habt ein Buch.",
+      "errorType": "frase",
+      "tokens": [
+        "Ihr",
+        "habt",
+        "ein",
+        "Buch."
+      ]
+    },
+    {
+      "id": "13-orden-007",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "Ich bin Lehrer."
+      ],
+      "options": [],
+      "explanation": "El verbo conjugado ocupa la segunda posición: Ich bin Lehrer.",
+      "speech": "Ich bin Lehrer.",
+      "errorType": "frase",
+      "tokens": [
+        "Ich",
+        "bin",
+        "Lehrer."
+      ]
+    },
+    {
+      "id": "13-orden-008",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "Am Montag lerne ich Deutsch."
+      ],
+      "options": [],
+      "explanation": "El verbo conjugado ocupa la segunda posición: Am Montag lerne ich Deutsch.",
+      "speech": "Am Montag lerne ich Deutsch.",
+      "errorType": "frase",
+      "tokens": [
+        "Am",
+        "Montag",
+        "lerne",
+        "ich",
+        "Deutsch."
+      ]
+    },
+    {
+      "id": "13-orden-009",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "Heute arbeite ich."
+      ],
+      "options": [],
+      "explanation": "El verbo conjugado ocupa la segunda posición: Heute arbeite ich.",
+      "speech": "Heute arbeite ich.",
+      "errorType": "frase",
+      "tokens": [
+        "Heute",
+        "arbeite",
+        "ich."
+      ]
+    },
+    {
+      "id": "13-orden-010",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "Sie heißen Ana."
+      ],
+      "options": [],
+      "explanation": "El verbo conjugado ocupa la segunda posición: Sie heißen Ana.",
+      "speech": "Sie heißen Ana.",
+      "errorType": "frase",
+      "tokens": [
+        "Sie",
+        "heißen",
+        "Ana."
+      ]
+    },
+    {
+      "id": "13-orden-011",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "Wir wohnen in Deutschland."
+      ],
+      "options": [],
+      "explanation": "El verbo conjugado ocupa la segunda posición: Wir wohnen in Deutschland.",
+      "speech": "Wir wohnen in Deutschland.",
+      "errorType": "frase",
+      "tokens": [
+        "Wir",
+        "wohnen",
+        "in",
+        "Deutschland."
+      ]
+    },
+    {
+      "id": "13-orden-012",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "Ich habe einen Tisch."
+      ],
+      "options": [],
+      "explanation": "El verbo conjugado ocupa la segunda posición: Ich habe einen Tisch.",
+      "speech": "Ich habe einen Tisch.",
+      "errorType": "frase",
+      "tokens": [
+        "Ich",
+        "habe",
+        "einen",
+        "Tisch."
+      ]
+    }
+  ]
+}

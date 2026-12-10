@@ -1,0 +1,183 @@
+{
+  "id": "08-pronombres",
+  "title": "Pronombres personales",
+  "stage": "p1",
+  "notes": "Du es singular informal. Sie con mayúscula es usted o ustedes. Sie al principio de frase también puede ser ella/ellos: el contexto y el verbo ayudan. Sie ist = ella es; Sie sind puede ser usted/ustedes son o ellos son al comienzo de frase.",
+  "cards": [
+    {
+      "id": "08-pronombres-001",
+      "type": "choice",
+      "prompt": "Elige el pronombre para: yo",
+      "answers": [
+        "ich"
+      ],
+      "options": [
+        "ich",
+        "wir",
+        "ihr"
+      ],
+      "explanation": "El pronombre es ich. Sie formal conserva la mayúscula.",
+      "speech": "ich",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "08-pronombres-002",
+      "type": "choice",
+      "prompt": "Elige el pronombre para: tú",
+      "answers": [
+        "du"
+      ],
+      "options": [
+        "du",
+        "ich",
+        "wir",
+        "ihr"
+      ],
+      "explanation": "El pronombre es du. Sie formal conserva la mayúscula.",
+      "speech": "du",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "08-pronombres-003",
+      "type": "choice",
+      "prompt": "Elige el pronombre para: él",
+      "answers": [
+        "er"
+      ],
+      "options": [
+        "er",
+        "ich",
+        "wir",
+        "ihr"
+      ],
+      "explanation": "El pronombre es er. Sie formal conserva la mayúscula.",
+      "speech": "er",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "08-pronombres-004",
+      "type": "choice",
+      "prompt": "Elige el pronombre para: ella",
+      "answers": [
+        "sie"
+      ],
+      "options": [
+        "sie",
+        "ich",
+        "wir",
+        "ihr"
+      ],
+      "explanation": "El pronombre es sie. Sie formal conserva la mayúscula.",
+      "speech": "sie",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "08-pronombres-005",
+      "type": "choice",
+      "prompt": "Elige el pronombre para: ello; para nombres neutros",
+      "answers": [
+        "es"
+      ],
+      "options": [
+        "es",
+        "ich",
+        "wir",
+        "ihr"
+      ],
+      "explanation": "El pronombre es es. Sie formal conserva la mayúscula.",
+      "speech": "es",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "08-pronombres-006",
+      "type": "choice",
+      "prompt": "Elige el pronombre para: nosotros/as",
+      "answers": [
+        "wir"
+      ],
+      "options": [
+        "wir",
+        "ich",
+        "ihr"
+      ],
+      "explanation": "El pronombre es wir. Sie formal conserva la mayúscula.",
+      "speech": "wir",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "08-pronombres-007",
+      "type": "choice",
+      "prompt": "Elige el pronombre para: vosotros/as",
+      "answers": [
+        "ihr"
+      ],
+      "options": [
+        "ihr",
+        "ich",
+        "wir"
+      ],
+      "explanation": "El pronombre es ihr. Sie formal conserva la mayúscula.",
+      "speech": "ihr",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "08-pronombres-008",
+      "type": "choice",
+      "prompt": "Elige el pronombre para: ellos/as",
+      "answers": [
+        "sie"
+      ],
+      "options": [
+        "sie",
+        "ich",
+        "wir",
+        "ihr"
+      ],
+      "explanation": "El pronombre es sie. Sie formal conserva la mayúscula.",
+      "speech": "sie",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "08-pronombres-009",
+      "type": "choice",
+      "prompt": "Elige el pronombre para: usted/ustedes",
+      "answers": [
+        "Sie"
+      ],
+      "options": [
+        "Sie",
+        "ich",
+        "wir",
+        "ihr"
+      ],
+      "explanation": "El pronombre es Sie. Sie formal conserva la mayúscula.",
+      "speech": "Sie",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "08-pronombres-010",
+      "type": "choice",
+      "prompt": "Completa para trato formal: ___ heißen Sie?",
+      "answers": [
+        "Wie"
+      ],
+      "options": [
+        "Wie",
+        "Wer",
+        "Was"
+      ],
+      "explanation": "La expresión formal es Wie heißen Sie?",
+      "speech": "Wie heißen Sie?",
+      "errorType": "frase"
+    }
+  ]
+}

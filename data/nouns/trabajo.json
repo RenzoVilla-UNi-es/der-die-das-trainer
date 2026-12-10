@@ -1,0 +1,423 @@
+[
+  {
+    "id": "kasse",
+    "word": "Kasse",
+    "articles": [
+      "die"
+    ],
+    "plural": "Kassen",
+    "pluralForms": [
+      "Kassen"
+    ],
+    "singularOnly": false,
+    "translation": "caja (para cobrar)",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Die Kasse ist offen.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/kasse.svg",
+    "emoji": "🧾",
+    "aliases": [],
+    "illustration": "register",
+    "source": "https://de.wiktionary.org/wiki/Kasse",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "beleg",
+    "word": "Beleg",
+    "articles": [
+      "der"
+    ],
+    "plural": "Belege",
+    "pluralForms": [
+      "Belege"
+    ],
+    "singularOnly": false,
+    "translation": "comprobante; recibo",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Hier ist der Beleg.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Beleg» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/beleg.svg",
+    "emoji": "🧾",
+    "aliases": [],
+    "illustration": "receipt",
+    "source": "https://de.wiktionary.org/wiki/Beleg",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "ausweis",
+    "word": "Ausweis",
+    "articles": [
+      "der"
+    ],
+    "plural": "Ausweise",
+    "pluralForms": [
+      "Ausweise"
+    ],
+    "singularOnly": false,
+    "translation": "documento de identidad",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Hier ist mein Ausweis.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Ausweis» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/ausweis.svg",
+    "emoji": "🪪",
+    "aliases": [],
+    "illustration": "idcard",
+    "source": "https://de.wiktionary.org/wiki/Ausweis",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "karte",
+    "word": "Karte",
+    "articles": [
+      "die"
+    ],
+    "plural": "Karten",
+    "pluralForms": [
+      "Karten"
+    ],
+    "singularOnly": false,
+    "translation": "tarjeta",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Ich zahle mit Karte.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/karte.svg",
+    "emoji": "💳",
+    "aliases": [],
+    "illustration": "card",
+    "source": "https://de.wiktionary.org/wiki/Karte",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "paket",
+    "word": "Paket",
+    "articles": [
+      "das"
+    ],
+    "plural": "Pakete",
+    "pluralForms": [
+      "Pakete"
+    ],
+    "singularOnly": false,
+    "translation": "paquete",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Das Paket ist schwer.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Paket» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/paket.svg",
+    "emoji": "📦",
+    "aliases": [],
+    "illustration": "parcel",
+    "source": "https://de.wiktionary.org/wiki/Paket",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "karton",
+    "word": "Karton",
+    "articles": [
+      "der"
+    ],
+    "plural": "Kartons",
+    "pluralForms": [
+      "Kartons",
+      "Kartone"
+    ],
+    "singularOnly": false,
+    "translation": "caja de cartón",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Der Karton ist leer.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Karton» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/karton.svg",
+    "emoji": "📦",
+    "aliases": [],
+    "illustration": "box",
+    "source": "https://de.wiktionary.org/wiki/Karton",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "lager",
+    "word": "Lager",
+    "articles": [
+      "das"
+    ],
+    "plural": "Lager",
+    "pluralForms": [
+      "Lager"
+    ],
+    "singularOnly": false,
+    "translation": "almacén",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Das Lager ist voll.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Lager» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/lager.svg",
+    "emoji": "🏭",
+    "aliases": [],
+    "illustration": "warehouse",
+    "source": "https://de.wiktionary.org/wiki/Lager",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "rechnung",
+    "word": "Rechnung",
+    "articles": [
+      "die"
+    ],
+    "plural": "Rechnungen",
+    "pluralForms": [
+      "Rechnungen"
+    ],
+    "singularOnly": false,
+    "translation": "factura",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Hier ist die Rechnung.",
+    "rule": "Los sufijos -ung, -heit, -keit, -tät, -schaft e -ion son femeninos: die.",
+    "ruleId": "sufijo-femenino",
+    "exception": false,
+    "image": "images/rechnung.svg",
+    "emoji": "📃",
+    "aliases": [],
+    "illustration": "invoice",
+    "source": "https://de.wiktionary.org/wiki/Rechnung",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "kunde",
+    "word": "Kunde",
+    "articles": [
+      "der"
+    ],
+    "plural": "Kunden",
+    "pluralForms": [
+      "Kunden"
+    ],
+    "singularOnly": false,
+    "translation": "cliente (hombre)",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Der Kunde zahlt bar.",
+    "rule": "Excepción a la pista -e: der Kunde nombra a un cliente hombre. Acusativo: den Kunden.",
+    "ruleId": "excepcion-e",
+    "exception": true,
+    "image": "images/kunde.svg",
+    "emoji": "🛒",
+    "aliases": [],
+    "illustration": "customer",
+    "source": "https://de.wiktionary.org/wiki/Kunde",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "kundin",
+    "word": "Kundin",
+    "articles": [
+      "die"
+    ],
+    "plural": "Kundinnen",
+    "pluralForms": [
+      "Kundinnen"
+    ],
+    "singularOnly": false,
+    "translation": "clienta",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Die Kundin zahlt bar.",
+    "rule": "Los nombres de personas femeninas con -in llevan die.",
+    "ruleId": "in",
+    "exception": false,
+    "image": "images/kundin.svg",
+    "emoji": "🛒",
+    "aliases": [],
+    "illustration": "customer",
+    "source": "https://de.wiktionary.org/wiki/Kundin",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "tuete",
+    "word": "Tüte",
+    "articles": [
+      "die"
+    ],
+    "plural": "Tüten",
+    "pluralForms": [
+      "Tüten"
+    ],
+    "singularOnly": false,
+    "translation": "bolsa",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Möchten Sie eine Tüte?",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/tuete.svg",
+    "emoji": "🛍️",
+    "aliases": [],
+    "illustration": "paperbag",
+    "source": "https://de.wiktionary.org/wiki/Tüte",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "preis",
+    "word": "Preis",
+    "articles": [
+      "der"
+    ],
+    "plural": "Preise",
+    "pluralForms": [
+      "Preise"
+    ],
+    "singularOnly": false,
+    "translation": "precio",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Der Preis ist gut.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Preis» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/preis.svg",
+    "emoji": "🏷️",
+    "aliases": [],
+    "illustration": "tag",
+    "source": "https://de.wiktionary.org/wiki/Preis",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "ware",
+    "word": "Ware",
+    "articles": [
+      "die"
+    ],
+    "plural": "Waren",
+    "pluralForms": [
+      "Waren"
+    ],
+    "singularOnly": false,
+    "translation": "mercancía",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Die Ware ist im Lager.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/ware.svg",
+    "emoji": "📦",
+    "aliases": [],
+    "illustration": "goods",
+    "source": "https://de.wiktionary.org/wiki/Ware",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "lieferung",
+    "word": "Lieferung",
+    "articles": [
+      "die"
+    ],
+    "plural": "Lieferungen",
+    "pluralForms": [
+      "Lieferungen"
+    ],
+    "singularOnly": false,
+    "translation": "entrega; envío",
+    "category": "trabajo",
+    "lesson": "3",
+    "photoId": null,
+    "example": "Die Lieferung kommt heute.",
+    "rule": "Los sufijos -ung, -heit, -keit, -tät, -schaft e -ion son femeninos: die.",
+    "ruleId": "sufijo-femenino",
+    "exception": false,
+    "image": "images/lieferung.svg",
+    "emoji": "🚚",
+    "aliases": [],
+    "illustration": "delivery",
+    "source": "https://de.wiktionary.org/wiki/Lieferung",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  }
+]

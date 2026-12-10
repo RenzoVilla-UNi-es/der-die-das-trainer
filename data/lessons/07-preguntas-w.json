@@ -1,0 +1,271 @@
+{
+  "id": "07-preguntas-w",
+  "title": "Preguntas con W",
+  "stage": "p3c",
+  "notes": "Wer pregunta por personas; was por cosas o acciones. Wo = dónde estás; woher = de dónde vienes; wohin = adónde vas. En una pregunta W, el verbo va después de la palabra interrogativa.",
+  "cards": [
+    {
+      "id": "07-preguntas-w-001",
+      "type": "choice",
+      "prompt": "___ ist das? — Das ist Ana.",
+      "answers": [
+        "Wer"
+      ],
+      "options": [
+        "Wer",
+        "Was",
+        "Woher"
+      ],
+      "explanation": "Wer pregunta por una persona.",
+      "speech": "Wer ist das? — Das ist Ana.",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-002",
+      "type": "choice",
+      "prompt": "___ ist das? — Das ist ein Buch.",
+      "answers": [
+        "Was"
+      ],
+      "options": [
+        "Was",
+        "Wer",
+        "Woher"
+      ],
+      "explanation": "Was pregunta por una cosa.",
+      "speech": "Was ist das? — Das ist ein Buch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-003",
+      "type": "choice",
+      "prompt": "___ wohnen Sie? — In Berlin.",
+      "answers": [
+        "Wo"
+      ],
+      "options": [
+        "Wo",
+        "Wer",
+        "Was",
+        "Woher"
+      ],
+      "explanation": "Wo pregunta por la ubicación.",
+      "speech": "Wo wohnen Sie? — In Berlin.",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-004",
+      "type": "choice",
+      "prompt": "___ kommen Sie? — Aus Peru.",
+      "answers": [
+        "Woher"
+      ],
+      "options": [
+        "Woher",
+        "Wer",
+        "Was"
+      ],
+      "explanation": "Woher pregunta por el origen. Se responde con aus.",
+      "speech": "Woher kommen Sie? — Aus Peru.",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-005",
+      "type": "choice",
+      "prompt": "___ gehen Sie? — Nach Hause.",
+      "answers": [
+        "Wohin"
+      ],
+      "options": [
+        "Wohin",
+        "Wer",
+        "Was",
+        "Woher"
+      ],
+      "explanation": "Wohin pregunta por el destino.",
+      "speech": "Wohin gehen Sie? — Nach Hause.",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-006",
+      "type": "choice",
+      "prompt": "___ heißen Sie? — Ana.",
+      "answers": [
+        "Wie"
+      ],
+      "options": [
+        "Wie",
+        "Wer",
+        "Was",
+        "Woher"
+      ],
+      "explanation": "Wie heißen Sie? pregunta el nombre.",
+      "speech": "Wie heißen Sie? — Ana.",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-007",
+      "type": "choice",
+      "prompt": "___ ist der Termin? — Am Montag.",
+      "answers": [
+        "Wann"
+      ],
+      "options": [
+        "Wann",
+        "Wer",
+        "Was",
+        "Woher"
+      ],
+      "explanation": "Wann pregunta por el momento.",
+      "speech": "Wann ist der Termin? — Am Montag.",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-008",
+      "type": "choice",
+      "prompt": "___ lernst du? — Deutsch.",
+      "answers": [
+        "Was"
+      ],
+      "options": [
+        "Was",
+        "Wer",
+        "Woher"
+      ],
+      "explanation": "Was pregunta qué aprendes.",
+      "speech": "Was lernst du? — Deutsch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-009",
+      "type": "choice",
+      "prompt": "___ kommt heute? — Der Lehrer.",
+      "answers": [
+        "Wer"
+      ],
+      "options": [
+        "Wer",
+        "Was",
+        "Woher"
+      ],
+      "explanation": "Wer pregunta quién viene.",
+      "speech": "Wer kommt heute? — Der Lehrer.",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-010",
+      "type": "choice",
+      "prompt": "___ geht es Ihnen? — Gut.",
+      "answers": [
+        "Wie"
+      ],
+      "options": [
+        "Wie",
+        "Wer",
+        "Was",
+        "Woher"
+      ],
+      "explanation": "Wie pregunta cómo.",
+      "speech": "Wie geht es Ihnen? — Gut.",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-011",
+      "type": "choice",
+      "prompt": "___ ist die Schule? — Hier.",
+      "answers": [
+        "Wo"
+      ],
+      "options": [
+        "Wo",
+        "Wer",
+        "Was",
+        "Woher"
+      ],
+      "explanation": "Wo pregunta dónde está la escuela.",
+      "speech": "Wo ist die Schule? — Hier.",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-012",
+      "type": "choice",
+      "prompt": "___ fährst du? — Nach Berlin.",
+      "answers": [
+        "Wohin"
+      ],
+      "options": [
+        "Wohin",
+        "Wer",
+        "Was",
+        "Woher"
+      ],
+      "explanation": "Wohin pregunta adónde vas.",
+      "speech": "Wohin fährst du? — Nach Berlin.",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-013",
+      "type": "choice",
+      "prompt": "¿Qué pregunta significa «¿Vive usted en Berlín?»?",
+      "answers": [
+        "Wohnen Sie in Berlin?"
+      ],
+      "options": [
+        "Wohnen Sie in Berlin?",
+        "Sie wohnen in Berlin.",
+        "Ich lerne Deutsch."
+      ],
+      "explanation": "En una pregunta de sí/no el verbo conjugado va primero.",
+      "speech": "Wohnen Sie in Berlin?",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-014",
+      "type": "choice",
+      "prompt": "¿Qué pregunta significa «¿Tienes un libro?»?",
+      "answers": [
+        "Hast du ein Buch?"
+      ],
+      "options": [
+        "Hast du ein Buch?",
+        "Sie wohnen in Berlin.",
+        "Ich lerne Deutsch."
+      ],
+      "explanation": "En una pregunta de sí/no el verbo conjugado va primero.",
+      "speech": "Hast du ein Buch?",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-015",
+      "type": "choice",
+      "prompt": "¿Qué pregunta significa «¿Aprendes alemán?»?",
+      "answers": [
+        "Lernst du Deutsch?"
+      ],
+      "options": [
+        "Lernst du Deutsch?",
+        "Sie wohnen in Berlin.",
+        "Ich lerne Deutsch."
+      ],
+      "explanation": "En una pregunta de sí/no el verbo conjugado va primero.",
+      "speech": "Lernst du Deutsch?",
+      "errorType": "frase"
+    },
+    {
+      "id": "07-preguntas-w-016",
+      "type": "choice",
+      "prompt": "¿Qué pregunta significa «¿Es usted profesora?»?",
+      "answers": [
+        "Sind Sie Lehrerin?"
+      ],
+      "options": [
+        "Sind Sie Lehrerin?",
+        "Sie wohnen in Berlin.",
+        "Ich lerne Deutsch."
+      ],
+      "explanation": "En una pregunta de sí/no el verbo conjugado va primero.",
+      "speech": "Sind Sie Lehrerin?",
+      "errorType": "frase"
+    }
+  ]
+}

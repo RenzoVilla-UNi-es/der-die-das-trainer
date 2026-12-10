@@ -1,0 +1,120 @@
+{
+  "id": "02-presentarse",
+  "title": "Presentarse",
+  "stage": "p1",
+  "notes": "El verbo conjugado va en segunda posición en una frase afirmativa: Ich wohne in Berlin.",
+  "cards": [
+    {
+      "id": "02-presentarse-001",
+      "type": "choice",
+      "prompt": "Wie heißen Sie?",
+      "answers": [
+        "Ich heiße Ana."
+      ],
+      "options": [
+        "Ich heiße Ana.",
+        "Ich bin müde.",
+        "Ich spreche Deutsch."
+      ],
+      "explanation": "Pregunta por el nombre. Heißen = llamarse.",
+      "speech": "Wie heißen Sie?",
+      "errorType": "frase"
+    },
+    {
+      "id": "02-presentarse-002",
+      "type": "choice",
+      "prompt": "Woher kommen Sie?",
+      "answers": [
+        "Ich komme aus Peru."
+      ],
+      "options": [
+        "Ich komme aus Peru.",
+        "Ich bin müde.",
+        "Ich spreche Deutsch."
+      ],
+      "explanation": "Woher pregunta por el origen; aus introduce el país.",
+      "speech": "Woher kommen Sie?",
+      "errorType": "frase"
+    },
+    {
+      "id": "02-presentarse-003",
+      "type": "choice",
+      "prompt": "Wo wohnen Sie?",
+      "answers": [
+        "Ich wohne in Berlin."
+      ],
+      "options": [
+        "Ich wohne in Berlin.",
+        "Ich bin müde.",
+        "Ich spreche Deutsch."
+      ],
+      "explanation": "Wo pregunta por el lugar donde vives; in introduce la ciudad.",
+      "speech": "Wo wohnen Sie?",
+      "errorType": "frase"
+    },
+    {
+      "id": "02-presentarse-004",
+      "type": "choice",
+      "prompt": "Was sind Sie von Beruf?",
+      "answers": [
+        "Ich bin Lehrerin von Beruf."
+      ],
+      "options": [
+        "Ich bin Lehrerin von Beruf.",
+        "Ich bin müde.",
+        "Ich spreche Deutsch."
+      ],
+      "explanation": "Se pregunta la profesión. Con sein no se usa normalmente ein/eine delante de la profesión.",
+      "speech": "Was sind Sie von Beruf?",
+      "errorType": "frase"
+    },
+    {
+      "id": "02-presentarse-005",
+      "type": "text",
+      "prompt": "Completa: Ich ___ Ana.",
+      "answers": [
+        "heiße"
+      ],
+      "options": [],
+      "explanation": "Elige la forma para ich: heiße, komme, wohne o bin.",
+      "speech": "Ich heiße",
+      "errorType": "frase"
+    },
+    {
+      "id": "02-presentarse-006",
+      "type": "text",
+      "prompt": "Completa: Ich ___ aus Peru.",
+      "answers": [
+        "komme"
+      ],
+      "options": [],
+      "explanation": "Elige la forma para ich: heiße, komme, wohne o bin.",
+      "speech": "Ich komme",
+      "errorType": "frase"
+    },
+    {
+      "id": "02-presentarse-007",
+      "type": "text",
+      "prompt": "Completa: Ich ___ in Berlin.",
+      "answers": [
+        "wohne"
+      ],
+      "options": [],
+      "explanation": "Elige la forma para ich: heiße, komme, wohne o bin.",
+      "speech": "Ich wohne",
+      "errorType": "frase"
+    },
+    {
+      "id": "02-presentarse-008",
+      "type": "text",
+      "prompt": "Completa: Ich ___ Lehrer von Beruf.",
+      "answers": [
+        "bin"
+      ],
+      "options": [],
+      "explanation": "Elige la forma para ich: heiße, komme, wohne o bin.",
+      "speech": "Ich bin",
+      "errorType": "frase"
+    }
+  ]
+}

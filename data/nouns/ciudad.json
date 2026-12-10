@@ -1,0 +1,360 @@
+[
+  {
+    "id": "bahnhof",
+    "word": "Bahnhof",
+    "articles": [
+      "der"
+    ],
+    "plural": "Bahnhöfe",
+    "pluralForms": [
+      "Bahnhöfe"
+    ],
+    "singularOnly": false,
+    "translation": "estación de tren",
+    "category": "ciudad",
+    "lesson": "4",
+    "photoId": null,
+    "example": "Der Bahnhof ist dort.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Hof (der).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/bahnhof.svg",
+    "emoji": "🚉",
+    "aliases": [],
+    "illustration": "station",
+    "source": "https://de.wiktionary.org/wiki/Bahnhof",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "bus",
+    "word": "Bus",
+    "articles": [
+      "der"
+    ],
+    "plural": "Busse",
+    "pluralForms": [
+      "Busse"
+    ],
+    "singularOnly": false,
+    "translation": "autobús",
+    "category": "ciudad",
+    "lesson": "4",
+    "photoId": null,
+    "example": "Der Bus kommt gleich.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Bus» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/bus.svg",
+    "emoji": "🚌",
+    "aliases": [],
+    "illustration": "bus",
+    "source": "https://de.wiktionary.org/wiki/Bus",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "haltestelle",
+    "word": "Haltestelle",
+    "articles": [
+      "die"
+    ],
+    "plural": "Haltestellen",
+    "pluralForms": [
+      "Haltestellen"
+    ],
+    "singularOnly": false,
+    "translation": "parada (transporte)",
+    "category": "ciudad",
+    "lesson": "4",
+    "photoId": null,
+    "example": "Die Haltestelle ist dort.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Stelle (die).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/haltestelle.svg",
+    "emoji": "🚏",
+    "aliases": [],
+    "illustration": "stop",
+    "source": "https://de.wiktionary.org/wiki/Haltestelle",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "termin",
+    "word": "Termin",
+    "articles": [
+      "der"
+    ],
+    "plural": "Termine",
+    "pluralForms": [
+      "Termine"
+    ],
+    "singularOnly": false,
+    "translation": "cita",
+    "category": "ciudad",
+    "lesson": "4",
+    "photoId": null,
+    "example": "Ich habe einen Termin.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Termin» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/termin.svg",
+    "emoji": "📅",
+    "aliases": [],
+    "illustration": "calendar",
+    "source": "https://de.wiktionary.org/wiki/Termin",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "arzt",
+    "word": "Arzt",
+    "articles": [
+      "der"
+    ],
+    "plural": "Ärzte",
+    "pluralForms": [
+      "Ärzte"
+    ],
+    "singularOnly": false,
+    "translation": "médico (hombre)",
+    "category": "ciudad",
+    "lesson": "4",
+    "photoId": null,
+    "example": "Der Arzt ist hier.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Arzt» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/arzt.svg",
+    "emoji": "🩺",
+    "aliases": [],
+    "illustration": "doctor",
+    "source": "https://de.wiktionary.org/wiki/Arzt",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "apotheke",
+    "word": "Apotheke",
+    "articles": [
+      "die"
+    ],
+    "plural": "Apotheken",
+    "pluralForms": [
+      "Apotheken"
+    ],
+    "singularOnly": false,
+    "translation": "farmacia",
+    "category": "ciudad",
+    "lesson": "4",
+    "photoId": null,
+    "example": "Die Apotheke ist offen.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/apotheke.svg",
+    "emoji": "💊",
+    "aliases": [],
+    "illustration": "pharmacy",
+    "source": "https://de.wiktionary.org/wiki/Apotheke",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "supermarkt",
+    "word": "Supermarkt",
+    "articles": [
+      "der"
+    ],
+    "plural": "Supermärkte",
+    "pluralForms": [
+      "Supermärkte"
+    ],
+    "singularOnly": false,
+    "translation": "supermercado",
+    "category": "ciudad",
+    "lesson": "4",
+    "photoId": null,
+    "example": "Der Supermarkt ist groß.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Markt (der).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/supermarkt.svg",
+    "emoji": "🛒",
+    "aliases": [],
+    "illustration": "market",
+    "source": "https://de.wiktionary.org/wiki/Supermarkt",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "baeckerei",
+    "word": "Bäckerei",
+    "articles": [
+      "die"
+    ],
+    "plural": "Bäckereien",
+    "pluralForms": [
+      "Bäckereien"
+    ],
+    "singularOnly": false,
+    "translation": "panadería",
+    "category": "ciudad",
+    "lesson": "4",
+    "photoId": null,
+    "example": "Die Bäckerei ist offen.",
+    "rule": "Los nombres con el sufijo -ei suelen llevar die.",
+    "ruleId": "ei",
+    "exception": false,
+    "image": "images/baeckerei.svg",
+    "emoji": "🥐",
+    "aliases": [],
+    "illustration": "bakery",
+    "source": "https://de.wiktionary.org/wiki/Bäckerei",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "bank",
+    "word": "Bank",
+    "articles": [
+      "die"
+    ],
+    "plural": "Banken",
+    "pluralForms": [
+      "Banken"
+    ],
+    "singularOnly": false,
+    "translation": "banco (entidad financiera)",
+    "category": "ciudad",
+    "lesson": "4",
+    "photoId": null,
+    "example": "Die Bank ist offen.",
+    "rule": "Sin regla: hay que memorizarla. Repite «die Bank» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/bank.svg",
+    "emoji": "🏦",
+    "aliases": [],
+    "illustration": "bank",
+    "source": "https://de.wiktionary.org/wiki/Bank",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "post",
+    "word": "Post",
+    "articles": [
+      "die"
+    ],
+    "plural": "—",
+    "pluralForms": [],
+    "singularOnly": true,
+    "translation": "correos; oficina de correos",
+    "category": "ciudad",
+    "lesson": "4",
+    "photoId": null,
+    "example": "Die Post ist offen.",
+    "rule": "Sin regla: hay que memorizarla. Repite «die Post» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/post.svg",
+    "emoji": "✉️",
+    "aliases": [],
+    "illustration": "post",
+    "source": "https://de.wiktionary.org/wiki/Post",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "auto",
+    "word": "Auto",
+    "articles": [
+      "das"
+    ],
+    "plural": "Autos",
+    "pluralForms": [
+      "Autos"
+    ],
+    "singularOnly": false,
+    "translation": "coche",
+    "category": "ciudad",
+    "lesson": "4",
+    "photoId": null,
+    "example": "Das Auto ist neu.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Auto» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/auto.svg",
+    "emoji": "🚗",
+    "aliases": [],
+    "illustration": "car",
+    "source": "https://de.wiktionary.org/wiki/Auto",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "fahrrad",
+    "word": "Fahrrad",
+    "articles": [
+      "das"
+    ],
+    "plural": "Fahrräder",
+    "pluralForms": [
+      "Fahrräder"
+    ],
+    "singularOnly": false,
+    "translation": "bicicleta",
+    "category": "ciudad",
+    "lesson": "4",
+    "photoId": null,
+    "example": "Das Fahrrad ist neu.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Rad (das).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/fahrrad.svg",
+    "emoji": "🚲",
+    "aliases": [],
+    "illustration": "bike",
+    "source": "https://de.wiktionary.org/wiki/Fahrrad",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  }
+]

@@ -1,0 +1,232 @@
+{
+  "id": "16-acusativo",
+  "title": "Introducción al acusativo",
+  "stage": "p3f",
+  "notes": "Con haben, brauchen, kaufen, suchen, finden, möchten y es gibt, el objeto de estos ejemplos va en acusativo. Solo cambia el masculino entre los géneros en singular: der → den, ein → einen, kein → keinen. Femenino y neutro conservan die/eine/keine y das/ein/kein. Con sein: nominativo. Algunos nombres masculinos como Kunde cambian también su terminación (den Kunden); aquí empezamos por Tisch.",
+  "cards": [
+    {
+      "id": "16-acusativo-001",
+      "type": "choice",
+      "prompt": "Ich habe ___ Tisch. (uno)",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Tisch es masculino y es el objeto: ein → einen.",
+      "speech": "Ich habe einen Tisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-002",
+      "type": "choice",
+      "prompt": "Ich brauche ___ Tisch. (uno)",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Tisch es masculino y es el objeto: ein → einen.",
+      "speech": "Ich brauche einen Tisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-003",
+      "type": "choice",
+      "prompt": "Ich kaufe ___ Tisch. (uno)",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Tisch es masculino y es el objeto: ein → einen.",
+      "speech": "Ich kaufe einen Tisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-004",
+      "type": "choice",
+      "prompt": "Ich suche ___ Tisch. (uno)",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Tisch es masculino y es el objeto: ein → einen.",
+      "speech": "Ich suche einen Tisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-005",
+      "type": "choice",
+      "prompt": "Ich finde ___ Tisch. (uno)",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Tisch es masculino y es el objeto: ein → einen.",
+      "speech": "Ich finde einen Tisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-006",
+      "type": "choice",
+      "prompt": "Ich möchte ___ Tisch. (uno)",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Tisch es masculino y es el objeto: ein → einen.",
+      "speech": "Ich möchte einen Tisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-007",
+      "type": "choice",
+      "prompt": "Es gibt ___ Tisch. (uno)",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Es gibt lleva acusativo; masculino: einen.",
+      "speech": "Es gibt einen Tisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-008",
+      "type": "choice",
+      "prompt": "Ich habe ___ Lampe. (una)",
+      "answers": [
+        "eine"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "El femenino no cambia: eine Lampe.",
+      "speech": "Ich habe eine Lampe.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-009",
+      "type": "choice",
+      "prompt": "Ich brauche ___ Buch. (uno)",
+      "answers": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "El neutro no cambia: ein Buch.",
+      "speech": "Ich brauche ein Buch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-010",
+      "type": "choice",
+      "prompt": "Ich habe ___ Tisch. (ninguno)",
+      "answers": [
+        "keinen"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "keinen"
+      ],
+      "explanation": "Negación masculina en acusativo: keinen.",
+      "speech": "Ich habe keinen Tisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-011",
+      "type": "choice",
+      "prompt": "Ich habe ___ Tasche. (ninguna)",
+      "answers": [
+        "keine"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "keinen"
+      ],
+      "explanation": "Femenino: keine Tasche.",
+      "speech": "Ich habe keine Tasche.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-012",
+      "type": "choice",
+      "prompt": "Ich habe ___ Bett. (ninguno)",
+      "answers": [
+        "kein"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "keinen"
+      ],
+      "explanation": "Neutro: kein Bett.",
+      "speech": "Ich habe kein Bett.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-013",
+      "type": "choice",
+      "prompt": "Das ist ___ Tisch. (uno)",
+      "answers": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein se usa nominativo: ein Tisch.",
+      "speech": "Das ist ein Tisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "16-acusativo-014",
+      "type": "choice",
+      "prompt": "Ich suche ___ Tisch. (el)",
+      "answers": [
+        "den"
+      ],
+      "options": [
+        "der",
+        "den",
+        "das"
+      ],
+      "explanation": "El artículo definido masculino cambia der → den.",
+      "speech": "Ich suche den Tisch.",
+      "errorType": "frase"
+    }
+  ]
+}

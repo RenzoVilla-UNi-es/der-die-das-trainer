@@ -1,0 +1,200 @@
+{
+  "id": "15-negacion",
+  "title": "Negación: kein y nicht",
+  "stage": "p3e",
+  "notes": "Kein niega un sustantivo con artículo indefinido o sin artículo. Nicht niega, por ejemplo, un adjetivo o una acción. Das ist kein Tisch. Das ist keine Lampe. Ich bin nicht müde.",
+  "cards": [
+    {
+      "id": "15-negacion-001",
+      "type": "choice",
+      "prompt": "Das ist ___ Tisch.",
+      "answers": [
+        "kein"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explanation": "Tisch es masculino en nominativo: kein.",
+      "speech": "Das ist kein Tisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "15-negacion-002",
+      "type": "choice",
+      "prompt": "Das ist ___ Lampe.",
+      "answers": [
+        "keine"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explanation": "Lampe es femenino: keine.",
+      "speech": "Das ist keine Lampe.",
+      "errorType": "frase"
+    },
+    {
+      "id": "15-negacion-003",
+      "type": "choice",
+      "prompt": "Das ist ___ Buch.",
+      "answers": [
+        "kein"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explanation": "Buch es neutro: kein.",
+      "speech": "Das ist kein Buch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "15-negacion-004",
+      "type": "choice",
+      "prompt": "Ich bin ___ müde.",
+      "answers": [
+        "nicht"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explanation": "Müde es un adjetivo: nicht müde.",
+      "speech": "Ich bin nicht müde.",
+      "errorType": "frase"
+    },
+    {
+      "id": "15-negacion-005",
+      "type": "choice",
+      "prompt": "Die Lampe ist ___ neu.",
+      "answers": [
+        "nicht"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explanation": "Neu es un adjetivo: nicht neu.",
+      "speech": "Die Lampe ist nicht neu.",
+      "errorType": "frase"
+    },
+    {
+      "id": "15-negacion-006",
+      "type": "choice",
+      "prompt": "Das ist ___ Tasche.",
+      "answers": [
+        "keine"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explanation": "Tasche es femenino: keine.",
+      "speech": "Das ist keine Tasche.",
+      "errorType": "frase"
+    },
+    {
+      "id": "15-negacion-007",
+      "type": "choice",
+      "prompt": "Das ist ___ Bett.",
+      "answers": [
+        "kein"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explanation": "Bett es neutro: kein.",
+      "speech": "Das ist kein Bett.",
+      "errorType": "frase"
+    },
+    {
+      "id": "15-negacion-008",
+      "type": "choice",
+      "prompt": "Ich wohne ___ in Berlin.",
+      "answers": [
+        "nicht"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explanation": "Se niega el complemento in Berlin con nicht.",
+      "speech": "Ich wohne nicht in Berlin.",
+      "errorType": "frase"
+    },
+    {
+      "id": "15-negacion-009",
+      "type": "choice",
+      "prompt": "Das ist ___ Uhr.",
+      "answers": [
+        "keine"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explanation": "Uhr es femenino: keine.",
+      "speech": "Das ist keine Uhr.",
+      "errorType": "frase"
+    },
+    {
+      "id": "15-negacion-010",
+      "type": "choice",
+      "prompt": "Ich arbeite heute ___.",
+      "answers": [
+        "nicht"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explanation": "Se niega la acción con nicht.",
+      "speech": "Ich arbeite heute nicht.",
+      "errorType": "frase"
+    },
+    {
+      "id": "15-negacion-011",
+      "type": "choice",
+      "prompt": "Das sind ___ Bücher.",
+      "answers": [
+        "keine"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explanation": "El plural de kein es keine en nominativo.",
+      "speech": "Das sind keine Bücher.",
+      "errorType": "frase"
+    },
+    {
+      "id": "15-negacion-012",
+      "type": "choice",
+      "prompt": "Das ist ___ Sofa.",
+      "answers": [
+        "kein"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explanation": "Sofa es neutro: kein.",
+      "speech": "Das ist kein Sofa.",
+      "errorType": "frase"
+    }
+  ]
+}

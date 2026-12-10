@@ -1,0 +1,72 @@
+{
+  "id": "20-caja",
+  "title": "En la caja",
+  "stage": "p4",
+  "notes": "Expresiones útiles de tienda y gasolinera. Mit Karte usa dativo; den Beleg e Ihren Ausweis son objetos masculinos en acusativo.",
+  "cards": [
+    {
+      "id": "20-caja-001",
+      "type": "choice",
+      "prompt": "Bar oder mit ___?",
+      "answers": [
+        "Karte"
+      ],
+      "options": [
+        "Karte",
+        "Karton",
+        "Küche"
+      ],
+      "explanation": "Mit Karte = con tarjeta.",
+      "speech": "Bar oder mit Karte?",
+      "errorType": "frase"
+    },
+    {
+      "id": "20-caja-002",
+      "type": "choice",
+      "prompt": "Möchten Sie ___ Tüte?",
+      "answers": [
+        "eine"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Tüte es femenino y no cambia en acusativo.",
+      "speech": "Möchten Sie eine Tüte?",
+      "errorType": "frase"
+    },
+    {
+      "id": "20-caja-003",
+      "type": "choice",
+      "prompt": "Brauchen Sie ___ Beleg?",
+      "answers": [
+        "den"
+      ],
+      "options": [
+        "der",
+        "den",
+        "das"
+      ],
+      "explanation": "Beleg es masculino: der → den en acusativo.",
+      "speech": "Brauchen Sie den Beleg?",
+      "errorType": "frase"
+    },
+    {
+      "id": "20-caja-004",
+      "type": "choice",
+      "prompt": "Darf ich Ihren Ausweis ___?",
+      "answers": [
+        "sehen"
+      ],
+      "options": [
+        "sehen",
+        "wohnen",
+        "heißen"
+      ],
+      "explanation": "Sehen = ver. El infinitivo va al final con darf.",
+      "speech": "Darf ich Ihren Ausweis sehen?",
+      "errorType": "frase"
+    }
+  ]
+}

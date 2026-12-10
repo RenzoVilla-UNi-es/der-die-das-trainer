@@ -1,0 +1,478 @@
+{
+  "id": "18-formularios",
+  "title": "Formularios: datos de ejemplo",
+  "stage": "p4",
+  "notes": "Todos los datos son ficticios. Name suele indicar apellido, y Vorname nombre de pila; comprueba el formulario concreto. PLZ es el código postal. No introduzcas aquí datos sensibles reales.",
+  "cards": [
+    {
+      "id": "18-formularios-001",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «Name»?",
+      "answers": [
+        "García"
+      ],
+      "options": [
+        "García",
+        "Berlin",
+        "Ana",
+        "14.03.1995"
+      ],
+      "explanation": "Name = apellido. Ejemplo: García.",
+      "speech": "Name. García",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-002",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «Name»?",
+      "answers": [
+        "apellido"
+      ],
+      "options": [
+        "apellido",
+        "profesión",
+        "ciudad de residencia"
+      ],
+      "explanation": "Name pide apellido.",
+      "speech": "Name",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-003",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «Vorname»?",
+      "answers": [
+        "Ana"
+      ],
+      "options": [
+        "Ana",
+        "Berlin",
+        "14.03.1995"
+      ],
+      "explanation": "Vorname = nombre de pila. Ejemplo: Ana.",
+      "speech": "Vorname. Ana",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-004",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «Vorname»?",
+      "answers": [
+        "nombre de pila"
+      ],
+      "options": [
+        "nombre de pila",
+        "profesión",
+        "apellido",
+        "ciudad de residencia"
+      ],
+      "explanation": "Vorname pide nombre de pila.",
+      "speech": "Vorname",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-005",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «Geburtsdatum»?",
+      "answers": [
+        "14.03.1995"
+      ],
+      "options": [
+        "14.03.1995",
+        "Berlin",
+        "Ana"
+      ],
+      "explanation": "Geburtsdatum = fecha de nacimiento en formato día.mes.año. Ejemplo: 14.03.1995.",
+      "speech": "Geburtsdatum. 14.03.1995",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-006",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «Geburtsdatum»?",
+      "answers": [
+        "fecha de nacimiento en formato día.mes.año"
+      ],
+      "options": [
+        "fecha de nacimiento en formato día.mes.año",
+        "profesión",
+        "apellido",
+        "ciudad de residencia"
+      ],
+      "explanation": "Geburtsdatum pide fecha de nacimiento en formato día.mes.año.",
+      "speech": "Geburtsdatum",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-007",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «Geburtsort»?",
+      "answers": [
+        "Lima"
+      ],
+      "options": [
+        "Lima",
+        "Berlin",
+        "Ana",
+        "14.03.1995"
+      ],
+      "explanation": "Geburtsort = ciudad de nacimiento. Ejemplo: Lima.",
+      "speech": "Geburtsort. Lima",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-008",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «Geburtsort»?",
+      "answers": [
+        "ciudad de nacimiento"
+      ],
+      "options": [
+        "ciudad de nacimiento",
+        "profesión",
+        "apellido",
+        "ciudad de residencia"
+      ],
+      "explanation": "Geburtsort pide ciudad de nacimiento.",
+      "speech": "Geburtsort",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-009",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «Staatsangehörigkeit»?",
+      "answers": [
+        "peruanisch"
+      ],
+      "options": [
+        "peruanisch",
+        "Berlin",
+        "Ana",
+        "14.03.1995"
+      ],
+      "explanation": "Staatsangehörigkeit = nacionalidad; no el idioma. Ejemplo: peruanisch.",
+      "speech": "Staatsangehörigkeit. peruanisch",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-010",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «Staatsangehörigkeit»?",
+      "answers": [
+        "nacionalidad; no el idioma"
+      ],
+      "options": [
+        "nacionalidad; no el idioma",
+        "profesión",
+        "apellido",
+        "ciudad de residencia"
+      ],
+      "explanation": "Staatsangehörigkeit pide nacionalidad; no el idioma.",
+      "speech": "Staatsangehörigkeit",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-011",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «Straße»?",
+      "answers": [
+        "Musterstraße"
+      ],
+      "options": [
+        "Musterstraße",
+        "Berlin",
+        "Ana",
+        "14.03.1995"
+      ],
+      "explanation": "Straße = nombre de la calle. Ejemplo: Musterstraße.",
+      "speech": "Straße. Musterstraße",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-012",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «Straße»?",
+      "answers": [
+        "nombre de la calle"
+      ],
+      "options": [
+        "nombre de la calle",
+        "profesión",
+        "apellido",
+        "ciudad de residencia"
+      ],
+      "explanation": "Straße pide nombre de la calle.",
+      "speech": "Straße",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-013",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «Hausnummer»?",
+      "answers": [
+        "12"
+      ],
+      "options": [
+        "12",
+        "Berlin",
+        "Ana",
+        "14.03.1995"
+      ],
+      "explanation": "Hausnummer = número del edificio. Ejemplo: 12.",
+      "speech": "Hausnummer. 12",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-014",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «Hausnummer»?",
+      "answers": [
+        "número del edificio"
+      ],
+      "options": [
+        "número del edificio",
+        "profesión",
+        "apellido",
+        "ciudad de residencia"
+      ],
+      "explanation": "Hausnummer pide número del edificio.",
+      "speech": "Hausnummer",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-015",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «PLZ»?",
+      "answers": [
+        "12345"
+      ],
+      "options": [
+        "12345",
+        "Berlin",
+        "Ana",
+        "14.03.1995"
+      ],
+      "explanation": "PLZ = código postal; este es un ejemplo ficticio. Ejemplo: 12345.",
+      "speech": "PLZ. 12345",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-016",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «PLZ»?",
+      "answers": [
+        "código postal; este es un ejemplo ficticio"
+      ],
+      "options": [
+        "código postal; este es un ejemplo ficticio",
+        "profesión",
+        "apellido",
+        "ciudad de residencia"
+      ],
+      "explanation": "PLZ pide código postal; este es un ejemplo ficticio.",
+      "speech": "PLZ",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-017",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «Wohnort»?",
+      "answers": [
+        "Berlin"
+      ],
+      "options": [
+        "Berlin",
+        "Ana",
+        "14.03.1995"
+      ],
+      "explanation": "Wohnort = ciudad de residencia. Ejemplo: Berlin.",
+      "speech": "Wohnort. Berlin",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-018",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «Wohnort»?",
+      "answers": [
+        "ciudad de residencia"
+      ],
+      "options": [
+        "ciudad de residencia",
+        "profesión",
+        "apellido"
+      ],
+      "explanation": "Wohnort pide ciudad de residencia.",
+      "speech": "Wohnort",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-019",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «Telefon»?",
+      "answers": [
+        "030 000000"
+      ],
+      "options": [
+        "030 000000",
+        "Berlin",
+        "Ana",
+        "14.03.1995"
+      ],
+      "explanation": "Telefon = número de teléfono ficticio. Ejemplo: 030 000000.",
+      "speech": "Telefon. 030 000000",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-020",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «Telefon»?",
+      "answers": [
+        "número de teléfono ficticio"
+      ],
+      "options": [
+        "número de teléfono ficticio",
+        "profesión",
+        "apellido",
+        "ciudad de residencia"
+      ],
+      "explanation": "Telefon pide número de teléfono ficticio.",
+      "speech": "Telefon",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-021",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «E-Mail»?",
+      "answers": [
+        "ana@example.com"
+      ],
+      "options": [
+        "ana@example.com",
+        "Berlin",
+        "Ana",
+        "14.03.1995"
+      ],
+      "explanation": "E-Mail = correo electrónico ficticio. Ejemplo: ana@example.com.",
+      "speech": "E-Mail. ana@example.com",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-022",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «E-Mail»?",
+      "answers": [
+        "correo electrónico ficticio"
+      ],
+      "options": [
+        "correo electrónico ficticio",
+        "profesión",
+        "apellido",
+        "ciudad de residencia"
+      ],
+      "explanation": "E-Mail pide correo electrónico ficticio.",
+      "speech": "E-Mail",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-023",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «Familienstand»?",
+      "answers": [
+        "ledig"
+      ],
+      "options": [
+        "ledig",
+        "Berlin",
+        "Ana",
+        "14.03.1995"
+      ],
+      "explanation": "Familienstand = estado civil: soltera/o. Ejemplo: ledig.",
+      "speech": "Familienstand. ledig",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-024",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «Familienstand»?",
+      "answers": [
+        "estado civil: soltera/o"
+      ],
+      "options": [
+        "estado civil: soltera/o",
+        "profesión",
+        "apellido",
+        "ciudad de residencia"
+      ],
+      "explanation": "Familienstand pide estado civil: soltera/o.",
+      "speech": "Familienstand",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-025",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «Beruf»?",
+      "answers": [
+        "Lehrerin"
+      ],
+      "options": [
+        "Lehrerin",
+        "Berlin",
+        "Ana",
+        "14.03.1995"
+      ],
+      "explanation": "Beruf = profesión. Ejemplo: Lehrerin.",
+      "speech": "Beruf. Lehrerin",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-026",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «Beruf»?",
+      "answers": [
+        "profesión"
+      ],
+      "options": [
+        "profesión",
+        "apellido",
+        "ciudad de residencia"
+      ],
+      "explanation": "Beruf pide profesión.",
+      "speech": "Beruf",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-027",
+      "type": "choice",
+      "prompt": "Ficha ficticia de Ana García. ¿Qué va en «Sprachen»?",
+      "answers": [
+        "Spanisch, Deutsch"
+      ],
+      "options": [
+        "Spanisch, Deutsch",
+        "Berlin",
+        "Ana",
+        "14.03.1995"
+      ],
+      "explanation": "Sprachen = idiomas que habla. Ejemplo: Spanisch, Deutsch.",
+      "speech": "Sprachen. Spanisch, Deutsch",
+      "errorType": "frase"
+    },
+    {
+      "id": "18-formularios-028",
+      "type": "choice",
+      "prompt": "¿Qué significa el campo «Sprachen»?",
+      "answers": [
+        "idiomas que habla"
+      ],
+      "options": [
+        "idiomas que habla",
+        "profesión",
+        "apellido",
+        "ciudad de residencia"
+      ],
+      "explanation": "Sprachen pide idiomas que habla.",
+      "speech": "Sprachen",
+      "errorType": "frase"
+    }
+  ]
+}

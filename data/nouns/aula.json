@@ -1,0 +1,788 @@
+[
+  {
+    "id": "buch",
+    "word": "Buch",
+    "articles": [
+      "das"
+    ],
+    "plural": "Bücher",
+    "pluralForms": [
+      "Bücher"
+    ],
+    "singularOnly": false,
+    "translation": "libro",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Das Buch ist interessant.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Buch» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/buch.svg",
+    "emoji": "📕",
+    "aliases": [],
+    "illustration": "book",
+    "source": "https://de.wiktionary.org/wiki/Buch",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "heft",
+    "word": "Heft",
+    "articles": [
+      "das"
+    ],
+    "plural": "Hefte",
+    "pluralForms": [
+      "Hefte"
+    ],
+    "singularOnly": false,
+    "translation": "cuaderno",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Das Heft ist neu.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Heft» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/heft.svg",
+    "emoji": "📓",
+    "aliases": [],
+    "illustration": "notebook",
+    "source": "https://de.wiktionary.org/wiki/Heft",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "kuli",
+    "word": "Kuli",
+    "articles": [
+      "der"
+    ],
+    "plural": "Kulis",
+    "pluralForms": [
+      "Kulis"
+    ],
+    "singularOnly": false,
+    "translation": "bolígrafo (coloquial)",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Der Kuli ist hier.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Kuli» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/kuli.svg",
+    "emoji": "🖊️",
+    "aliases": [
+      "Kugelschreiber"
+    ],
+    "illustration": "pen",
+    "source": "https://de.wiktionary.org/wiki/Kuli",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "kugelschreiber",
+    "word": "Kugelschreiber",
+    "articles": [
+      "der"
+    ],
+    "plural": "Kugelschreiber",
+    "pluralForms": [
+      "Kugelschreiber"
+    ],
+    "singularOnly": false,
+    "translation": "bolígrafo",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Der Kugelschreiber ist neu.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Schreiber (der).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/kugelschreiber.svg",
+    "emoji": "🖊️",
+    "aliases": [
+      "Kuli"
+    ],
+    "illustration": "pen",
+    "source": "https://de.wiktionary.org/wiki/Kugelschreiber",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "stift",
+    "word": "Stift",
+    "articles": [
+      "der"
+    ],
+    "plural": "Stifte",
+    "pluralForms": [
+      "Stifte"
+    ],
+    "singularOnly": false,
+    "translation": "lápiz; instrumento para escribir",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Der Stift ist hier.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Stift» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/stift.svg",
+    "emoji": "🖍️",
+    "aliases": [],
+    "illustration": "marker",
+    "source": "https://de.wiktionary.org/wiki/Stift",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "bleistift",
+    "word": "Bleistift",
+    "articles": [
+      "der"
+    ],
+    "plural": "Bleistifte",
+    "pluralForms": [
+      "Bleistifte"
+    ],
+    "singularOnly": false,
+    "translation": "lápiz",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Der Bleistift ist lang.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Stift (der).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/bleistift.svg",
+    "emoji": "✏️",
+    "aliases": [],
+    "illustration": "pencil",
+    "source": "https://de.wiktionary.org/wiki/Bleistift",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "radiergummi",
+    "word": "Radiergummi",
+    "articles": [
+      "der",
+      "das"
+    ],
+    "plural": "Radiergummis",
+    "pluralForms": [
+      "Radiergummis"
+    ],
+    "singularOnly": false,
+    "translation": "goma de borrar",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Der Radiergummi ist klein.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Radiergummi» e imagina el objeto. Se aceptan ambos artículos: der/das.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/radiergummi.svg",
+    "emoji": "▰",
+    "aliases": [],
+    "illustration": "eraser",
+    "source": "https://de.wiktionary.org/wiki/Radiergummi",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "lineal",
+    "word": "Lineal",
+    "articles": [
+      "das"
+    ],
+    "plural": "Lineale",
+    "pluralForms": [
+      "Lineale"
+    ],
+    "singularOnly": false,
+    "translation": "regla (instrumento)",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Das Lineal ist lang.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Lineal» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/lineal.svg",
+    "emoji": "📏",
+    "aliases": [],
+    "illustration": "ruler",
+    "source": "https://de.wiktionary.org/wiki/Lineal",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "tasche",
+    "word": "Tasche",
+    "articles": [
+      "die"
+    ],
+    "plural": "Taschen",
+    "pluralForms": [
+      "Taschen"
+    ],
+    "singularOnly": false,
+    "translation": "bolso; bolsa",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Die Tasche ist schwer.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/tasche.svg",
+    "emoji": "👜",
+    "aliases": [],
+    "illustration": "bag",
+    "source": "https://de.wiktionary.org/wiki/Tasche",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "brille",
+    "word": "Brille",
+    "articles": [
+      "die"
+    ],
+    "plural": "Brillen",
+    "pluralForms": [
+      "Brillen"
+    ],
+    "singularOnly": false,
+    "translation": "gafas",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Die Brille ist hier.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/brille.svg",
+    "emoji": "👓",
+    "aliases": [],
+    "illustration": "glasses",
+    "source": "https://de.wiktionary.org/wiki/Brille",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "handy",
+    "word": "Handy",
+    "articles": [
+      "das"
+    ],
+    "plural": "Handys",
+    "pluralForms": [
+      "Handys"
+    ],
+    "singularOnly": false,
+    "translation": "teléfono móvil",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Das Handy ist neu.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Handy» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/handy.svg",
+    "emoji": "📱",
+    "aliases": [],
+    "illustration": "phone",
+    "source": "https://de.wiktionary.org/wiki/Handy",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "laptop",
+    "word": "Laptop",
+    "articles": [
+      "der",
+      "das"
+    ],
+    "plural": "Laptops",
+    "pluralForms": [
+      "Laptops"
+    ],
+    "singularOnly": false,
+    "translation": "ordenador portátil",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Der Laptop ist teuer.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Laptop» e imagina el objeto. Se aceptan ambos artículos: der/das.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/laptop.svg",
+    "emoji": "💻",
+    "aliases": [],
+    "illustration": "laptop",
+    "source": "https://de.wiktionary.org/wiki/Laptop",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "tablet",
+    "word": "Tablet",
+    "articles": [
+      "das"
+    ],
+    "plural": "Tablets",
+    "pluralForms": [
+      "Tablets"
+    ],
+    "singularOnly": false,
+    "translation": "tableta electrónica",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Das Tablet ist neu.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Tablet» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/tablet.svg",
+    "emoji": "📱",
+    "aliases": [],
+    "illustration": "tablet",
+    "source": "https://de.wiktionary.org/wiki/Tablet",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "tafel",
+    "word": "Tafel",
+    "articles": [
+      "die"
+    ],
+    "plural": "Tafeln",
+    "pluralForms": [
+      "Tafeln"
+    ],
+    "singularOnly": false,
+    "translation": "pizarra",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Die Tafel ist sauber.",
+    "rule": "Sin regla: hay que memorizarla. Repite «die Tafel» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/tafel.svg",
+    "emoji": "▭",
+    "aliases": [],
+    "illustration": "board",
+    "source": "https://de.wiktionary.org/wiki/Tafel",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "schluessel",
+    "word": "Schlüssel",
+    "articles": [
+      "der"
+    ],
+    "plural": "Schlüssel",
+    "pluralForms": [
+      "Schlüssel"
+    ],
+    "singularOnly": false,
+    "translation": "llave",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Der Schlüssel ist hier.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Schlüssel» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/schluessel.svg",
+    "emoji": "🔑",
+    "aliases": [],
+    "illustration": "key",
+    "source": "https://de.wiktionary.org/wiki/Schlüssel",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "flasche",
+    "word": "Flasche",
+    "articles": [
+      "die"
+    ],
+    "plural": "Flaschen",
+    "pluralForms": [
+      "Flaschen"
+    ],
+    "singularOnly": false,
+    "translation": "botella",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Die Flasche ist leer.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/flasche.svg",
+    "emoji": "🍾",
+    "aliases": [],
+    "illustration": "bottle",
+    "source": "https://de.wiktionary.org/wiki/Flasche",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "tasse",
+    "word": "Tasse",
+    "articles": [
+      "die"
+    ],
+    "plural": "Tassen",
+    "pluralForms": [
+      "Tassen"
+    ],
+    "singularOnly": false,
+    "translation": "taza",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Die Tasse ist voll.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/tasse.svg",
+    "emoji": "☕",
+    "aliases": [],
+    "illustration": "cup",
+    "source": "https://de.wiktionary.org/wiki/Tasse",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "zettel",
+    "word": "Zettel",
+    "articles": [
+      "der"
+    ],
+    "plural": "Zettel",
+    "pluralForms": [
+      "Zettel"
+    ],
+    "singularOnly": false,
+    "translation": "papelito; nota",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Der Zettel ist hier.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Zettel» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/zettel.svg",
+    "emoji": "📄",
+    "aliases": [],
+    "illustration": "note",
+    "source": "https://de.wiktionary.org/wiki/Zettel",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "woerterbuch",
+    "word": "Wörterbuch",
+    "articles": [
+      "das"
+    ],
+    "plural": "Wörterbücher",
+    "pluralForms": [
+      "Wörterbücher"
+    ],
+    "singularOnly": false,
+    "translation": "diccionario",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Das Wörterbuch hilft mir.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Buch (das).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/woerterbuch.svg",
+    "emoji": "📚",
+    "aliases": [],
+    "illustration": "dictionary",
+    "source": "https://de.wiktionary.org/wiki/Wörterbuch",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "schere",
+    "word": "Schere",
+    "articles": [
+      "die"
+    ],
+    "plural": "Scheren",
+    "pluralForms": [
+      "Scheren"
+    ],
+    "singularOnly": false,
+    "translation": "tijeras",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Die Schere ist hier.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/schere.svg",
+    "emoji": "✂️",
+    "aliases": [],
+    "illustration": "scissors",
+    "source": "https://de.wiktionary.org/wiki/Schere",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "jacke",
+    "word": "Jacke",
+    "articles": [
+      "die"
+    ],
+    "plural": "Jacken",
+    "pluralForms": [
+      "Jacken"
+    ],
+    "singularOnly": false,
+    "translation": "chaqueta",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Die Jacke ist warm.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/jacke.svg",
+    "emoji": "🧥",
+    "aliases": [],
+    "illustration": "jacket",
+    "source": "https://de.wiktionary.org/wiki/Jacke",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "blume",
+    "word": "Blume",
+    "articles": [
+      "die"
+    ],
+    "plural": "Blumen",
+    "pluralForms": [
+      "Blumen"
+    ],
+    "singularOnly": false,
+    "translation": "flor",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Die Blume ist schön.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/blume.svg",
+    "emoji": "🌼",
+    "aliases": [],
+    "illustration": "flower",
+    "source": "https://de.wiktionary.org/wiki/Blume",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "drucker",
+    "word": "Drucker",
+    "articles": [
+      "der"
+    ],
+    "plural": "Drucker",
+    "pluralForms": [
+      "Drucker"
+    ],
+    "singularOnly": false,
+    "translation": "impresora",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Der Drucker ist neu.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Drucker» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/drucker.svg",
+    "emoji": "🖨️",
+    "aliases": [],
+    "illustration": "printer",
+    "source": "https://de.wiktionary.org/wiki/Drucker",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "ordner",
+    "word": "Ordner",
+    "articles": [
+      "der"
+    ],
+    "plural": "Ordner",
+    "pluralForms": [
+      "Ordner"
+    ],
+    "singularOnly": false,
+    "translation": "archivador",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Der Ordner ist voll.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Ordner» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/ordner.svg",
+    "emoji": "🗂️",
+    "aliases": [],
+    "illustration": "binder",
+    "source": "https://de.wiktionary.org/wiki/Ordner",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "papier",
+    "word": "Papier",
+    "articles": [
+      "das"
+    ],
+    "plural": "Papiere",
+    "pluralForms": [
+      "Papiere"
+    ],
+    "singularOnly": false,
+    "translation": "papel",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Das Papier ist weiß.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Papier» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/papier.svg",
+    "emoji": "📄",
+    "aliases": [],
+    "illustration": "papers",
+    "source": "https://de.wiktionary.org/wiki/Papier",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "rucksack",
+    "word": "Rucksack",
+    "articles": [
+      "der"
+    ],
+    "plural": "Rucksäcke",
+    "pluralForms": [
+      "Rucksäcke"
+    ],
+    "singularOnly": false,
+    "translation": "mochila",
+    "category": "aula",
+    "lesson": "2",
+    "photoId": null,
+    "example": "Der Rucksack ist schwer.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Rucksack» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/rucksack.svg",
+    "emoji": "🎒",
+    "aliases": [],
+    "illustration": "backpack",
+    "source": "https://de.wiktionary.org/wiki/Rucksack",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  }
+]

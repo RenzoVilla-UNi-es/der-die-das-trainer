@@ -1,0 +1,1430 @@
+{
+  "id": "05-numeros",
+  "title": "Números de 0 a 100",
+  "stage": "p1",
+  "notes": "De 21 a 99 se dice primero la unidad y luego la decena, unidas por und: einundzwanzig = 21. Atención a sechzehn, siebzehn, sechzig, siebzig y dreißig.",
+  "cards": [
+    {
+      "id": "05-numeros-001",
+      "type": "text",
+      "prompt": "Escribe con cifras: null",
+      "answers": [
+        "0"
+      ],
+      "options": [],
+      "explanation": "0 = null.",
+      "speech": "null",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-002",
+      "type": "text",
+      "prompt": "Escribe con cifras: eins",
+      "answers": [
+        "1"
+      ],
+      "options": [],
+      "explanation": "1 = eins.",
+      "speech": "eins",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-003",
+      "type": "text",
+      "prompt": "Escribe con cifras: zwei",
+      "answers": [
+        "2"
+      ],
+      "options": [],
+      "explanation": "2 = zwei.",
+      "speech": "zwei",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-004",
+      "type": "text",
+      "prompt": "Escribe con cifras: drei",
+      "answers": [
+        "3"
+      ],
+      "options": [],
+      "explanation": "3 = drei.",
+      "speech": "drei",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-005",
+      "type": "text",
+      "prompt": "Escribe con cifras: vier",
+      "answers": [
+        "4"
+      ],
+      "options": [],
+      "explanation": "4 = vier.",
+      "speech": "vier",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-006",
+      "type": "text",
+      "prompt": "Escribe con cifras: fünf",
+      "answers": [
+        "5"
+      ],
+      "options": [],
+      "explanation": "5 = fünf.",
+      "speech": "fünf",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-007",
+      "type": "text",
+      "prompt": "Escribe con cifras: sechs",
+      "answers": [
+        "6"
+      ],
+      "options": [],
+      "explanation": "6 = sechs.",
+      "speech": "sechs",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-008",
+      "type": "text",
+      "prompt": "Escribe con cifras: sieben",
+      "answers": [
+        "7"
+      ],
+      "options": [],
+      "explanation": "7 = sieben.",
+      "speech": "sieben",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-009",
+      "type": "text",
+      "prompt": "Escribe con cifras: acht",
+      "answers": [
+        "8"
+      ],
+      "options": [],
+      "explanation": "8 = acht.",
+      "speech": "acht",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-010",
+      "type": "text",
+      "prompt": "Escribe con cifras: neun",
+      "answers": [
+        "9"
+      ],
+      "options": [],
+      "explanation": "9 = neun.",
+      "speech": "neun",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-011",
+      "type": "text",
+      "prompt": "Escribe con cifras: zehn",
+      "answers": [
+        "10"
+      ],
+      "options": [],
+      "explanation": "10 = zehn.",
+      "speech": "zehn",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-012",
+      "type": "text",
+      "prompt": "Escribe con cifras: elf",
+      "answers": [
+        "11"
+      ],
+      "options": [],
+      "explanation": "11 = elf.",
+      "speech": "elf",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-013",
+      "type": "text",
+      "prompt": "Escribe con cifras: zwölf",
+      "answers": [
+        "12"
+      ],
+      "options": [],
+      "explanation": "12 = zwölf.",
+      "speech": "zwölf",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-014",
+      "type": "text",
+      "prompt": "Escribe con cifras: dreizehn",
+      "answers": [
+        "13"
+      ],
+      "options": [],
+      "explanation": "13 = dreizehn.",
+      "speech": "dreizehn",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-015",
+      "type": "text",
+      "prompt": "Escribe con cifras: vierzehn",
+      "answers": [
+        "14"
+      ],
+      "options": [],
+      "explanation": "14 = vierzehn.",
+      "speech": "vierzehn",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-016",
+      "type": "text",
+      "prompt": "Escribe con cifras: fünfzehn",
+      "answers": [
+        "15"
+      ],
+      "options": [],
+      "explanation": "15 = fünfzehn.",
+      "speech": "fünfzehn",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-017",
+      "type": "text",
+      "prompt": "Escribe con cifras: sechzehn",
+      "answers": [
+        "16"
+      ],
+      "options": [],
+      "explanation": "16 = sechzehn.",
+      "speech": "sechzehn",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-018",
+      "type": "text",
+      "prompt": "Escribe con cifras: siebzehn",
+      "answers": [
+        "17"
+      ],
+      "options": [],
+      "explanation": "17 = siebzehn.",
+      "speech": "siebzehn",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-019",
+      "type": "text",
+      "prompt": "Escribe con cifras: achtzehn",
+      "answers": [
+        "18"
+      ],
+      "options": [],
+      "explanation": "18 = achtzehn.",
+      "speech": "achtzehn",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-020",
+      "type": "text",
+      "prompt": "Escribe con cifras: neunzehn",
+      "answers": [
+        "19"
+      ],
+      "options": [],
+      "explanation": "19 = neunzehn.",
+      "speech": "neunzehn",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-021",
+      "type": "text",
+      "prompt": "Escribe con cifras: zwanzig",
+      "answers": [
+        "20"
+      ],
+      "options": [],
+      "explanation": "20 = zwanzig.",
+      "speech": "zwanzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-022",
+      "type": "text",
+      "prompt": "Escribe con cifras: einundzwanzig",
+      "answers": [
+        "21"
+      ],
+      "options": [],
+      "explanation": "21 = einundzwanzig.",
+      "speech": "einundzwanzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-023",
+      "type": "text",
+      "prompt": "Escribe con cifras: zweiundzwanzig",
+      "answers": [
+        "22"
+      ],
+      "options": [],
+      "explanation": "22 = zweiundzwanzig.",
+      "speech": "zweiundzwanzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-024",
+      "type": "text",
+      "prompt": "Escribe con cifras: dreiundzwanzig",
+      "answers": [
+        "23"
+      ],
+      "options": [],
+      "explanation": "23 = dreiundzwanzig.",
+      "speech": "dreiundzwanzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-025",
+      "type": "text",
+      "prompt": "Escribe con cifras: vierundzwanzig",
+      "answers": [
+        "24"
+      ],
+      "options": [],
+      "explanation": "24 = vierundzwanzig.",
+      "speech": "vierundzwanzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-026",
+      "type": "text",
+      "prompt": "Escribe con cifras: fünfundzwanzig",
+      "answers": [
+        "25"
+      ],
+      "options": [],
+      "explanation": "25 = fünfundzwanzig.",
+      "speech": "fünfundzwanzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-027",
+      "type": "text",
+      "prompt": "Escribe con cifras: sechsundzwanzig",
+      "answers": [
+        "26"
+      ],
+      "options": [],
+      "explanation": "26 = sechsundzwanzig.",
+      "speech": "sechsundzwanzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-028",
+      "type": "text",
+      "prompt": "Escribe con cifras: siebenundzwanzig",
+      "answers": [
+        "27"
+      ],
+      "options": [],
+      "explanation": "27 = siebenundzwanzig.",
+      "speech": "siebenundzwanzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-029",
+      "type": "text",
+      "prompt": "Escribe con cifras: achtundzwanzig",
+      "answers": [
+        "28"
+      ],
+      "options": [],
+      "explanation": "28 = achtundzwanzig.",
+      "speech": "achtundzwanzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-030",
+      "type": "text",
+      "prompt": "Escribe con cifras: neunundzwanzig",
+      "answers": [
+        "29"
+      ],
+      "options": [],
+      "explanation": "29 = neunundzwanzig.",
+      "speech": "neunundzwanzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-031",
+      "type": "text",
+      "prompt": "Escribe con cifras: dreißig",
+      "answers": [
+        "30"
+      ],
+      "options": [],
+      "explanation": "30 = dreißig.",
+      "speech": "dreißig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-032",
+      "type": "text",
+      "prompt": "Escribe con cifras: einunddreißig",
+      "answers": [
+        "31"
+      ],
+      "options": [],
+      "explanation": "31 = einunddreißig.",
+      "speech": "einunddreißig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-033",
+      "type": "text",
+      "prompt": "Escribe con cifras: zweiunddreißig",
+      "answers": [
+        "32"
+      ],
+      "options": [],
+      "explanation": "32 = zweiunddreißig.",
+      "speech": "zweiunddreißig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-034",
+      "type": "text",
+      "prompt": "Escribe con cifras: dreiunddreißig",
+      "answers": [
+        "33"
+      ],
+      "options": [],
+      "explanation": "33 = dreiunddreißig.",
+      "speech": "dreiunddreißig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-035",
+      "type": "text",
+      "prompt": "Escribe con cifras: vierunddreißig",
+      "answers": [
+        "34"
+      ],
+      "options": [],
+      "explanation": "34 = vierunddreißig.",
+      "speech": "vierunddreißig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-036",
+      "type": "text",
+      "prompt": "Escribe con cifras: fünfunddreißig",
+      "answers": [
+        "35"
+      ],
+      "options": [],
+      "explanation": "35 = fünfunddreißig.",
+      "speech": "fünfunddreißig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-037",
+      "type": "text",
+      "prompt": "Escribe con cifras: sechsunddreißig",
+      "answers": [
+        "36"
+      ],
+      "options": [],
+      "explanation": "36 = sechsunddreißig.",
+      "speech": "sechsunddreißig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-038",
+      "type": "text",
+      "prompt": "Escribe con cifras: siebenunddreißig",
+      "answers": [
+        "37"
+      ],
+      "options": [],
+      "explanation": "37 = siebenunddreißig.",
+      "speech": "siebenunddreißig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-039",
+      "type": "text",
+      "prompt": "Escribe con cifras: achtunddreißig",
+      "answers": [
+        "38"
+      ],
+      "options": [],
+      "explanation": "38 = achtunddreißig.",
+      "speech": "achtunddreißig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-040",
+      "type": "text",
+      "prompt": "Escribe con cifras: neununddreißig",
+      "answers": [
+        "39"
+      ],
+      "options": [],
+      "explanation": "39 = neununddreißig.",
+      "speech": "neununddreißig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-041",
+      "type": "text",
+      "prompt": "Escribe con cifras: vierzig",
+      "answers": [
+        "40"
+      ],
+      "options": [],
+      "explanation": "40 = vierzig.",
+      "speech": "vierzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-042",
+      "type": "text",
+      "prompt": "Escribe con cifras: einundvierzig",
+      "answers": [
+        "41"
+      ],
+      "options": [],
+      "explanation": "41 = einundvierzig.",
+      "speech": "einundvierzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-043",
+      "type": "text",
+      "prompt": "Escribe con cifras: zweiundvierzig",
+      "answers": [
+        "42"
+      ],
+      "options": [],
+      "explanation": "42 = zweiundvierzig.",
+      "speech": "zweiundvierzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-044",
+      "type": "text",
+      "prompt": "Escribe con cifras: dreiundvierzig",
+      "answers": [
+        "43"
+      ],
+      "options": [],
+      "explanation": "43 = dreiundvierzig.",
+      "speech": "dreiundvierzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-045",
+      "type": "text",
+      "prompt": "Escribe con cifras: vierundvierzig",
+      "answers": [
+        "44"
+      ],
+      "options": [],
+      "explanation": "44 = vierundvierzig.",
+      "speech": "vierundvierzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-046",
+      "type": "text",
+      "prompt": "Escribe con cifras: fünfundvierzig",
+      "answers": [
+        "45"
+      ],
+      "options": [],
+      "explanation": "45 = fünfundvierzig.",
+      "speech": "fünfundvierzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-047",
+      "type": "text",
+      "prompt": "Escribe con cifras: sechsundvierzig",
+      "answers": [
+        "46"
+      ],
+      "options": [],
+      "explanation": "46 = sechsundvierzig.",
+      "speech": "sechsundvierzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-048",
+      "type": "text",
+      "prompt": "Escribe con cifras: siebenundvierzig",
+      "answers": [
+        "47"
+      ],
+      "options": [],
+      "explanation": "47 = siebenundvierzig.",
+      "speech": "siebenundvierzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-049",
+      "type": "text",
+      "prompt": "Escribe con cifras: achtundvierzig",
+      "answers": [
+        "48"
+      ],
+      "options": [],
+      "explanation": "48 = achtundvierzig.",
+      "speech": "achtundvierzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-050",
+      "type": "text",
+      "prompt": "Escribe con cifras: neunundvierzig",
+      "answers": [
+        "49"
+      ],
+      "options": [],
+      "explanation": "49 = neunundvierzig.",
+      "speech": "neunundvierzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-051",
+      "type": "text",
+      "prompt": "Escribe con cifras: fünfzig",
+      "answers": [
+        "50"
+      ],
+      "options": [],
+      "explanation": "50 = fünfzig.",
+      "speech": "fünfzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-052",
+      "type": "text",
+      "prompt": "Escribe con cifras: einundfünfzig",
+      "answers": [
+        "51"
+      ],
+      "options": [],
+      "explanation": "51 = einundfünfzig.",
+      "speech": "einundfünfzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-053",
+      "type": "text",
+      "prompt": "Escribe con cifras: zweiundfünfzig",
+      "answers": [
+        "52"
+      ],
+      "options": [],
+      "explanation": "52 = zweiundfünfzig.",
+      "speech": "zweiundfünfzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-054",
+      "type": "text",
+      "prompt": "Escribe con cifras: dreiundfünfzig",
+      "answers": [
+        "53"
+      ],
+      "options": [],
+      "explanation": "53 = dreiundfünfzig.",
+      "speech": "dreiundfünfzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-055",
+      "type": "text",
+      "prompt": "Escribe con cifras: vierundfünfzig",
+      "answers": [
+        "54"
+      ],
+      "options": [],
+      "explanation": "54 = vierundfünfzig.",
+      "speech": "vierundfünfzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-056",
+      "type": "text",
+      "prompt": "Escribe con cifras: fünfundfünfzig",
+      "answers": [
+        "55"
+      ],
+      "options": [],
+      "explanation": "55 = fünfundfünfzig.",
+      "speech": "fünfundfünfzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-057",
+      "type": "text",
+      "prompt": "Escribe con cifras: sechsundfünfzig",
+      "answers": [
+        "56"
+      ],
+      "options": [],
+      "explanation": "56 = sechsundfünfzig.",
+      "speech": "sechsundfünfzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-058",
+      "type": "text",
+      "prompt": "Escribe con cifras: siebenundfünfzig",
+      "answers": [
+        "57"
+      ],
+      "options": [],
+      "explanation": "57 = siebenundfünfzig.",
+      "speech": "siebenundfünfzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-059",
+      "type": "text",
+      "prompt": "Escribe con cifras: achtundfünfzig",
+      "answers": [
+        "58"
+      ],
+      "options": [],
+      "explanation": "58 = achtundfünfzig.",
+      "speech": "achtundfünfzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-060",
+      "type": "text",
+      "prompt": "Escribe con cifras: neunundfünfzig",
+      "answers": [
+        "59"
+      ],
+      "options": [],
+      "explanation": "59 = neunundfünfzig.",
+      "speech": "neunundfünfzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-061",
+      "type": "text",
+      "prompt": "Escribe con cifras: sechzig",
+      "answers": [
+        "60"
+      ],
+      "options": [],
+      "explanation": "60 = sechzig.",
+      "speech": "sechzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-062",
+      "type": "text",
+      "prompt": "Escribe con cifras: einundsechzig",
+      "answers": [
+        "61"
+      ],
+      "options": [],
+      "explanation": "61 = einundsechzig.",
+      "speech": "einundsechzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-063",
+      "type": "text",
+      "prompt": "Escribe con cifras: zweiundsechzig",
+      "answers": [
+        "62"
+      ],
+      "options": [],
+      "explanation": "62 = zweiundsechzig.",
+      "speech": "zweiundsechzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-064",
+      "type": "text",
+      "prompt": "Escribe con cifras: dreiundsechzig",
+      "answers": [
+        "63"
+      ],
+      "options": [],
+      "explanation": "63 = dreiundsechzig.",
+      "speech": "dreiundsechzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-065",
+      "type": "text",
+      "prompt": "Escribe con cifras: vierundsechzig",
+      "answers": [
+        "64"
+      ],
+      "options": [],
+      "explanation": "64 = vierundsechzig.",
+      "speech": "vierundsechzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-066",
+      "type": "text",
+      "prompt": "Escribe con cifras: fünfundsechzig",
+      "answers": [
+        "65"
+      ],
+      "options": [],
+      "explanation": "65 = fünfundsechzig.",
+      "speech": "fünfundsechzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-067",
+      "type": "text",
+      "prompt": "Escribe con cifras: sechsundsechzig",
+      "answers": [
+        "66"
+      ],
+      "options": [],
+      "explanation": "66 = sechsundsechzig.",
+      "speech": "sechsundsechzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-068",
+      "type": "text",
+      "prompt": "Escribe con cifras: siebenundsechzig",
+      "answers": [
+        "67"
+      ],
+      "options": [],
+      "explanation": "67 = siebenundsechzig.",
+      "speech": "siebenundsechzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-069",
+      "type": "text",
+      "prompt": "Escribe con cifras: achtundsechzig",
+      "answers": [
+        "68"
+      ],
+      "options": [],
+      "explanation": "68 = achtundsechzig.",
+      "speech": "achtundsechzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-070",
+      "type": "text",
+      "prompt": "Escribe con cifras: neunundsechzig",
+      "answers": [
+        "69"
+      ],
+      "options": [],
+      "explanation": "69 = neunundsechzig.",
+      "speech": "neunundsechzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-071",
+      "type": "text",
+      "prompt": "Escribe con cifras: siebzig",
+      "answers": [
+        "70"
+      ],
+      "options": [],
+      "explanation": "70 = siebzig.",
+      "speech": "siebzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-072",
+      "type": "text",
+      "prompt": "Escribe con cifras: einundsiebzig",
+      "answers": [
+        "71"
+      ],
+      "options": [],
+      "explanation": "71 = einundsiebzig.",
+      "speech": "einundsiebzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-073",
+      "type": "text",
+      "prompt": "Escribe con cifras: zweiundsiebzig",
+      "answers": [
+        "72"
+      ],
+      "options": [],
+      "explanation": "72 = zweiundsiebzig.",
+      "speech": "zweiundsiebzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-074",
+      "type": "text",
+      "prompt": "Escribe con cifras: dreiundsiebzig",
+      "answers": [
+        "73"
+      ],
+      "options": [],
+      "explanation": "73 = dreiundsiebzig.",
+      "speech": "dreiundsiebzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-075",
+      "type": "text",
+      "prompt": "Escribe con cifras: vierundsiebzig",
+      "answers": [
+        "74"
+      ],
+      "options": [],
+      "explanation": "74 = vierundsiebzig.",
+      "speech": "vierundsiebzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-076",
+      "type": "text",
+      "prompt": "Escribe con cifras: fünfundsiebzig",
+      "answers": [
+        "75"
+      ],
+      "options": [],
+      "explanation": "75 = fünfundsiebzig.",
+      "speech": "fünfundsiebzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-077",
+      "type": "text",
+      "prompt": "Escribe con cifras: sechsundsiebzig",
+      "answers": [
+        "76"
+      ],
+      "options": [],
+      "explanation": "76 = sechsundsiebzig.",
+      "speech": "sechsundsiebzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-078",
+      "type": "text",
+      "prompt": "Escribe con cifras: siebenundsiebzig",
+      "answers": [
+        "77"
+      ],
+      "options": [],
+      "explanation": "77 = siebenundsiebzig.",
+      "speech": "siebenundsiebzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-079",
+      "type": "text",
+      "prompt": "Escribe con cifras: achtundsiebzig",
+      "answers": [
+        "78"
+      ],
+      "options": [],
+      "explanation": "78 = achtundsiebzig.",
+      "speech": "achtundsiebzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-080",
+      "type": "text",
+      "prompt": "Escribe con cifras: neunundsiebzig",
+      "answers": [
+        "79"
+      ],
+      "options": [],
+      "explanation": "79 = neunundsiebzig.",
+      "speech": "neunundsiebzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-081",
+      "type": "text",
+      "prompt": "Escribe con cifras: achtzig",
+      "answers": [
+        "80"
+      ],
+      "options": [],
+      "explanation": "80 = achtzig.",
+      "speech": "achtzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-082",
+      "type": "text",
+      "prompt": "Escribe con cifras: einundachtzig",
+      "answers": [
+        "81"
+      ],
+      "options": [],
+      "explanation": "81 = einundachtzig.",
+      "speech": "einundachtzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-083",
+      "type": "text",
+      "prompt": "Escribe con cifras: zweiundachtzig",
+      "answers": [
+        "82"
+      ],
+      "options": [],
+      "explanation": "82 = zweiundachtzig.",
+      "speech": "zweiundachtzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-084",
+      "type": "text",
+      "prompt": "Escribe con cifras: dreiundachtzig",
+      "answers": [
+        "83"
+      ],
+      "options": [],
+      "explanation": "83 = dreiundachtzig.",
+      "speech": "dreiundachtzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-085",
+      "type": "text",
+      "prompt": "Escribe con cifras: vierundachtzig",
+      "answers": [
+        "84"
+      ],
+      "options": [],
+      "explanation": "84 = vierundachtzig.",
+      "speech": "vierundachtzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-086",
+      "type": "text",
+      "prompt": "Escribe con cifras: fünfundachtzig",
+      "answers": [
+        "85"
+      ],
+      "options": [],
+      "explanation": "85 = fünfundachtzig.",
+      "speech": "fünfundachtzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-087",
+      "type": "text",
+      "prompt": "Escribe con cifras: sechsundachtzig",
+      "answers": [
+        "86"
+      ],
+      "options": [],
+      "explanation": "86 = sechsundachtzig.",
+      "speech": "sechsundachtzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-088",
+      "type": "text",
+      "prompt": "Escribe con cifras: siebenundachtzig",
+      "answers": [
+        "87"
+      ],
+      "options": [],
+      "explanation": "87 = siebenundachtzig.",
+      "speech": "siebenundachtzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-089",
+      "type": "text",
+      "prompt": "Escribe con cifras: achtundachtzig",
+      "answers": [
+        "88"
+      ],
+      "options": [],
+      "explanation": "88 = achtundachtzig.",
+      "speech": "achtundachtzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-090",
+      "type": "text",
+      "prompt": "Escribe con cifras: neunundachtzig",
+      "answers": [
+        "89"
+      ],
+      "options": [],
+      "explanation": "89 = neunundachtzig.",
+      "speech": "neunundachtzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-091",
+      "type": "text",
+      "prompt": "Escribe con cifras: neunzig",
+      "answers": [
+        "90"
+      ],
+      "options": [],
+      "explanation": "90 = neunzig.",
+      "speech": "neunzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-092",
+      "type": "text",
+      "prompt": "Escribe con cifras: einundneunzig",
+      "answers": [
+        "91"
+      ],
+      "options": [],
+      "explanation": "91 = einundneunzig.",
+      "speech": "einundneunzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-093",
+      "type": "text",
+      "prompt": "Escribe con cifras: zweiundneunzig",
+      "answers": [
+        "92"
+      ],
+      "options": [],
+      "explanation": "92 = zweiundneunzig.",
+      "speech": "zweiundneunzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-094",
+      "type": "text",
+      "prompt": "Escribe con cifras: dreiundneunzig",
+      "answers": [
+        "93"
+      ],
+      "options": [],
+      "explanation": "93 = dreiundneunzig.",
+      "speech": "dreiundneunzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-095",
+      "type": "text",
+      "prompt": "Escribe con cifras: vierundneunzig",
+      "answers": [
+        "94"
+      ],
+      "options": [],
+      "explanation": "94 = vierundneunzig.",
+      "speech": "vierundneunzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-096",
+      "type": "text",
+      "prompt": "Escribe con cifras: fünfundneunzig",
+      "answers": [
+        "95"
+      ],
+      "options": [],
+      "explanation": "95 = fünfundneunzig.",
+      "speech": "fünfundneunzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-097",
+      "type": "text",
+      "prompt": "Escribe con cifras: sechsundneunzig",
+      "answers": [
+        "96"
+      ],
+      "options": [],
+      "explanation": "96 = sechsundneunzig.",
+      "speech": "sechsundneunzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-098",
+      "type": "text",
+      "prompt": "Escribe con cifras: siebenundneunzig",
+      "answers": [
+        "97"
+      ],
+      "options": [],
+      "explanation": "97 = siebenundneunzig.",
+      "speech": "siebenundneunzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-099",
+      "type": "text",
+      "prompt": "Escribe con cifras: achtundneunzig",
+      "answers": [
+        "98"
+      ],
+      "options": [],
+      "explanation": "98 = achtundneunzig.",
+      "speech": "achtundneunzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-100",
+      "type": "text",
+      "prompt": "Escribe con cifras: neunundneunzig",
+      "answers": [
+        "99"
+      ],
+      "options": [],
+      "explanation": "99 = neunundneunzig.",
+      "speech": "neunundneunzig",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-101",
+      "type": "text",
+      "prompt": "Escribe con cifras: einhundert",
+      "answers": [
+        "100"
+      ],
+      "options": [],
+      "explanation": "100 = einhundert. Se acepta también hundert.",
+      "speech": "einhundert",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "05-numeros-102",
+      "type": "text",
+      "prompt": "Escribe en alemán: 1",
+      "answers": [
+        "eins"
+      ],
+      "options": [],
+      "explanation": "Los números hasta 100 se escriben en una palabra: eins.",
+      "speech": "eins",
+      "errorType": "frase"
+    },
+    {
+      "id": "05-numeros-103",
+      "type": "text",
+      "prompt": "Escribe en alemán: 16",
+      "answers": [
+        "sechzehn"
+      ],
+      "options": [],
+      "explanation": "Los números hasta 100 se escriben en una palabra: sechzehn.",
+      "speech": "sechzehn",
+      "errorType": "frase"
+    },
+    {
+      "id": "05-numeros-104",
+      "type": "text",
+      "prompt": "Escribe en alemán: 17",
+      "answers": [
+        "siebzehn"
+      ],
+      "options": [],
+      "explanation": "Los números hasta 100 se escriben en una palabra: siebzehn.",
+      "speech": "siebzehn",
+      "errorType": "frase"
+    },
+    {
+      "id": "05-numeros-105",
+      "type": "text",
+      "prompt": "Escribe en alemán: 21",
+      "answers": [
+        "einundzwanzig"
+      ],
+      "options": [],
+      "explanation": "Los números hasta 100 se escriben en una palabra: einundzwanzig.",
+      "speech": "einundzwanzig",
+      "errorType": "frase"
+    },
+    {
+      "id": "05-numeros-106",
+      "type": "text",
+      "prompt": "Escribe en alemán: 30",
+      "answers": [
+        "dreißig"
+      ],
+      "options": [],
+      "explanation": "Los números hasta 100 se escriben en una palabra: dreißig.",
+      "speech": "dreißig",
+      "errorType": "frase"
+    },
+    {
+      "id": "05-numeros-107",
+      "type": "text",
+      "prompt": "Escribe en alemán: 60",
+      "answers": [
+        "sechzig"
+      ],
+      "options": [],
+      "explanation": "Los números hasta 100 se escriben en una palabra: sechzig.",
+      "speech": "sechzig",
+      "errorType": "frase"
+    },
+    {
+      "id": "05-numeros-108",
+      "type": "text",
+      "prompt": "Escribe en alemán: 70",
+      "answers": [
+        "siebzig"
+      ],
+      "options": [],
+      "explanation": "Los números hasta 100 se escriben en una palabra: siebzig.",
+      "speech": "siebzig",
+      "errorType": "frase"
+    },
+    {
+      "id": "05-numeros-109",
+      "type": "text",
+      "prompt": "Escribe en alemán: 99",
+      "answers": [
+        "neunundneunzig"
+      ],
+      "options": [],
+      "explanation": "Los números hasta 100 se escriben en una palabra: neunundneunzig.",
+      "speech": "neunundneunzig",
+      "errorType": "frase"
+    },
+    {
+      "id": "05-numeros-110",
+      "type": "text",
+      "prompt": "Escribe en alemán: 100",
+      "answers": [
+        "einhundert",
+        "hundert"
+      ],
+      "options": [],
+      "explanation": "Los números hasta 100 se escriben en una palabra: einhundert.",
+      "speech": "einhundert",
+      "errorType": "frase"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "10-vocabulario-clase",
+  "title": "Puntuación y palabras de clase",
+  "stage": "p1",
+  "notes": "Punkt = punto; Komma = coma; Fragezeichen = interrogación; Ausrufezeichen = exclamación. En alemán se coloca solo el signo final de interrogación o exclamación.",
+  "cards": [
+    {
+      "id": "10-vocabulario-clase-001",
+      "type": "choice",
+      "prompt": "¿Qué significa «der Punkt»?",
+      "answers": [
+        "punto"
+      ],
+      "options": [
+        "punto",
+        "verbo",
+        "artículo"
+      ],
+      "explanation": "der Punkt → die Punkte. Punto.",
+      "speech": "der Punkt",
+      "errorType": "frase"
+    },
+    {
+      "id": "10-vocabulario-clase-002",
+      "type": "choice",
+      "prompt": "¿Qué significa «das Komma»?",
+      "answers": [
+        "coma"
+      ],
+      "options": [
+        "coma",
+        "verbo",
+        "punto",
+        "artículo"
+      ],
+      "explanation": "das Komma → die Kommas / die Kommata. Coma.",
+      "speech": "das Komma",
+      "errorType": "frase"
+    },
+    {
+      "id": "10-vocabulario-clase-003",
+      "type": "choice",
+      "prompt": "¿Qué significa «das Fragezeichen»?",
+      "answers": [
+        "signo de interrogación"
+      ],
+      "options": [
+        "signo de interrogación",
+        "verbo",
+        "punto",
+        "artículo"
+      ],
+      "explanation": "das Fragezeichen → die Fragezeichen. Signo de interrogación.",
+      "speech": "das Fragezeichen",
+      "errorType": "frase"
+    },
+    {
+      "id": "10-vocabulario-clase-004",
+      "type": "choice",
+      "prompt": "¿Qué significa «das Ausrufezeichen»?",
+      "answers": [
+        "signo de exclamación"
+      ],
+      "options": [
+        "signo de exclamación",
+        "verbo",
+        "punto",
+        "artículo"
+      ],
+      "explanation": "das Ausrufezeichen → die Ausrufezeichen. Signo de exclamación.",
+      "speech": "das Ausrufezeichen",
+      "errorType": "frase"
+    },
+    {
+      "id": "10-vocabulario-clase-005",
+      "type": "choice",
+      "prompt": "¿Qué significa «das Nomen»?",
+      "answers": [
+        "sustantivo"
+      ],
+      "options": [
+        "sustantivo",
+        "verbo",
+        "punto",
+        "artículo"
+      ],
+      "explanation": "das Nomen → die Nomen / die Nomina. Sustantivo.",
+      "speech": "das Nomen",
+      "errorType": "frase"
+    },
+    {
+      "id": "10-vocabulario-clase-006",
+      "type": "choice",
+      "prompt": "¿Qué significa «das Verb»?",
+      "answers": [
+        "verbo"
+      ],
+      "options": [
+        "verbo",
+        "punto",
+        "artículo"
+      ],
+      "explanation": "das Verb → die Verben. Verbo.",
+      "speech": "das Verb",
+      "errorType": "frase"
+    },
+    {
+      "id": "10-vocabulario-clase-007",
+      "type": "choice",
+      "prompt": "¿Qué significa «der Artikel»?",
+      "answers": [
+        "artículo"
+      ],
+      "options": [
+        "artículo",
+        "verbo",
+        "punto"
+      ],
+      "explanation": "der Artikel → die Artikel. Artículo.",
+      "speech": "der Artikel",
+      "errorType": "frase"
+    },
+    {
+      "id": "10-vocabulario-clase-008",
+      "type": "choice",
+      "prompt": "¿Qué significa «das Pronomen»?",
+      "answers": [
+        "pronombre"
+      ],
+      "options": [
+        "pronombre",
+        "verbo",
+        "punto",
+        "artículo"
+      ],
+      "explanation": "das Pronomen → die Pronomen / die Pronomina. Pronombre.",
+      "speech": "das Pronomen",
+      "errorType": "frase"
+    }
+  ]
+}

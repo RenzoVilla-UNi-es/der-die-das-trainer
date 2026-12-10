@@ -1,0 +1,92 @@
+[
+  {
+    "id": "montag",
+    "word": "Montag",
+    "articles": [
+      "der"
+    ],
+    "plural": "Montage",
+    "pluralForms": [
+      "Montage"
+    ],
+    "singularOnly": false,
+    "translation": "lunes",
+    "category": "tiempo",
+    "lesson": "6",
+    "photoId": null,
+    "example": "Am Montag lerne ich.",
+    "rule": "Los días, meses y estaciones llevan der.",
+    "ruleId": "tiempo",
+    "exception": false,
+    "image": "images/montag.svg",
+    "emoji": "📅",
+    "aliases": [],
+    "illustration": "day",
+    "source": "https://de.wiktionary.org/wiki/Montag",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "januar",
+    "word": "Januar",
+    "articles": [
+      "der"
+    ],
+    "plural": "Januare",
+    "pluralForms": [
+      "Januare"
+    ],
+    "singularOnly": false,
+    "translation": "enero",
+    "category": "tiempo",
+    "lesson": "6",
+    "photoId": null,
+    "example": "Im Januar ist es kalt.",
+    "rule": "Los días, meses y estaciones llevan der.",
+    "ruleId": "tiempo",
+    "exception": false,
+    "image": "images/januar.svg",
+    "emoji": "🗓️",
+    "aliases": [],
+    "illustration": "month",
+    "source": "https://de.wiktionary.org/wiki/Januar",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "sommer",
+    "word": "Sommer",
+    "articles": [
+      "der"
+    ],
+    "plural": "Sommer",
+    "pluralForms": [
+      "Sommer"
+    ],
+    "singularOnly": false,
+    "translation": "verano",
+    "category": "tiempo",
+    "lesson": "6",
+    "photoId": null,
+    "example": "Im Sommer ist es warm.",
+    "rule": "Los días, meses y estaciones llevan der.",
+    "ruleId": "tiempo",
+    "exception": false,
+    "image": "images/sommer.svg",
+    "emoji": "☀️",
+    "aliases": [],
+    "illustration": "sun",
+    "source": "https://de.wiktionary.org/wiki/Sommer",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  }
+]

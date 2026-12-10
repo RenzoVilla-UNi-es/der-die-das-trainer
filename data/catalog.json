@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "nounFiles": [
+    "data/nouns/aula.json",
+    "data/nouns/casa.json",
+    "data/nouns/ciudad.json",
+    "data/nouns/comida.json",
+    "data/nouns/tiempo.json",
+    "data/nouns/trabajo.json"
+  ],
+  "verbFiles": [
+    "data/verbs/presente.json"
+  ],
+  "lessonFiles": [
+    "data/lessons/01-saludos.json",
+    "data/lessons/02-presentarse.json",
+    "data/lessons/03-profesiones.json",
+    "data/lessons/04-paises.json",
+    "data/lessons/05-numeros.json",
+    "data/lessons/06-alfabeto.json",
+    "data/lessons/07-preguntas-w.json",
+    "data/lessons/08-pronombres.json",
+    "data/lessons/09-reglas.json",
+    "data/lessons/10-vocabulario-clase.json",
+    "data/lessons/11-verbos.json",
+    "data/lessons/12-parejas.json",
+    "data/lessons/13-orden.json",
+    "data/lessons/14-ein-eine.json",
+    "data/lessons/15-negacion.json",
+    "data/lessons/16-acusativo.json",
+    "data/lessons/17-clase.json",
+    "data/lessons/18-formularios.json",
+    "data/lessons/19-mensajes.json",
+    "data/lessons/20-caja.json"
+  ],
+  "stages": [
+    {
+      "id": "p1",
+      "title": "Fase 1 · Reconocer",
+      "description": "Objetos, artículos, plurales y bases A1"
+    },
+    {
+      "id": "p2",
+      "title": "Fase 2 · Verbos",
+      "description": "Significado y después conjugación"
+    },
+    {
+      "id": "p3a",
+      "title": "3a · Pronombre + verbo",
+      "description": "Du bist · du hast"
+    },
+    {
+      "id": "p3b",
+      "title": "3b · Construir frases",
+      "description": "El verbo en segunda posición"
+    },
+    {
+      "id": "p3c",
+      "title": "3c · Hacer preguntas",
+      "description": "Preguntas W y preguntas sí/no"
+    },
+    {
+      "id": "p3d",
+      "title": "3d · Ein / eine",
+      "description": "Das ist ein Tisch"
+    },
+    {
+      "id": "p3e",
+      "title": "3e · Negar",
+      "description": "Kein, keine y nicht"
+    },
+    {
+      "id": "p3f",
+      "title": "3f · Acusativo",
+      "description": "Ich brauche einen Tisch"
+    },
+    {
+      "id": "p4",
+      "title": "Fase 4 · Usar el alemán",
+      "description": "Clase, formularios y mensajes"
+    }
+  ]
+}

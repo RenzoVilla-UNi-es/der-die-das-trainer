@@ -1,0 +1,1310 @@
+[
+  {
+    "word": "Buch",
+    "url": "https://de.wiktionary.org/wiki/Buch",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Buch die Bücher"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : libro → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Heft",
+    "url": "https://de.wiktionary.org/wiki/Heft",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Heft die Hefte",
+      "Nominativ das Heft die Hefte"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cuaderno → es m , libreta → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Kuli",
+    "url": "https://de.wiktionary.org/wiki/Kuli",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Kuli die Kulis",
+      "Nominativ der Kuli die Kulis"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : boli → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Kugelschreiber",
+    "url": "https://de.wiktionary.org/wiki/Kugelschreiber",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Kugelschreiber die Kugelschreiber"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : bolígrafo → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Stift",
+    "url": "https://de.wiktionary.org/wiki/Stift",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Stift die Stifte",
+      "Nominativ der Stift die Stifte",
+      "Nominativ das Stift die Stifte die Stifter"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : lápiz → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Bleistift",
+    "url": "https://de.wiktionary.org/wiki/Bleistift",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Bleistift die Bleistifte"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : lápiz → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Radiergummi",
+    "url": "https://de.wiktionary.org/wiki/Radiergummi",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Radiergummi das Radiergummi die Radiergummis"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : borrador → es m , goma de borrar → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Lineal",
+    "url": "https://de.wiktionary.org/wiki/Lineal",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Lineal die Lineale"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : regla → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Tasche",
+    "url": "https://de.wiktionary.org/wiki/Tasche",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Tasche die Taschen",
+      "Nominativ der Tasche (Tasche) die Tasche (Tasche) die Tasches die Tasche"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : bolsillo → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Brille",
+    "url": "https://de.wiktionary.org/wiki/Brille",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Brille die Brillen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : gafas → es f Pl. , anteojos → es m Pl.",
+    "status": "consulted"
+  },
+  {
+    "word": "Handy",
+    "url": "https://de.wiktionary.org/wiki/Handy",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Handy die Handys"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : Spanien : teléfono móvil → es m , Kurzform : móvil → es m ; Lateinamerika : teléfono celular → es m , Kurzform : celular → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Laptop",
+    "url": "https://de.wiktionary.org/wiki/Laptop",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Laptop das Laptop die Laptops"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : ordenador portátil → es m , computadora portátil → es f ; Chile: notebook → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Tablet",
+    "url": "https://de.wiktionary.org/wiki/Tablet",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Tablet die Tablets"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": null,
+    "status": "consulted"
+  },
+  {
+    "word": "Tafel",
+    "url": "https://de.wiktionary.org/wiki/Tafel",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Tafel die Tafeln",
+      "Nominativ der Tafel (Tafel) die Tafel (Tafel) die Tafels die Tafel",
+      "Nominativ (das) Tafel —"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : pizarrón → es m , pizarra → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Schlüssel",
+    "url": "https://de.wiktionary.org/wiki/Schl%C3%BCssel",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Schlüssel die Schlüssel",
+      "Nominativ der Schlüssel (Schlüssel) die Schlüssel (Schlüssel) die Schlüssels die Schlüssel"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : llave → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Flasche",
+    "url": "https://de.wiktionary.org/wiki/Flasche",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Flasche die Flaschen",
+      "Nominativ der Flasche (Flasche) die Flasche (Flasche) die Flasches die Flasche"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : botella → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Tasse",
+    "url": "https://de.wiktionary.org/wiki/Tasse",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Tasse die Tassen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : taza → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Zettel",
+    "url": "https://de.wiktionary.org/wiki/Zettel",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Zettel die Zettel",
+      "Nominativ der Zettel (Zettel) die Zettel (Zettel) die Zettels die Zettel"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : ficha → es f , papelito → es m , nota → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Wörterbuch",
+    "url": "https://de.wiktionary.org/wiki/W%C3%B6rterbuch",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Wörterbuch die Wörterbücher"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : diccionario → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Schere",
+    "url": "https://de.wiktionary.org/wiki/Schere",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Schere die Scheren"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : tijeras → es f Pl.",
+    "status": "consulted"
+  },
+  {
+    "word": "Jacke",
+    "url": "https://de.wiktionary.org/wiki/Jacke",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Jacke die Jacken"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : chaqueta → es , cazadora → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Blume",
+    "url": "https://de.wiktionary.org/wiki/Blume",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Blume die Blumen",
+      "Nominativ der Blume (Blume) die Blume (Blume) die Blumes die Blume",
+      "Nominativ (das) Blume —"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : flor → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Drucker",
+    "url": "https://de.wiktionary.org/wiki/Drucker",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Drucker die Drucker",
+      "Nominativ der Drucker (Drucker) die Drucker (Drucker) die Druckers die Drucker"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : impresora → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Ordner",
+    "url": "https://de.wiktionary.org/wiki/Ordner",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Ordner die Ordner"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : archivador → es m , carpeta → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Papier",
+    "url": "https://de.wiktionary.org/wiki/Papier",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Papier die Papiere"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : papel → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Rucksack",
+    "url": "https://de.wiktionary.org/wiki/Rucksack",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Rucksack die Rucksäcke"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : mochila → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Tisch",
+    "url": "https://de.wiktionary.org/wiki/Tisch",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Tisch die Tische"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : mesa → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Stuhl",
+    "url": "https://de.wiktionary.org/wiki/Stuhl",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Stuhl die Stühle"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : silla → es f , sede → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Sessel",
+    "url": "https://de.wiktionary.org/wiki/Sessel",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Sessel die Sessel"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : butaca → es f , sillón → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Schrank",
+    "url": "https://de.wiktionary.org/wiki/Schrank",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Schrank die Schränke"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : armario → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Kühlschrank",
+    "url": "https://de.wiktionary.org/wiki/K%C3%BChlschrank",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Kühlschrank die Kühlschränke"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : Spanien : frigorífico → es m / umgangssprachlich : frigo → es m , nevera → es f ; Lateinamerika : heladera → es f , ( Dominikanische Republik , Kuba ) frío → es m ; ( Bolivien , Chile , Ecuador , El Salvador , Guatemala , Honduras , Mexiko",
+    "status": "consulted"
+  },
+  {
+    "word": "Herd",
+    "url": "https://de.wiktionary.org/wiki/Herd",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Herd die Herde",
+      "Nominativ der Herd (Herd) die Herd (Herd) die Herds",
+      "Nominativ (das) Herd —"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : fogón → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Sofa",
+    "url": "https://de.wiktionary.org/wiki/Sofa",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Sofa die Sofas"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : sofá → es m , sillón → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Bett",
+    "url": "https://de.wiktionary.org/wiki/Bett",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Bett die Betten",
+      "Nominativ der Bett (Bett) die Bett (Bett) die Betts"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cama → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Regal",
+    "url": "https://de.wiktionary.org/wiki/Regal",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Regal die Regale die Regalien"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : estante → es m , estantería → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Bild",
+    "url": "https://de.wiktionary.org/wiki/Bild",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Bild die Bilder",
+      "Nominativ der Bild (Bild) die Bild (Bild) die Bilds"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : imagen → es , cuadro → es , pintura → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Fenster",
+    "url": "https://de.wiktionary.org/wiki/Fenster",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Fenster die Fenster"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : ventana → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Lampe",
+    "url": "https://de.wiktionary.org/wiki/Lampe",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Lampe die Lampen",
+      "Nominativ der Lampe (Lampe) die Lampe (Lampe) die Lampes die Lampe"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : lámpara → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Tür",
+    "url": "https://de.wiktionary.org/wiki/T%C3%BCr",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Tür die Türen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : puerta → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Uhr",
+    "url": "https://de.wiktionary.org/wiki/Uhr",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Uhr die Uhren"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : reloj → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Spülmaschine",
+    "url": "https://de.wiktionary.org/wiki/Sp%C3%BClmaschine",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Spülmaschine die Spülmaschinen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": null,
+    "status": "consulted"
+  },
+  {
+    "word": "Mikrowelle",
+    "url": "https://de.wiktionary.org/wiki/Mikrowelle",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Mikrowelle die Mikrowellen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : microonda → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Waschmaschine",
+    "url": "https://de.wiktionary.org/wiki/Waschmaschine",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Waschmaschine die Waschmaschinen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : lavadora → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Teppich",
+    "url": "https://de.wiktionary.org/wiki/Teppich",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Teppich die Teppiche"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : (Boden) alfombra → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Fernseher",
+    "url": "https://de.wiktionary.org/wiki/Fernseher",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Fernseher die Fernseher"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": null,
+    "status": "consulted"
+  },
+  {
+    "word": "Wohnung",
+    "url": "https://de.wiktionary.org/wiki/Wohnung",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Wohnung die Wohnungen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : apartamento → es m , casa → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Küche",
+    "url": "https://de.wiktionary.org/wiki/K%C3%BCche",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Küche die Küchen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cocina → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Bad",
+    "url": "https://de.wiktionary.org/wiki/Bad",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Bad die Bäder"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : baño → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Zimmer",
+    "url": "https://de.wiktionary.org/wiki/Zimmer",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Zimmer die Zimmer",
+      "Nominativ der Zimmer (Zimmer) die Zimmer (Zimmer) die Zimmers die Zimmer"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : habitación → es f , cuarto → es m , pieza → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Balkon",
+    "url": "https://de.wiktionary.org/wiki/Balkon",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Balkon die Balkons die Balkone"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : balcón → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Garten",
+    "url": "https://de.wiktionary.org/wiki/Garten",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Garten die Gärten"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : Blumengarten: jardín → es m , Obst- und Gemüsegarten: huerto → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Haus",
+    "url": "https://de.wiktionary.org/wiki/Haus",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Haus die Häuser"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : casa → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Spiegel",
+    "url": "https://de.wiktionary.org/wiki/Spiegel",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Spiegel die Spiegel",
+      "Nominativ der Spiegel (Spiegel) die Spiegel (Spiegel) die Spiegels die Spiegel",
+      "Nominativ (das) Spiegel —"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : espejo → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Dusche",
+    "url": "https://de.wiktionary.org/wiki/Dusche",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Dusche die Duschen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : ducha → es f , regadera → es f , lluvia → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Toilette",
+    "url": "https://de.wiktionary.org/wiki/Toilette",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Toilette die Toiletten"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : lavabo → es m , servicios → es m Pl , letrina → es m , inodoro → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Waschbecken",
+    "url": "https://de.wiktionary.org/wiki/Waschbecken",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Waschbecken die Waschbecken"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : lavabo → es m , lateinamerikanisch: lavamanos → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Handtuch",
+    "url": "https://de.wiktionary.org/wiki/Handtuch",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Handtuch die Handtücher"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : toalla → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Seife",
+    "url": "https://de.wiktionary.org/wiki/Seife",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Seife die Seifen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : jabón → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Zahnbürste",
+    "url": "https://de.wiktionary.org/wiki/Zahnb%C3%BCrste",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Zahnbürste die Zahnbürsten"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cepillo de dientes → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Zahnpasta",
+    "url": "https://de.wiktionary.org/wiki/Zahnpasta",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Zahnpasta die Zahnpasten"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : pasta dentífrica → es f , dentífrico → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Kamm",
+    "url": "https://de.wiktionary.org/wiki/Kamm",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Kamm die Kämme"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : peine → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Föhn",
+    "url": "https://de.wiktionary.org/wiki/F%C3%B6hn",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Föhn die Föhne"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : viento föhn → es m , viento foehn → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Messer",
+    "url": "https://de.wiktionary.org/wiki/Messer",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Messer die Messer",
+      "Nominativ der Messer die Messer"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cuchillo → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Gabel",
+    "url": "https://de.wiktionary.org/wiki/Gabel",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Gabel die Gabeln",
+      "Nominativ der Gabel (Gabel) die Gabel (Gabel) die Gabels die Gabel"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : horca → es f , essen: tenedor → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Löffel",
+    "url": "https://de.wiktionary.org/wiki/L%C3%B6ffel",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Löffel die Löffel",
+      "Nominativ der Löffel (Löffel) die Löffel (Löffel) die Löffels die Löffel"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cuchara → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Teller",
+    "url": "https://de.wiktionary.org/wiki/Teller",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Teller das Teller die Teller",
+      "Nominativ der Teller (Teller) die Teller (Teller) die Tellers die Teller"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : plato → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Glas",
+    "url": "https://de.wiktionary.org/wiki/Glas",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Glas die Gläser",
+      "Nominativ das Glas die Glasen",
+      "Nominativ der Glas (Glas) die Glas (Glas) die Glas die Glasens"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : vidrio → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Topf",
+    "url": "https://de.wiktionary.org/wiki/Topf",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Topf die Töpfe"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : maceta → es f , olla → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Pfanne",
+    "url": "https://de.wiktionary.org/wiki/Pfanne",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Pfanne die Pfannen",
+      "Nominativ der Pfanne (Pfanne) die Pfanne (Pfanne) die Pfannes die Pfanne"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : sartén → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Schüssel",
+    "url": "https://de.wiktionary.org/wiki/Sch%C3%BCssel",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Schüssel die Schüsseln",
+      "Nominativ der Schüssel (Schüssel) die Schüssel (Schüssel) die Schüssels die Schüssel"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cuenco → es m , tazón → es m , ensaladera → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Wasserkocher",
+    "url": "https://de.wiktionary.org/wiki/Wasserkocher",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Wasserkocher die Wasserkocher"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": null,
+    "status": "consulted"
+  },
+  {
+    "word": "Toaster",
+    "url": "https://de.wiktionary.org/wiki/Toaster",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Toaster die Toaster"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : tostadora → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Kaffeemaschine",
+    "url": "https://de.wiktionary.org/wiki/Kaffeemaschine",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Kaffeemaschine die Kaffeemaschinen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cafetera → es (eléctrica), máquina de café → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Besen",
+    "url": "https://de.wiktionary.org/wiki/Besen",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Besen die Besen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : escoba → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Eimer",
+    "url": "https://de.wiktionary.org/wiki/Eimer",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Eimer die Eimer",
+      "Nominativ die Eimer die Eimeren",
+      "Nominativ der Eimer (Eimer) die Eimer (Eimer) die Eimers die Eimer"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : balde → es m , cubo → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Staubsauger",
+    "url": "https://de.wiktionary.org/wiki/Staubsauger",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Staubsauger die Staubsauger"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : aspiradora → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Kissen",
+    "url": "https://de.wiktionary.org/wiki/Kissen",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Kissen die Kissen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cojín → es m , almohada → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Decke",
+    "url": "https://de.wiktionary.org/wiki/Decke",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Decke die Decken"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cubierta → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Kommode",
+    "url": "https://de.wiktionary.org/wiki/Kommode",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Kommode die Kommoden"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cómoda → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Vorhang",
+    "url": "https://de.wiktionary.org/wiki/Vorhang",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Vorhang die Vorhänge"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cortina → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Bahnhof",
+    "url": "https://de.wiktionary.org/wiki/Bahnhof",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Bahnhof die Bahnhöfe"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : estación ferroviaria → es f , estación de tren → es f , estación → es f , estación de ferrocarril → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Bus",
+    "url": "https://de.wiktionary.org/wiki/Bus",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Bus die Busse",
+      "Nominativ die Bus der Bus die Buses",
+      "Nominativ der Bus die Busse"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : bus → es m ; Argentinien : bondi → es m , Mexiko : camión → es m , Guatemala : camioneta → es f , Argentinien: cole → es m , colectivo → es m , Kanarische Inseln , Dominikanische Republik , Kuba , Puerto Rico , Venezuela : guagua → es f , ",
+    "status": "consulted"
+  },
+  {
+    "word": "Haltestelle",
+    "url": "https://de.wiktionary.org/wiki/Haltestelle",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Haltestelle die Haltestellen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : parada → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Termin",
+    "url": "https://de.wiktionary.org/wiki/Termin",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Termin die Termine"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cita → es f , plazo → es m , fecha → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Arzt",
+    "url": "https://de.wiktionary.org/wiki/Arzt",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Arzt die Ärzte",
+      "Nominativ der Arzt (Arzt) die Arzt (Arzt) die Arzts"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : doctor → es m , físico → es m , médico → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Apotheke",
+    "url": "https://de.wiktionary.org/wiki/Apotheke",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Apotheke die Apotheken"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : apoteca → es f , botica → es f , farmacia → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Supermarkt",
+    "url": "https://de.wiktionary.org/wiki/Supermarkt",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Supermarkt die Supermärkte"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : supermercado → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Bäckerei",
+    "url": "https://de.wiktionary.org/wiki/B%C3%A4ckerei",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Bäckerei die Bäckereien"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : panadería → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Bank",
+    "url": "https://de.wiktionary.org/wiki/Bank",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Bank die Bänke",
+      "Nominativ die Bank die Banken"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : escaño → es , banco → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Post",
+    "url": "https://de.wiktionary.org/wiki/Post",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Post die Posten",
+      "Nominativ der Post die Posts"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : correos → es m (Plural)",
+    "status": "consulted"
+  },
+  {
+    "word": "Auto",
+    "url": "https://de.wiktionary.org/wiki/Auto",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Auto die Autos",
+      "Nominativ das Auto die Autos"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : auto → es m , automóvil → es m , coche → es m ; Spanien ; Lateinamerika : ( Costa Rica , Dominikanische Republik , Ecuador , El Salvador , Guatemala , Honduras , Kolumbien , Kuba , nördliches und südliches Mexiko , Nicaragua , Panama , Per",
+    "status": "consulted"
+  },
+  {
+    "word": "Fahrrad",
+    "url": "https://de.wiktionary.org/wiki/Fahrrad",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Fahrrad die Fahrräder"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : bicicleta → es f ; Lateinamerika : ( Costa Rica , Mexiko , Peru ) bicla → es f , ( Honduras , El Salvador ) baica → es f , ( Ecuador , Uruguay ) chiva → es f , ( Kuba ) chivo → es m , ( Ecuador , Kolumbien , Venezuela ) cicla → es f , ( Gu",
+    "status": "consulted"
+  },
+  {
+    "word": "Käse",
+    "url": "https://de.wiktionary.org/wiki/K%C3%A4se",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Käse die Käse"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : queso → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Brötchen",
+    "url": "https://de.wiktionary.org/wiki/Br%C3%B6tchen",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Brötchen die Brötchen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : panecillo → es m , bocadillo → es m , bollito → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Apfel",
+    "url": "https://de.wiktionary.org/wiki/Apfel",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Apfel die Äpfel",
+      "Nominativ der Apfel (Apfel) die Apfel (Apfel) die Apfels die Apfel"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : manzana → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Brot",
+    "url": "https://de.wiktionary.org/wiki/Brot",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Brot die Brote"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : pan → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Ei",
+    "url": "https://de.wiktionary.org/wiki/Ei",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Ei die Eier"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : óvulo → es , huevo → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Wasser",
+    "url": "https://de.wiktionary.org/wiki/Wasser",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Wasser die Wasser die Wässer"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : agua → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Montag",
+    "url": "https://de.wiktionary.org/wiki/Montag",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Montag die Montage",
+      "Nominativ der Montag (Montag) die Montag (Montag) die Montags"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : lunes → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Januar",
+    "url": "https://de.wiktionary.org/wiki/Januar",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Januar die Januare"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : enero → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Sommer",
+    "url": "https://de.wiktionary.org/wiki/Sommer",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Sommer die Sommer",
+      "Nominativ der Sommer (Sommer) die Sommer (Sommer) die Sommers die Sommer"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : verano → es m , estío → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Kasse",
+    "url": "https://de.wiktionary.org/wiki/Kasse",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Kasse die Kassen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : caja → es f , caja registradora → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Beleg",
+    "url": "https://de.wiktionary.org/wiki/Beleg",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Beleg die Belege"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : evidencia → es f , prueba → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Ausweis",
+    "url": "https://de.wiktionary.org/wiki/Ausweis",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Ausweis die Ausweise",
+      "Nominativ Ausweis Ausweisy"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : documento → es m , carné → es m , identificación → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Karte",
+    "url": "https://de.wiktionary.org/wiki/Karte",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Karte die Karten"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : tarjeta → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Paket",
+    "url": "https://de.wiktionary.org/wiki/Paket",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Paket die Pakete"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : paquete → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Karton",
+    "url": "https://de.wiktionary.org/wiki/Karton",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Karton die Kartons die Kartone"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cartón → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Lager",
+    "url": "https://de.wiktionary.org/wiki/Lager",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ das Lager die Lager die Läger"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : almacén → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Rechnung",
+    "url": "https://de.wiktionary.org/wiki/Rechnung",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Rechnung die Rechnungen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cuenta → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Kunde",
+    "url": "https://de.wiktionary.org/wiki/Kunde",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Kunde die Kunden",
+      "Nominativ die Kunde die Kunden"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cliente → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Kundin",
+    "url": "https://de.wiktionary.org/wiki/Kundin",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Kundin die Kundinnen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : clienta → es , compradora → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Tüte",
+    "url": "https://de.wiktionary.org/wiki/T%C3%BCte",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Tüte die Tüten"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : alcatraz → es , cucurucho → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Preis",
+    "url": "https://de.wiktionary.org/wiki/Preis",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ der Preis die Preise",
+      "Nominativ der Preis (Preis) die Preis (Preis) die Preis die Preisens"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : precio → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Ware",
+    "url": "https://de.wiktionary.org/wiki/Ware",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Ware die Waren"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : mercancía → es f , mercadería → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Lieferung",
+    "url": "https://de.wiktionary.org/wiki/Lieferung",
+    "consulted": "2026-12-10",
+    "nominative": [
+      "Nominativ die Lieferung die Lieferungen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : porte → es m",
+    "status": "consulted"
+  }
+]

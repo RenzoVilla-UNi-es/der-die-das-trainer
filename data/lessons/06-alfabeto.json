@@ -1,0 +1,380 @@
+{
+  "id": "06-alfabeto",
+  "title": "Alfabeto y deletrear",
+  "stage": "p1",
+  "notes": "Wie schreibt man das? = ¿Cómo se escribe? Para deletrear, di cada letra. Ä, Ö y Ü son letras con Umlaut; ß se llama Eszett. Las pistas entre barras indican pronunciación aproximada.",
+  "cards": [
+    {
+      "id": "06-alfabeto-001",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /a/?",
+      "answers": [
+        "A"
+      ],
+      "options": [],
+      "explanation": "Es la letra A. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "A",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-002",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /be/?",
+      "answers": [
+        "B"
+      ],
+      "options": [],
+      "explanation": "Es la letra B. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "B",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-003",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /tse/?",
+      "answers": [
+        "C"
+      ],
+      "options": [],
+      "explanation": "Es la letra C. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "C",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-004",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /de/?",
+      "answers": [
+        "D"
+      ],
+      "options": [],
+      "explanation": "Es la letra D. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "D",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-005",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /e/?",
+      "answers": [
+        "E"
+      ],
+      "options": [],
+      "explanation": "Es la letra E. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "E",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-006",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /ef/?",
+      "answers": [
+        "F"
+      ],
+      "options": [],
+      "explanation": "Es la letra F. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "F",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-007",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /gue/?",
+      "answers": [
+        "G"
+      ],
+      "options": [],
+      "explanation": "Es la letra G. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "G",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-008",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /ha/?",
+      "answers": [
+        "H"
+      ],
+      "options": [],
+      "explanation": "Es la letra H. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "H",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-009",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /i/?",
+      "answers": [
+        "I"
+      ],
+      "options": [],
+      "explanation": "Es la letra I. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "I",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-010",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /yot/?",
+      "answers": [
+        "J"
+      ],
+      "options": [],
+      "explanation": "Es la letra J. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "J",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-011",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /ka/?",
+      "answers": [
+        "K"
+      ],
+      "options": [],
+      "explanation": "Es la letra K. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "K",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-012",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /el/?",
+      "answers": [
+        "L"
+      ],
+      "options": [],
+      "explanation": "Es la letra L. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "L",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-013",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /em/?",
+      "answers": [
+        "M"
+      ],
+      "options": [],
+      "explanation": "Es la letra M. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "M",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-014",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /en/?",
+      "answers": [
+        "N"
+      ],
+      "options": [],
+      "explanation": "Es la letra N. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "N",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-015",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /o/?",
+      "answers": [
+        "O"
+      ],
+      "options": [],
+      "explanation": "Es la letra O. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "O",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-016",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /pe/?",
+      "answers": [
+        "P"
+      ],
+      "options": [],
+      "explanation": "Es la letra P. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "P",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-017",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /ku/?",
+      "answers": [
+        "Q"
+      ],
+      "options": [],
+      "explanation": "Es la letra Q. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "Q",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-018",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /er/?",
+      "answers": [
+        "R"
+      ],
+      "options": [],
+      "explanation": "Es la letra R. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "R",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-019",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /es/?",
+      "answers": [
+        "S"
+      ],
+      "options": [],
+      "explanation": "Es la letra S. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "S",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-020",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /te/?",
+      "answers": [
+        "T"
+      ],
+      "options": [],
+      "explanation": "Es la letra T. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "T",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-021",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /u/?",
+      "answers": [
+        "U"
+      ],
+      "options": [],
+      "explanation": "Es la letra U. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "U",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-022",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /fau/?",
+      "answers": [
+        "V"
+      ],
+      "options": [],
+      "explanation": "Es la letra V. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "V",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-023",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /ve/?",
+      "answers": [
+        "W"
+      ],
+      "options": [],
+      "explanation": "Es la letra W. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "W",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-024",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /iks/?",
+      "answers": [
+        "X"
+      ],
+      "options": [],
+      "explanation": "Es la letra X. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "X",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-025",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /üpsilon/?",
+      "answers": [
+        "Y"
+      ],
+      "options": [],
+      "explanation": "Es la letra Y. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "Y",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-026",
+      "type": "text",
+      "prompt": "¿Qué letra se nombra aproximadamente /tset/?",
+      "answers": [
+        "Z"
+      ],
+      "options": [],
+      "explanation": "Es la letra Z. Pulsa Escuchar para oír una voz alemana; la pronunciación aproximada en español es solo una ayuda.",
+      "speech": "Z",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-027",
+      "type": "text",
+      "prompt": "¿Cómo pides que te expliquen cómo se escribe?",
+      "answers": [
+        "Wie schreibt man das?"
+      ],
+      "options": [],
+      "explanation": "Puedes usar los botones ä ö ü ß. Eszett no es lo mismo que la letra B.",
+      "speech": "Wie schreibt man das?",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-028",
+      "type": "text",
+      "prompt": "Escribe la letra a con Umlaut.",
+      "answers": [
+        "ä"
+      ],
+      "options": [],
+      "explanation": "Puedes usar los botones ä ö ü ß. Eszett no es lo mismo que la letra B.",
+      "speech": "ä",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-029",
+      "type": "text",
+      "prompt": "Escribe la letra o con Umlaut.",
+      "answers": [
+        "ö"
+      ],
+      "options": [],
+      "explanation": "Puedes usar los botones ä ö ü ß. Eszett no es lo mismo que la letra B.",
+      "speech": "ö",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-030",
+      "type": "text",
+      "prompt": "Escribe la letra u con Umlaut.",
+      "answers": [
+        "ü"
+      ],
+      "options": [],
+      "explanation": "Puedes usar los botones ä ö ü ß. Eszett no es lo mismo que la letra B.",
+      "speech": "ü",
+      "errorType": "frase"
+    },
+    {
+      "id": "06-alfabeto-031",
+      "type": "text",
+      "prompt": "Escribe Eszett.",
+      "answers": [
+        "ß"
+      ],
+      "options": [],
+      "explanation": "Puedes usar los botones ä ö ü ß. Eszett no es lo mismo que la letra B.",
+      "speech": "ß",
+      "errorType": "frase"
+    }
+  ]
+}

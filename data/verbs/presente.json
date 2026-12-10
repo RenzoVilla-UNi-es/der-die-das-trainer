@@ -1,0 +1,249 @@
+[
+  {
+    "id": "wohnen",
+    "translation": "vivir",
+    "forms": [
+      "wohne",
+      "wohnst",
+      "wohnt",
+      "wohnen",
+      "wohnt",
+      "wohnen"
+    ],
+    "ruleId": "regular"
+  },
+  {
+    "id": "kommen",
+    "translation": "venir",
+    "forms": [
+      "komme",
+      "kommst",
+      "kommt",
+      "kommen",
+      "kommt",
+      "kommen"
+    ],
+    "ruleId": "regular"
+  },
+  {
+    "id": "machen",
+    "translation": "hacer",
+    "forms": [
+      "mache",
+      "machst",
+      "macht",
+      "machen",
+      "macht",
+      "machen"
+    ],
+    "ruleId": "regular"
+  },
+  {
+    "id": "lernen",
+    "translation": "aprender",
+    "forms": [
+      "lerne",
+      "lernst",
+      "lernt",
+      "lernen",
+      "lernt",
+      "lernen"
+    ],
+    "ruleId": "regular"
+  },
+  {
+    "id": "arbeiten",
+    "translation": "trabajar",
+    "forms": [
+      "arbeite",
+      "arbeitest",
+      "arbeitet",
+      "arbeiten",
+      "arbeitet",
+      "arbeiten"
+    ],
+    "ruleId": "extra-e"
+  },
+  {
+    "id": "heißen",
+    "translation": "llamarse",
+    "forms": [
+      "heiße",
+      "heißt",
+      "heißt",
+      "heißen",
+      "heißt",
+      "heißen"
+    ],
+    "ruleId": "sibilante"
+  },
+  {
+    "id": "sein",
+    "translation": "ser; estar",
+    "forms": [
+      "bin",
+      "bist",
+      "ist",
+      "sind",
+      "seid",
+      "sind"
+    ],
+    "ruleId": "irregular"
+  },
+  {
+    "id": "haben",
+    "translation": "tener",
+    "forms": [
+      "habe",
+      "hast",
+      "hat",
+      "haben",
+      "habt",
+      "haben"
+    ],
+    "ruleId": "irregular"
+  },
+  {
+    "id": "sprechen",
+    "translation": "hablar",
+    "forms": [
+      "spreche",
+      "sprichst",
+      "spricht",
+      "sprechen",
+      "sprecht",
+      "sprechen"
+    ],
+    "ruleId": "e-i"
+  },
+  {
+    "id": "essen",
+    "translation": "comer",
+    "forms": [
+      "esse",
+      "isst",
+      "isst",
+      "essen",
+      "esst",
+      "essen"
+    ],
+    "ruleId": "e-i"
+  },
+  {
+    "id": "lesen",
+    "translation": "leer",
+    "forms": [
+      "lese",
+      "liest",
+      "liest",
+      "lesen",
+      "lest",
+      "lesen"
+    ],
+    "ruleId": "e-ie"
+  },
+  {
+    "id": "sehen",
+    "translation": "ver",
+    "forms": [
+      "sehe",
+      "siehst",
+      "sieht",
+      "sehen",
+      "seht",
+      "sehen"
+    ],
+    "ruleId": "e-ie"
+  },
+  {
+    "id": "fahren",
+    "translation": "ir en vehículo",
+    "forms": [
+      "fahre",
+      "fährst",
+      "fährt",
+      "fahren",
+      "fahrt",
+      "fahren"
+    ],
+    "ruleId": "a-ä"
+  },
+  {
+    "id": "schlafen",
+    "translation": "dormir",
+    "forms": [
+      "schlafe",
+      "schläfst",
+      "schläft",
+      "schlafen",
+      "schlaft",
+      "schlafen"
+    ],
+    "ruleId": "a-ä"
+  },
+  {
+    "id": "nehmen",
+    "translation": "tomar",
+    "forms": [
+      "nehme",
+      "nimmst",
+      "nimmt",
+      "nehmen",
+      "nehmt",
+      "nehmen"
+    ],
+    "ruleId": "nehmen"
+  },
+  {
+    "id": "laufen",
+    "translation": "correr",
+    "forms": [
+      "laufe",
+      "läufst",
+      "läuft",
+      "laufen",
+      "lauft",
+      "laufen"
+    ],
+    "ruleId": "au-äu"
+  },
+  {
+    "id": "tragen",
+    "translation": "llevar",
+    "forms": [
+      "trage",
+      "trägst",
+      "trägt",
+      "tragen",
+      "tragt",
+      "tragen"
+    ],
+    "ruleId": "a-ä"
+  },
+  {
+    "id": "waschen",
+    "translation": "lavar",
+    "forms": [
+      "wasche",
+      "wäschst",
+      "wäscht",
+      "waschen",
+      "wascht",
+      "waschen"
+    ],
+    "ruleId": "a-ä"
+  },
+  {
+    "id": "tanzen",
+    "translation": "bailar",
+    "forms": [
+      "tanze",
+      "tanzt",
+      "tanzt",
+      "tanzen",
+      "tanzt",
+      "tanzen"
+    ],
+    "ruleId": "sibilante"
+  }
+]

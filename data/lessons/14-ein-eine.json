@@ -1,0 +1,200 @@
+{
+  "id": "14-ein-eine",
+  "title": "Das ist ein / eine",
+  "stage": "p3d",
+  "notes": "Con sein se usa nominativo: der → ein, das → ein, die → eine. Das ist ein Tisch. Das ist eine Lampe.",
+  "cards": [
+    {
+      "id": "14-ein-eine-001",
+      "type": "choice",
+      "prompt": "Das ist ___ Tisch.",
+      "answers": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein no hay acusativo. Masculino y neutro usan ein.",
+      "speech": "Das ist ein Tisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "14-ein-eine-002",
+      "type": "choice",
+      "prompt": "Das ist ___ Stuhl.",
+      "answers": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein no hay acusativo. Masculino y neutro usan ein.",
+      "speech": "Das ist ein Stuhl.",
+      "errorType": "frase"
+    },
+    {
+      "id": "14-ein-eine-003",
+      "type": "choice",
+      "prompt": "Das ist ___ Buch.",
+      "answers": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein no hay acusativo. Masculino y neutro usan ein.",
+      "speech": "Das ist ein Buch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "14-ein-eine-004",
+      "type": "choice",
+      "prompt": "Das ist ___ Bett.",
+      "answers": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein no hay acusativo. Masculino y neutro usan ein.",
+      "speech": "Das ist ein Bett.",
+      "errorType": "frase"
+    },
+    {
+      "id": "14-ein-eine-005",
+      "type": "choice",
+      "prompt": "Das ist ___ Sofa.",
+      "answers": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein no hay acusativo. Masculino y neutro usan ein.",
+      "speech": "Das ist ein Sofa.",
+      "errorType": "frase"
+    },
+    {
+      "id": "14-ein-eine-006",
+      "type": "choice",
+      "prompt": "Das ist ___ Lampe.",
+      "answers": [
+        "eine"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein no hay acusativo. El femenino usa eine.",
+      "speech": "Das ist eine Lampe.",
+      "errorType": "frase"
+    },
+    {
+      "id": "14-ein-eine-007",
+      "type": "choice",
+      "prompt": "Das ist ___ Tür.",
+      "answers": [
+        "eine"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein no hay acusativo. El femenino usa eine.",
+      "speech": "Das ist eine Tür.",
+      "errorType": "frase"
+    },
+    {
+      "id": "14-ein-eine-008",
+      "type": "choice",
+      "prompt": "Das ist ___ Tasche.",
+      "answers": [
+        "eine"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein no hay acusativo. El femenino usa eine.",
+      "speech": "Das ist eine Tasche.",
+      "errorType": "frase"
+    },
+    {
+      "id": "14-ein-eine-009",
+      "type": "choice",
+      "prompt": "Das ist ___ Wohnung.",
+      "answers": [
+        "eine"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein no hay acusativo. El femenino usa eine.",
+      "speech": "Das ist eine Wohnung.",
+      "errorType": "frase"
+    },
+    {
+      "id": "14-ein-eine-010",
+      "type": "choice",
+      "prompt": "Das ist ___ Fenster.",
+      "answers": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein no hay acusativo. Masculino y neutro usan ein.",
+      "speech": "Das ist ein Fenster.",
+      "errorType": "frase"
+    },
+    {
+      "id": "14-ein-eine-011",
+      "type": "choice",
+      "prompt": "Das ist ___ Uhr.",
+      "answers": [
+        "eine"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein no hay acusativo. El femenino usa eine.",
+      "speech": "Das ist eine Uhr.",
+      "errorType": "frase"
+    },
+    {
+      "id": "14-ein-eine-012",
+      "type": "choice",
+      "prompt": "Das ist ___ Küche.",
+      "answers": [
+        "eine"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Con sein no hay acusativo. El femenino usa eine.",
+      "speech": "Das ist eine Küche.",
+      "errorType": "frase"
+    }
+  ]
+}

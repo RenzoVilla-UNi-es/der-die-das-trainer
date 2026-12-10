@@ -1,0 +1,188 @@
+{
+  "id": "12-parejas",
+  "title": "Pronombre + verbo",
+  "stage": "p3a",
+  "notes": "El verbo cambia según el pronombre. Du bist; du hast. Wir sind es irregular; wir haben coincide con el infinitivo.",
+  "cards": [
+    {
+      "id": "12-parejas-001",
+      "type": "text",
+      "prompt": "ich ___ (sein)",
+      "answers": [
+        "bin"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es ich bin. El verbo concuerda con el pronombre.",
+      "speech": "ich bin",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-002",
+      "type": "text",
+      "prompt": "du ___ (sein)",
+      "answers": [
+        "bist"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es du bist. El verbo concuerda con el pronombre.",
+      "speech": "du bist",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-003",
+      "type": "text",
+      "prompt": "er ___ (sein)",
+      "answers": [
+        "ist"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es er ist. El verbo concuerda con el pronombre.",
+      "speech": "er ist",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-004",
+      "type": "text",
+      "prompt": "wir ___ (sein)",
+      "answers": [
+        "sind"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es wir sind. El verbo concuerda con el pronombre.",
+      "speech": "wir sind",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-005",
+      "type": "text",
+      "prompt": "ihr ___ (sein)",
+      "answers": [
+        "seid"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es ihr seid. El verbo concuerda con el pronombre.",
+      "speech": "ihr seid",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-006",
+      "type": "text",
+      "prompt": "Sie ___ (sein)",
+      "answers": [
+        "sind"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es Sie sind. El verbo concuerda con el pronombre.",
+      "speech": "Sie sind",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-007",
+      "type": "text",
+      "prompt": "ich ___ (haben)",
+      "answers": [
+        "habe"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es ich habe. El verbo concuerda con el pronombre.",
+      "speech": "ich habe",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-008",
+      "type": "text",
+      "prompt": "du ___ (haben)",
+      "answers": [
+        "hast"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es du hast. El verbo concuerda con el pronombre.",
+      "speech": "du hast",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-009",
+      "type": "text",
+      "prompt": "sie (ella) ___ (haben)",
+      "answers": [
+        "hat"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es sie (ella) hat. El verbo concuerda con el pronombre.",
+      "speech": "sie hat",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-010",
+      "type": "text",
+      "prompt": "wir ___ (haben)",
+      "answers": [
+        "haben"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es wir haben. El verbo concuerda con el pronombre.",
+      "speech": "wir haben",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-011",
+      "type": "text",
+      "prompt": "ihr ___ (haben)",
+      "answers": [
+        "habt"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es ihr habt. El verbo concuerda con el pronombre.",
+      "speech": "ihr habt",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-012",
+      "type": "text",
+      "prompt": "Sie ___ (haben)",
+      "answers": [
+        "haben"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es Sie haben. El verbo concuerda con el pronombre.",
+      "speech": "Sie haben",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-013",
+      "type": "text",
+      "prompt": "du ___ (sprechen)",
+      "answers": [
+        "sprichst"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es du sprichst. El verbo concuerda con el pronombre.",
+      "speech": "du sprichst",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-014",
+      "type": "text",
+      "prompt": "er ___ (heißen)",
+      "answers": [
+        "heißt"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es er heißt. El verbo concuerda con el pronombre.",
+      "speech": "er heißt",
+      "errorType": "verbo"
+    },
+    {
+      "id": "12-parejas-015",
+      "type": "text",
+      "prompt": "ihr ___ (arbeiten)",
+      "answers": [
+        "arbeitet"
+      ],
+      "options": [],
+      "explanation": "La pareja correcta es ihr arbeitet. El verbo concuerda con el pronombre.",
+      "speech": "ihr arbeitet",
+      "errorType": "verbo"
+    }
+  ]
+}

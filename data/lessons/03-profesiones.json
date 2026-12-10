@@ -1,0 +1,232 @@
+{
+  "id": "03-profesiones",
+  "title": "Profesiones",
+  "stage": "p1",
+  "notes": "Las profesiones son sustantivos y llevan mayúscula. Habitualmente el femenino añade -in; Arzt cambia además a Ärztin. Hausfrau y Hausmann son una pareja diferente.",
+  "cards": [
+    {
+      "id": "03-profesiones-001",
+      "type": "choice",
+      "prompt": "¿Cuál es el femenino de Lehrer (docente)?",
+      "answers": [
+        "Lehrerin"
+      ],
+      "options": [
+        "Lehrerin",
+        "Lehrer",
+        "Student"
+      ],
+      "explanation": "Der Lehrer / die Lehrerin. Aprende ambos nombres juntos.",
+      "speech": "Lehrer. Lehrerin.",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-002",
+      "type": "text",
+      "prompt": "Completa el masculino: die Lehrerin → der ___",
+      "answers": [
+        "Lehrer"
+      ],
+      "options": [],
+      "explanation": "Der Lehrer y die Lehrerin significan docente.",
+      "speech": "Lehrer",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-003",
+      "type": "choice",
+      "prompt": "¿Cuál es el femenino de Arzt (médico/a)?",
+      "answers": [
+        "Ärztin"
+      ],
+      "options": [
+        "Ärztin",
+        "Lehrer",
+        "Student"
+      ],
+      "explanation": "Der Arzt / die Ärztin. Arzt cambia a Ärztin.",
+      "speech": "Arzt. Ärztin.",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-004",
+      "type": "text",
+      "prompt": "Completa el masculino: die Ärztin → der ___",
+      "answers": [
+        "Arzt"
+      ],
+      "options": [],
+      "explanation": "Der Arzt y die Ärztin significan médico/a.",
+      "speech": "Arzt",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-005",
+      "type": "choice",
+      "prompt": "¿Cuál es el femenino de Verkäufer (vendedor/a)?",
+      "answers": [
+        "Verkäuferin"
+      ],
+      "options": [
+        "Verkäuferin",
+        "Lehrer",
+        "Student"
+      ],
+      "explanation": "Der Verkäufer / die Verkäuferin. Aprende ambos nombres juntos.",
+      "speech": "Verkäufer. Verkäuferin.",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-006",
+      "type": "text",
+      "prompt": "Completa el masculino: die Verkäuferin → der ___",
+      "answers": [
+        "Verkäufer"
+      ],
+      "options": [],
+      "explanation": "Der Verkäufer y die Verkäuferin significan vendedor/a.",
+      "speech": "Verkäufer",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-007",
+      "type": "choice",
+      "prompt": "¿Cuál es el femenino de Ingenieur (ingeniero/a)?",
+      "answers": [
+        "Ingenieurin"
+      ],
+      "options": [
+        "Ingenieurin",
+        "Lehrer",
+        "Student"
+      ],
+      "explanation": "Der Ingenieur / die Ingenieurin. Aprende ambos nombres juntos.",
+      "speech": "Ingenieur. Ingenieurin.",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-008",
+      "type": "text",
+      "prompt": "Completa el masculino: die Ingenieurin → der ___",
+      "answers": [
+        "Ingenieur"
+      ],
+      "options": [],
+      "explanation": "Der Ingenieur y die Ingenieurin significan ingeniero/a.",
+      "speech": "Ingenieur",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-009",
+      "type": "choice",
+      "prompt": "¿Cuál es el femenino de Student (estudiante universitario/a)?",
+      "answers": [
+        "Studentin"
+      ],
+      "options": [
+        "Studentin",
+        "Lehrer",
+        "Student"
+      ],
+      "explanation": "Der Student / die Studentin. Aprende ambos nombres juntos.",
+      "speech": "Student. Studentin.",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-010",
+      "type": "text",
+      "prompt": "Completa el masculino: die Studentin → der ___",
+      "answers": [
+        "Student"
+      ],
+      "options": [],
+      "explanation": "Der Student y die Studentin significan estudiante universitario/a.",
+      "speech": "Student",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-011",
+      "type": "choice",
+      "prompt": "¿Cuál es el femenino de Programmierer (programador/a)?",
+      "answers": [
+        "Programmiererin"
+      ],
+      "options": [
+        "Programmiererin",
+        "Lehrer",
+        "Student"
+      ],
+      "explanation": "Der Programmierer / die Programmiererin. Aprende ambos nombres juntos.",
+      "speech": "Programmierer. Programmiererin.",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-012",
+      "type": "text",
+      "prompt": "Completa el masculino: die Programmiererin → der ___",
+      "answers": [
+        "Programmierer"
+      ],
+      "options": [],
+      "explanation": "Der Programmierer y die Programmiererin significan programador/a.",
+      "speech": "Programmierer",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-013",
+      "type": "choice",
+      "prompt": "¿Cuál es el femenino de Altenpfleger (cuidador/a de personas mayores)?",
+      "answers": [
+        "Altenpflegerin"
+      ],
+      "options": [
+        "Altenpflegerin",
+        "Lehrer",
+        "Student"
+      ],
+      "explanation": "Der Altenpfleger / die Altenpflegerin. Aprende ambos nombres juntos.",
+      "speech": "Altenpfleger. Altenpflegerin.",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-014",
+      "type": "text",
+      "prompt": "Completa el masculino: die Altenpflegerin → der ___",
+      "answers": [
+        "Altenpfleger"
+      ],
+      "options": [],
+      "explanation": "Der Altenpfleger y die Altenpflegerin significan cuidador/a de personas mayores.",
+      "speech": "Altenpfleger",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-015",
+      "type": "choice",
+      "prompt": "¿Cuál es el femenino de Hausmann (amo/a de casa)?",
+      "answers": [
+        "Hausfrau"
+      ],
+      "options": [
+        "Hausfrau",
+        "Lehrer",
+        "Student"
+      ],
+      "explanation": "Der Hausmann / die Hausfrau. Aprende ambos nombres juntos.",
+      "speech": "Hausmann. Hausfrau.",
+      "errorType": "frase"
+    },
+    {
+      "id": "03-profesiones-016",
+      "type": "text",
+      "prompt": "Completa el masculino: die Hausfrau → der ___",
+      "answers": [
+        "Hausmann"
+      ],
+      "options": [],
+      "explanation": "Der Hausmann y die Hausfrau significan amo/a de casa.",
+      "speech": "Hausmann",
+      "errorType": "frase"
+    }
+  ]
+}

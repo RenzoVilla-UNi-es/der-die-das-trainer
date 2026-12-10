@@ -1,0 +1,18 @@
+{
+  "name": "der-die-das-trainer",
+  "version": "1.0.0",
+  "description": "Entrenador personal de alemán A1. HTML, CSS y JavaScript, sin frameworks ni backend.",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "playwright test",
+    "pages": "node scripts/prepare-pages.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}

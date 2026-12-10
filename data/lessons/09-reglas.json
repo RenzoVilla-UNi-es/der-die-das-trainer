@@ -1,0 +1,200 @@
+{
+  "id": "09-reglas",
+  "title": "Artículos y plurales",
+  "stage": "p1",
+  "notes": "Aprende cada sustantivo con artículo y plural. Los sustantivos alemanes empiezan con mayúscula. Las pistas de terminación no sustituyen al diccionario.",
+  "cards": [
+    {
+      "id": "09-reglas-001",
+      "type": "choice",
+      "prompt": "Los sustantivos en alemán empiezan con…",
+      "answers": [
+        "mayúscula"
+      ],
+      "options": [
+        "mayúscula",
+        "minúscula",
+        "cualquier letra"
+      ],
+      "explanation": "Escribimos Tisch, no tisch en un texto alemán.",
+      "speech": "mayúscula",
+      "errorType": "frase"
+    },
+    {
+      "id": "09-reglas-002",
+      "type": "choice",
+      "prompt": "En nominativo, todos los plurales llevan…",
+      "answers": [
+        "die"
+      ],
+      "options": [
+        "der",
+        "das",
+        "die"
+      ],
+      "explanation": "Der Tisch → die Tische. El color naranja identifica el plural.",
+      "speech": "die",
+      "errorType": "frase"
+    },
+    {
+      "id": "09-reglas-003",
+      "type": "choice",
+      "prompt": "La terminación -ung suele llevar…",
+      "answers": [
+        "die"
+      ],
+      "options": [
+        "der",
+        "das",
+        "die"
+      ],
+      "explanation": "-ung, -heit, -keit, -tät, -schaft e -ion son sufijos femeninos.",
+      "speech": "die",
+      "errorType": "frase"
+    },
+    {
+      "id": "09-reglas-004",
+      "type": "choice",
+      "prompt": "La terminación diminutiva -chen lleva…",
+      "answers": [
+        "das"
+      ],
+      "options": [
+        "der",
+        "das",
+        "die"
+      ],
+      "explanation": "Los diminutivos en -chen y -lein son neutros.",
+      "speech": "das",
+      "errorType": "frase"
+    },
+    {
+      "id": "09-reglas-005",
+      "type": "choice",
+      "prompt": "Kühlschrank toma el artículo de…",
+      "answers": [
+        "Schrank"
+      ],
+      "options": [
+        "Kühl",
+        "Schrank",
+        "ninguna parte"
+      ],
+      "explanation": "En una compuesta manda la última palabra: der Schrank → der Kühlschrank.",
+      "speech": "Schrank",
+      "errorType": "frase"
+    },
+    {
+      "id": "09-reglas-006",
+      "type": "choice",
+      "prompt": "Los días, meses y estaciones llevan…",
+      "answers": [
+        "der"
+      ],
+      "options": [
+        "der",
+        "das",
+        "die"
+      ],
+      "explanation": "Der Montag, der Januar, der Sommer.",
+      "speech": "der",
+      "errorType": "frase"
+    },
+    {
+      "id": "09-reglas-007",
+      "type": "choice",
+      "prompt": "La pista -e suele indicar…",
+      "answers": [
+        "die"
+      ],
+      "options": [
+        "der",
+        "das",
+        "die"
+      ],
+      "explanation": "Es una tendencia, no una garantía: der Käse es una excepción.",
+      "speech": "die",
+      "errorType": "frase"
+    },
+    {
+      "id": "09-reglas-008",
+      "type": "choice",
+      "prompt": "¿Qué artículos son correctos para Laptop?",
+      "answers": [
+        "der y das"
+      ],
+      "options": [
+        "der y das",
+        "solo die",
+        "solo der"
+      ],
+      "explanation": "Se aceptan der Laptop y das Laptop; plural die Laptops.",
+      "speech": "der y das",
+      "errorType": "frase"
+    },
+    {
+      "id": "09-reglas-009",
+      "type": "choice",
+      "prompt": "¿Cuál es correcto?",
+      "answers": [
+        "der Käse"
+      ],
+      "options": [
+        "der Käse",
+        "die Käse (singular)",
+        "das Käse"
+      ],
+      "explanation": "Der Käse es una excepción a la pista -e. Die Käse es su plural para tipos de queso.",
+      "speech": "der Käse",
+      "errorType": "frase"
+    },
+    {
+      "id": "09-reglas-010",
+      "type": "choice",
+      "prompt": "¿Cuál es correcto?",
+      "answers": [
+        "die Tür"
+      ],
+      "options": [
+        "der Tür",
+        "das Tür",
+        "die Tür"
+      ],
+      "explanation": "Die Tür se memoriza. No termina en -e: no es una excepción a esa pista.",
+      "speech": "die Tür",
+      "errorType": "frase"
+    },
+    {
+      "id": "09-reglas-011",
+      "type": "choice",
+      "prompt": "Muchos nombres de personas o aparatos en -er llevan…",
+      "answers": [
+        "der"
+      ],
+      "options": [
+        "der",
+        "das",
+        "die"
+      ],
+      "explanation": "Es solo una pista: der Lehrer y der Drucker; pero das Messer y das Fenster.",
+      "speech": "der",
+      "errorType": "frase"
+    },
+    {
+      "id": "09-reglas-012",
+      "type": "choice",
+      "prompt": "¿Qué sufijos son femeninos?",
+      "answers": [
+        "-heit, -keit, -tät, -schaft, -ion"
+      ],
+      "options": [
+        "-heit, -keit, -tät, -schaft, -ion",
+        "-chen, -lein",
+        "todos los acabados en -er"
+      ],
+      "explanation": "Die Freiheit, die Möglichkeit, die Universität, die Freundschaft, die Information.",
+      "speech": "-heit, -keit, -tät, -schaft, -ion",
+      "errorType": "frase"
+    }
+  ]
+}

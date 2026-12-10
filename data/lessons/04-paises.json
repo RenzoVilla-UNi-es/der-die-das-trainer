@@ -1,0 +1,296 @@
+{
+  "id": "04-paises",
+  "title": "Países e idiomas",
+  "stage": "p1",
+  "notes": "Muchos países no llevan artículo: aus Peru, aus Deutschland. Excepciones aquí: aus der Ukraine y aus der Türkei. Un país puede tener varios idiomas; los ejemplos no describen a todas sus personas.",
+  "cards": [
+    {
+      "id": "04-paises-001",
+      "type": "choice",
+      "prompt": "Vengo de Perú: Ich komme ___ .",
+      "answers": [
+        "aus Peru"
+      ],
+      "options": [
+        "aus Peru",
+        "in Peru",
+        "nach Peru"
+      ],
+      "explanation": "Aus expresa el origen. Aquí el país no lleva artículo.",
+      "speech": "Ich komme aus Peru.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-002",
+      "type": "choice",
+      "prompt": "En este ejemplo, digo que hablo español: Ich spreche ___ .",
+      "answers": [
+        "Spanisch"
+      ],
+      "options": [
+        "Spanisch",
+        "Englisch",
+        "Französisch"
+      ],
+      "explanation": "Los nombres de idiomas se escriben con mayúscula. En Afganistán también se habla, entre otros idiomas, Dari.",
+      "speech": "Ich spreche Spanisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-003",
+      "type": "choice",
+      "prompt": "Vengo de España: Ich komme ___ .",
+      "answers": [
+        "aus Spanien"
+      ],
+      "options": [
+        "aus Spanien",
+        "in Spanien",
+        "nach Spanien"
+      ],
+      "explanation": "Aus expresa el origen. Aquí el país no lleva artículo.",
+      "speech": "Ich komme aus Spanien.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-004",
+      "type": "choice",
+      "prompt": "En este ejemplo, digo que hablo español: Ich spreche ___ .",
+      "answers": [
+        "Spanisch"
+      ],
+      "options": [
+        "Spanisch",
+        "Englisch",
+        "Französisch"
+      ],
+      "explanation": "Los nombres de idiomas se escriben con mayúscula. En Afganistán también se habla, entre otros idiomas, Dari.",
+      "speech": "Ich spreche Spanisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-005",
+      "type": "choice",
+      "prompt": "Vengo de Italia: Ich komme ___ .",
+      "answers": [
+        "aus Italien"
+      ],
+      "options": [
+        "aus Italien",
+        "in Italien",
+        "nach Italien"
+      ],
+      "explanation": "Aus expresa el origen. Aquí el país no lleva artículo.",
+      "speech": "Ich komme aus Italien.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-006",
+      "type": "choice",
+      "prompt": "En este ejemplo, digo que hablo italiano: Ich spreche ___ .",
+      "answers": [
+        "Italienisch"
+      ],
+      "options": [
+        "Italienisch",
+        "Englisch",
+        "Französisch"
+      ],
+      "explanation": "Los nombres de idiomas se escriben con mayúscula. En Afganistán también se habla, entre otros idiomas, Dari.",
+      "speech": "Ich spreche Italienisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-007",
+      "type": "choice",
+      "prompt": "Vengo de Alemania: Ich komme ___ .",
+      "answers": [
+        "aus Deutschland"
+      ],
+      "options": [
+        "aus Deutschland",
+        "in Deutschland",
+        "nach Deutschland"
+      ],
+      "explanation": "Aus expresa el origen. Aquí el país no lleva artículo.",
+      "speech": "Ich komme aus Deutschland.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-008",
+      "type": "choice",
+      "prompt": "En este ejemplo, digo que hablo alemán: Ich spreche ___ .",
+      "answers": [
+        "Deutsch"
+      ],
+      "options": [
+        "Deutsch",
+        "Englisch",
+        "Französisch"
+      ],
+      "explanation": "Los nombres de idiomas se escriben con mayúscula. En Afganistán también se habla, entre otros idiomas, Dari.",
+      "speech": "Ich spreche Deutsch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-009",
+      "type": "choice",
+      "prompt": "Vengo de Ucrania: Ich komme ___ .",
+      "answers": [
+        "aus der Ukraine"
+      ],
+      "options": [
+        "aus der Ukraine",
+        "in Ukraine",
+        "nach Ukraine"
+      ],
+      "explanation": "Este país lleva die; después de aus se dice der.",
+      "speech": "Ich komme aus der Ukraine.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-010",
+      "type": "choice",
+      "prompt": "En este ejemplo, digo que hablo ucraniano: Ich spreche ___ .",
+      "answers": [
+        "Ukrainisch"
+      ],
+      "options": [
+        "Ukrainisch",
+        "Englisch",
+        "Französisch"
+      ],
+      "explanation": "Los nombres de idiomas se escriben con mayúscula. En Afganistán también se habla, entre otros idiomas, Dari.",
+      "speech": "Ich spreche Ukrainisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-011",
+      "type": "choice",
+      "prompt": "Vengo de Rusia: Ich komme ___ .",
+      "answers": [
+        "aus Russland"
+      ],
+      "options": [
+        "aus Russland",
+        "in Russland",
+        "nach Russland"
+      ],
+      "explanation": "Aus expresa el origen. Aquí el país no lleva artículo.",
+      "speech": "Ich komme aus Russland.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-012",
+      "type": "choice",
+      "prompt": "En este ejemplo, digo que hablo ruso: Ich spreche ___ .",
+      "answers": [
+        "Russisch"
+      ],
+      "options": [
+        "Russisch",
+        "Englisch",
+        "Französisch"
+      ],
+      "explanation": "Los nombres de idiomas se escriben con mayúscula. En Afganistán también se habla, entre otros idiomas, Dari.",
+      "speech": "Ich spreche Russisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-013",
+      "type": "choice",
+      "prompt": "Vengo de Turquía: Ich komme ___ .",
+      "answers": [
+        "aus der Türkei"
+      ],
+      "options": [
+        "aus der Türkei",
+        "in Türkei",
+        "nach Türkei"
+      ],
+      "explanation": "Este país lleva die; después de aus se dice der.",
+      "speech": "Ich komme aus der Türkei.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-014",
+      "type": "choice",
+      "prompt": "En este ejemplo, digo que hablo turco: Ich spreche ___ .",
+      "answers": [
+        "Türkisch"
+      ],
+      "options": [
+        "Türkisch",
+        "Englisch",
+        "Französisch"
+      ],
+      "explanation": "Los nombres de idiomas se escriben con mayúscula. En Afganistán también se habla, entre otros idiomas, Dari.",
+      "speech": "Ich spreche Türkisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-015",
+      "type": "choice",
+      "prompt": "Vengo de Siria: Ich komme ___ .",
+      "answers": [
+        "aus Syrien"
+      ],
+      "options": [
+        "aus Syrien",
+        "in Syrien",
+        "nach Syrien"
+      ],
+      "explanation": "Aus expresa el origen. Aquí el país no lleva artículo.",
+      "speech": "Ich komme aus Syrien.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-016",
+      "type": "choice",
+      "prompt": "En este ejemplo, digo que hablo árabe: Ich spreche ___ .",
+      "answers": [
+        "Arabisch"
+      ],
+      "options": [
+        "Arabisch",
+        "Englisch",
+        "Französisch"
+      ],
+      "explanation": "Los nombres de idiomas se escriben con mayúscula. En Afganistán también se habla, entre otros idiomas, Dari.",
+      "speech": "Ich spreche Arabisch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-017",
+      "type": "choice",
+      "prompt": "Vengo de Afganistán: Ich komme ___ .",
+      "answers": [
+        "aus Afghanistan"
+      ],
+      "options": [
+        "aus Afghanistan",
+        "in Afghanistan",
+        "nach Afghanistan"
+      ],
+      "explanation": "Aus expresa el origen. Aquí el país no lleva artículo.",
+      "speech": "Ich komme aus Afghanistan.",
+      "errorType": "frase"
+    },
+    {
+      "id": "04-paises-018",
+      "type": "choice",
+      "prompt": "En este ejemplo, digo que hablo pastún: Ich spreche ___ .",
+      "answers": [
+        "Paschtu"
+      ],
+      "options": [
+        "Paschtu",
+        "Englisch",
+        "Französisch"
+      ],
+      "explanation": "Los nombres de idiomas se escriben con mayúscula. En Afganistán también se habla, entre otros idiomas, Dari.",
+      "speech": "Ich spreche Paschtu.",
+      "errorType": "frase"
+    }
+  ]
+}

@@ -1,0 +1,1962 @@
+{
+  "id": "11-verbos",
+  "title": "Verbos: significado y presente",
+  "stage": "p2",
+  "notes": "Primero reconoce el significado y después conjuga. Empieza por sein y haben. Normalmente wir, sie (ellos/as) y Sie usan la forma del infinitivo; sein es una excepción: wir/sie/Sie sind. Los cambios de vocal de sprechen/fahren afectan a du y er/sie/es; no todos los verbos irregulares se limitan a ese cambio: sein y haben se aprenden completos.",
+  "cards": [
+    {
+      "id": "11-verbos-001",
+      "type": "choice",
+      "prompt": "¿Qué significa sein?",
+      "answers": [
+        "ser; estar"
+      ],
+      "options": [
+        "ser; estar",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: sein = ser; estar.",
+      "speech": "sein",
+      "errorType": "verbo",
+      "verb": "sein",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-002",
+      "type": "text",
+      "prompt": "ich ___ (sein)",
+      "answers": [
+        "bin"
+      ],
+      "options": [],
+      "explanation": "Sein y haben son irregulares: aprende la tabla completa. Wir/sie/Sie sind es la excepción a la forma del infinitivo.",
+      "speech": "ich bin",
+      "errorType": "verbo",
+      "verb": "sein",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-003",
+      "type": "text",
+      "prompt": "du ___ (sein)",
+      "answers": [
+        "bist"
+      ],
+      "options": [],
+      "explanation": "Sein y haben son irregulares: aprende la tabla completa. Wir/sie/Sie sind es la excepción a la forma del infinitivo.",
+      "speech": "du bist",
+      "errorType": "verbo",
+      "verb": "sein",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-004",
+      "type": "text",
+      "prompt": "er/sie/es ___ (sein)",
+      "answers": [
+        "ist"
+      ],
+      "options": [],
+      "explanation": "Sein y haben son irregulares: aprende la tabla completa. Wir/sie/Sie sind es la excepción a la forma del infinitivo.",
+      "speech": "er ist",
+      "errorType": "verbo",
+      "verb": "sein",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-005",
+      "type": "text",
+      "prompt": "wir ___ (sein)",
+      "answers": [
+        "sind"
+      ],
+      "options": [],
+      "explanation": "Sein y haben son irregulares: aprende la tabla completa. Wir/sie/Sie sind es la excepción a la forma del infinitivo.",
+      "speech": "wir sind",
+      "errorType": "verbo",
+      "verb": "sein",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-006",
+      "type": "text",
+      "prompt": "ihr ___ (sein)",
+      "answers": [
+        "seid"
+      ],
+      "options": [],
+      "explanation": "Sein y haben son irregulares: aprende la tabla completa. Wir/sie/Sie sind es la excepción a la forma del infinitivo.",
+      "speech": "ihr seid",
+      "errorType": "verbo",
+      "verb": "sein",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-007",
+      "type": "text",
+      "prompt": "sie/Sie ___ (sein)",
+      "answers": [
+        "sind"
+      ],
+      "options": [],
+      "explanation": "Sein y haben son irregulares: aprende la tabla completa. Wir/sie/Sie sind es la excepción a la forma del infinitivo.",
+      "speech": "wir sind",
+      "errorType": "verbo",
+      "verb": "sein",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-008",
+      "type": "choice",
+      "prompt": "¿Qué significa haben?",
+      "answers": [
+        "tener"
+      ],
+      "options": [
+        "tener",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: haben = tener.",
+      "speech": "haben",
+      "errorType": "verbo",
+      "verb": "haben",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-009",
+      "type": "text",
+      "prompt": "ich ___ (haben)",
+      "answers": [
+        "habe"
+      ],
+      "options": [],
+      "explanation": "Sein y haben son irregulares: aprende la tabla completa. Wir/sie/Sie sind es la excepción a la forma del infinitivo.",
+      "speech": "ich habe",
+      "errorType": "verbo",
+      "verb": "haben",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-010",
+      "type": "text",
+      "prompt": "du ___ (haben)",
+      "answers": [
+        "hast"
+      ],
+      "options": [],
+      "explanation": "Sein y haben son irregulares: aprende la tabla completa. Wir/sie/Sie sind es la excepción a la forma del infinitivo.",
+      "speech": "du hast",
+      "errorType": "verbo",
+      "verb": "haben",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-011",
+      "type": "text",
+      "prompt": "er/sie/es ___ (haben)",
+      "answers": [
+        "hat"
+      ],
+      "options": [],
+      "explanation": "Sein y haben son irregulares: aprende la tabla completa. Wir/sie/Sie sind es la excepción a la forma del infinitivo.",
+      "speech": "er hat",
+      "errorType": "verbo",
+      "verb": "haben",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-012",
+      "type": "text",
+      "prompt": "wir ___ (haben)",
+      "answers": [
+        "haben"
+      ],
+      "options": [],
+      "explanation": "Sein y haben son irregulares: aprende la tabla completa. Wir/sie/Sie sind es la excepción a la forma del infinitivo.",
+      "speech": "wir haben",
+      "errorType": "verbo",
+      "verb": "haben",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-013",
+      "type": "text",
+      "prompt": "ihr ___ (haben)",
+      "answers": [
+        "habt"
+      ],
+      "options": [],
+      "explanation": "Sein y haben son irregulares: aprende la tabla completa. Wir/sie/Sie sind es la excepción a la forma del infinitivo.",
+      "speech": "ihr habt",
+      "errorType": "verbo",
+      "verb": "haben",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-014",
+      "type": "text",
+      "prompt": "sie/Sie ___ (haben)",
+      "answers": [
+        "haben"
+      ],
+      "options": [],
+      "explanation": "Sein y haben son irregulares: aprende la tabla completa. Wir/sie/Sie sind es la excepción a la forma del infinitivo.",
+      "speech": "wir haben",
+      "errorType": "verbo",
+      "verb": "haben",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-015",
+      "type": "choice",
+      "prompt": "¿Qué significa wohnen?",
+      "answers": [
+        "vivir"
+      ],
+      "options": [
+        "vivir",
+        "aprender",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: wohnen = vivir.",
+      "speech": "wohnen",
+      "errorType": "verbo",
+      "verb": "wohnen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-016",
+      "type": "text",
+      "prompt": "ich ___ (wohnen)",
+      "answers": [
+        "wohne"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "ich wohne",
+      "errorType": "verbo",
+      "verb": "wohnen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-017",
+      "type": "text",
+      "prompt": "du ___ (wohnen)",
+      "answers": [
+        "wohnst"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "du wohnst",
+      "errorType": "verbo",
+      "verb": "wohnen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-018",
+      "type": "text",
+      "prompt": "er/sie/es ___ (wohnen)",
+      "answers": [
+        "wohnt"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "er wohnt",
+      "errorType": "verbo",
+      "verb": "wohnen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-019",
+      "type": "text",
+      "prompt": "wir ___ (wohnen)",
+      "answers": [
+        "wohnen"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "wir wohnen",
+      "errorType": "verbo",
+      "verb": "wohnen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-020",
+      "type": "text",
+      "prompt": "ihr ___ (wohnen)",
+      "answers": [
+        "wohnt"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "ihr wohnt",
+      "errorType": "verbo",
+      "verb": "wohnen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-021",
+      "type": "text",
+      "prompt": "sie/Sie ___ (wohnen)",
+      "answers": [
+        "wohnen"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "wir wohnen",
+      "errorType": "verbo",
+      "verb": "wohnen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-022",
+      "type": "choice",
+      "prompt": "¿Qué significa kommen?",
+      "answers": [
+        "venir"
+      ],
+      "options": [
+        "venir",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: kommen = venir.",
+      "speech": "kommen",
+      "errorType": "verbo",
+      "verb": "kommen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-023",
+      "type": "text",
+      "prompt": "ich ___ (kommen)",
+      "answers": [
+        "komme"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "ich komme",
+      "errorType": "verbo",
+      "verb": "kommen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-024",
+      "type": "text",
+      "prompt": "du ___ (kommen)",
+      "answers": [
+        "kommst"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "du kommst",
+      "errorType": "verbo",
+      "verb": "kommen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-025",
+      "type": "text",
+      "prompt": "er/sie/es ___ (kommen)",
+      "answers": [
+        "kommt"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "er kommt",
+      "errorType": "verbo",
+      "verb": "kommen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-026",
+      "type": "text",
+      "prompt": "wir ___ (kommen)",
+      "answers": [
+        "kommen"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "wir kommen",
+      "errorType": "verbo",
+      "verb": "kommen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-027",
+      "type": "text",
+      "prompt": "ihr ___ (kommen)",
+      "answers": [
+        "kommt"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "ihr kommt",
+      "errorType": "verbo",
+      "verb": "kommen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-028",
+      "type": "text",
+      "prompt": "sie/Sie ___ (kommen)",
+      "answers": [
+        "kommen"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "wir kommen",
+      "errorType": "verbo",
+      "verb": "kommen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-029",
+      "type": "choice",
+      "prompt": "¿Qué significa machen?",
+      "answers": [
+        "hacer"
+      ],
+      "options": [
+        "hacer",
+        "aprender",
+        "vivir"
+      ],
+      "explanation": "Aprende primero el significado: machen = hacer.",
+      "speech": "machen",
+      "errorType": "verbo",
+      "verb": "machen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-030",
+      "type": "text",
+      "prompt": "ich ___ (machen)",
+      "answers": [
+        "mache"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "ich mache",
+      "errorType": "verbo",
+      "verb": "machen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-031",
+      "type": "text",
+      "prompt": "du ___ (machen)",
+      "answers": [
+        "machst"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "du machst",
+      "errorType": "verbo",
+      "verb": "machen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-032",
+      "type": "text",
+      "prompt": "er/sie/es ___ (machen)",
+      "answers": [
+        "macht"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "er macht",
+      "errorType": "verbo",
+      "verb": "machen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-033",
+      "type": "text",
+      "prompt": "wir ___ (machen)",
+      "answers": [
+        "machen"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "wir machen",
+      "errorType": "verbo",
+      "verb": "machen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-034",
+      "type": "text",
+      "prompt": "ihr ___ (machen)",
+      "answers": [
+        "macht"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "ihr macht",
+      "errorType": "verbo",
+      "verb": "machen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-035",
+      "type": "text",
+      "prompt": "sie/Sie ___ (machen)",
+      "answers": [
+        "machen"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "wir machen",
+      "errorType": "verbo",
+      "verb": "machen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-036",
+      "type": "choice",
+      "prompt": "¿Qué significa lernen?",
+      "answers": [
+        "aprender"
+      ],
+      "options": [
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: lernen = aprender.",
+      "speech": "lernen",
+      "errorType": "verbo",
+      "verb": "lernen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-037",
+      "type": "text",
+      "prompt": "ich ___ (lernen)",
+      "answers": [
+        "lerne"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "ich lerne",
+      "errorType": "verbo",
+      "verb": "lernen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-038",
+      "type": "text",
+      "prompt": "du ___ (lernen)",
+      "answers": [
+        "lernst"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "du lernst",
+      "errorType": "verbo",
+      "verb": "lernen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-039",
+      "type": "text",
+      "prompt": "er/sie/es ___ (lernen)",
+      "answers": [
+        "lernt"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "er lernt",
+      "errorType": "verbo",
+      "verb": "lernen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-040",
+      "type": "text",
+      "prompt": "wir ___ (lernen)",
+      "answers": [
+        "lernen"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "wir lernen",
+      "errorType": "verbo",
+      "verb": "lernen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-041",
+      "type": "text",
+      "prompt": "ihr ___ (lernen)",
+      "answers": [
+        "lernt"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "ihr lernt",
+      "errorType": "verbo",
+      "verb": "lernen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-042",
+      "type": "text",
+      "prompt": "sie/Sie ___ (lernen)",
+      "answers": [
+        "lernen"
+      ],
+      "options": [],
+      "explanation": "Presente regular: -e, -st, -t, -en, -t, -en.",
+      "speech": "wir lernen",
+      "errorType": "verbo",
+      "verb": "lernen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-043",
+      "type": "choice",
+      "prompt": "¿Qué significa arbeiten?",
+      "answers": [
+        "trabajar"
+      ],
+      "options": [
+        "trabajar",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: arbeiten = trabajar.",
+      "speech": "arbeiten",
+      "errorType": "verbo",
+      "verb": "arbeiten",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-044",
+      "type": "text",
+      "prompt": "ich ___ (arbeiten)",
+      "answers": [
+        "arbeite"
+      ],
+      "options": [],
+      "explanation": "Arbeiten intercala e con du, er/sie/es e ihr: arbeitest, arbeitet.",
+      "speech": "ich arbeite",
+      "errorType": "verbo",
+      "verb": "arbeiten",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-045",
+      "type": "text",
+      "prompt": "du ___ (arbeiten)",
+      "answers": [
+        "arbeitest"
+      ],
+      "options": [],
+      "explanation": "Arbeiten intercala e con du, er/sie/es e ihr: arbeitest, arbeitet.",
+      "speech": "du arbeitest",
+      "errorType": "verbo",
+      "verb": "arbeiten",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-046",
+      "type": "text",
+      "prompt": "er/sie/es ___ (arbeiten)",
+      "answers": [
+        "arbeitet"
+      ],
+      "options": [],
+      "explanation": "Arbeiten intercala e con du, er/sie/es e ihr: arbeitest, arbeitet.",
+      "speech": "er arbeitet",
+      "errorType": "verbo",
+      "verb": "arbeiten",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-047",
+      "type": "text",
+      "prompt": "wir ___ (arbeiten)",
+      "answers": [
+        "arbeiten"
+      ],
+      "options": [],
+      "explanation": "Arbeiten intercala e con du, er/sie/es e ihr: arbeitest, arbeitet.",
+      "speech": "wir arbeiten",
+      "errorType": "verbo",
+      "verb": "arbeiten",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-048",
+      "type": "text",
+      "prompt": "ihr ___ (arbeiten)",
+      "answers": [
+        "arbeitet"
+      ],
+      "options": [],
+      "explanation": "Arbeiten intercala e con du, er/sie/es e ihr: arbeitest, arbeitet.",
+      "speech": "ihr arbeitet",
+      "errorType": "verbo",
+      "verb": "arbeiten",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-049",
+      "type": "text",
+      "prompt": "sie/Sie ___ (arbeiten)",
+      "answers": [
+        "arbeiten"
+      ],
+      "options": [],
+      "explanation": "Arbeiten intercala e con du, er/sie/es e ihr: arbeitest, arbeitet.",
+      "speech": "wir arbeiten",
+      "errorType": "verbo",
+      "verb": "arbeiten",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-050",
+      "type": "choice",
+      "prompt": "¿Qué significa heißen?",
+      "answers": [
+        "llamarse"
+      ],
+      "options": [
+        "llamarse",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: heißen = llamarse.",
+      "speech": "heißen",
+      "errorType": "verbo",
+      "verb": "heißen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-051",
+      "type": "text",
+      "prompt": "ich ___ (heißen)",
+      "answers": [
+        "heiße"
+      ],
+      "options": [],
+      "explanation": "Si la raíz acaba en -s, -z o -ß, du añade -t: du heißt, du tanzt. No se añade otra s.",
+      "speech": "ich heiße",
+      "errorType": "verbo",
+      "verb": "heißen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-052",
+      "type": "text",
+      "prompt": "du ___ (heißen)",
+      "answers": [
+        "heißt"
+      ],
+      "options": [],
+      "explanation": "Si la raíz acaba en -s, -z o -ß, du añade -t: du heißt, du tanzt. No se añade otra s.",
+      "speech": "du heißt",
+      "errorType": "verbo",
+      "verb": "heißen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-053",
+      "type": "text",
+      "prompt": "er/sie/es ___ (heißen)",
+      "answers": [
+        "heißt"
+      ],
+      "options": [],
+      "explanation": "Si la raíz acaba en -s, -z o -ß, du añade -t: du heißt, du tanzt. No se añade otra s.",
+      "speech": "er heißt",
+      "errorType": "verbo",
+      "verb": "heißen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-054",
+      "type": "text",
+      "prompt": "wir ___ (heißen)",
+      "answers": [
+        "heißen"
+      ],
+      "options": [],
+      "explanation": "Si la raíz acaba en -s, -z o -ß, du añade -t: du heißt, du tanzt. No se añade otra s.",
+      "speech": "wir heißen",
+      "errorType": "verbo",
+      "verb": "heißen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-055",
+      "type": "text",
+      "prompt": "ihr ___ (heißen)",
+      "answers": [
+        "heißt"
+      ],
+      "options": [],
+      "explanation": "Si la raíz acaba en -s, -z o -ß, du añade -t: du heißt, du tanzt. No se añade otra s.",
+      "speech": "ihr heißt",
+      "errorType": "verbo",
+      "verb": "heißen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-056",
+      "type": "text",
+      "prompt": "sie/Sie ___ (heißen)",
+      "answers": [
+        "heißen"
+      ],
+      "options": [],
+      "explanation": "Si la raíz acaba en -s, -z o -ß, du añade -t: du heißt, du tanzt. No se añade otra s.",
+      "speech": "wir heißen",
+      "errorType": "verbo",
+      "verb": "heißen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-057",
+      "type": "choice",
+      "prompt": "¿Qué significa sprechen?",
+      "answers": [
+        "hablar"
+      ],
+      "options": [
+        "hablar",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: sprechen = hablar.",
+      "speech": "sprechen",
+      "errorType": "verbo",
+      "verb": "sprechen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-058",
+      "type": "text",
+      "prompt": "ich ___ (sprechen)",
+      "answers": [
+        "spreche"
+      ],
+      "options": [],
+      "explanation": "El cambio e → i aparece con du y er/sie/es: du sprichst, er spricht. Essen: du isst, er isst.",
+      "speech": "ich spreche",
+      "errorType": "verbo",
+      "verb": "sprechen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-059",
+      "type": "text",
+      "prompt": "du ___ (sprechen)",
+      "answers": [
+        "sprichst"
+      ],
+      "options": [],
+      "explanation": "El cambio e → i aparece con du y er/sie/es: du sprichst, er spricht. Essen: du isst, er isst.",
+      "speech": "du sprichst",
+      "errorType": "verbo",
+      "verb": "sprechen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-060",
+      "type": "text",
+      "prompt": "er/sie/es ___ (sprechen)",
+      "answers": [
+        "spricht"
+      ],
+      "options": [],
+      "explanation": "El cambio e → i aparece con du y er/sie/es: du sprichst, er spricht. Essen: du isst, er isst.",
+      "speech": "er spricht",
+      "errorType": "verbo",
+      "verb": "sprechen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-061",
+      "type": "text",
+      "prompt": "wir ___ (sprechen)",
+      "answers": [
+        "sprechen"
+      ],
+      "options": [],
+      "explanation": "El cambio e → i aparece con du y er/sie/es: du sprichst, er spricht. Essen: du isst, er isst.",
+      "speech": "wir sprechen",
+      "errorType": "verbo",
+      "verb": "sprechen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-062",
+      "type": "text",
+      "prompt": "ihr ___ (sprechen)",
+      "answers": [
+        "sprecht"
+      ],
+      "options": [],
+      "explanation": "El cambio e → i aparece con du y er/sie/es: du sprichst, er spricht. Essen: du isst, er isst.",
+      "speech": "ihr sprecht",
+      "errorType": "verbo",
+      "verb": "sprechen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-063",
+      "type": "text",
+      "prompt": "sie/Sie ___ (sprechen)",
+      "answers": [
+        "sprechen"
+      ],
+      "options": [],
+      "explanation": "El cambio e → i aparece con du y er/sie/es: du sprichst, er spricht. Essen: du isst, er isst.",
+      "speech": "wir sprechen",
+      "errorType": "verbo",
+      "verb": "sprechen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-064",
+      "type": "choice",
+      "prompt": "¿Qué significa essen?",
+      "answers": [
+        "comer"
+      ],
+      "options": [
+        "comer",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: essen = comer.",
+      "speech": "essen",
+      "errorType": "verbo",
+      "verb": "essen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-065",
+      "type": "text",
+      "prompt": "ich ___ (essen)",
+      "answers": [
+        "esse"
+      ],
+      "options": [],
+      "explanation": "El cambio e → i aparece con du y er/sie/es: du sprichst, er spricht. Essen: du isst, er isst.",
+      "speech": "ich esse",
+      "errorType": "verbo",
+      "verb": "essen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-066",
+      "type": "text",
+      "prompt": "du ___ (essen)",
+      "answers": [
+        "isst"
+      ],
+      "options": [],
+      "explanation": "El cambio e → i aparece con du y er/sie/es: du sprichst, er spricht. Essen: du isst, er isst.",
+      "speech": "du isst",
+      "errorType": "verbo",
+      "verb": "essen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-067",
+      "type": "text",
+      "prompt": "er/sie/es ___ (essen)",
+      "answers": [
+        "isst"
+      ],
+      "options": [],
+      "explanation": "El cambio e → i aparece con du y er/sie/es: du sprichst, er spricht. Essen: du isst, er isst.",
+      "speech": "er isst",
+      "errorType": "verbo",
+      "verb": "essen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-068",
+      "type": "text",
+      "prompt": "wir ___ (essen)",
+      "answers": [
+        "essen"
+      ],
+      "options": [],
+      "explanation": "El cambio e → i aparece con du y er/sie/es: du sprichst, er spricht. Essen: du isst, er isst.",
+      "speech": "wir essen",
+      "errorType": "verbo",
+      "verb": "essen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-069",
+      "type": "text",
+      "prompt": "ihr ___ (essen)",
+      "answers": [
+        "esst"
+      ],
+      "options": [],
+      "explanation": "El cambio e → i aparece con du y er/sie/es: du sprichst, er spricht. Essen: du isst, er isst.",
+      "speech": "ihr esst",
+      "errorType": "verbo",
+      "verb": "essen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-070",
+      "type": "text",
+      "prompt": "sie/Sie ___ (essen)",
+      "answers": [
+        "essen"
+      ],
+      "options": [],
+      "explanation": "El cambio e → i aparece con du y er/sie/es: du sprichst, er spricht. Essen: du isst, er isst.",
+      "speech": "wir essen",
+      "errorType": "verbo",
+      "verb": "essen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-071",
+      "type": "choice",
+      "prompt": "¿Qué significa lesen?",
+      "answers": [
+        "leer"
+      ],
+      "options": [
+        "leer",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: lesen = leer.",
+      "speech": "lesen",
+      "errorType": "verbo",
+      "verb": "lesen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-072",
+      "type": "text",
+      "prompt": "ich ___ (lesen)",
+      "answers": [
+        "lese"
+      ],
+      "options": [],
+      "explanation": "El cambio e → ie aparece con du y er/sie/es: du liest, er sieht.",
+      "speech": "ich lese",
+      "errorType": "verbo",
+      "verb": "lesen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-073",
+      "type": "text",
+      "prompt": "du ___ (lesen)",
+      "answers": [
+        "liest"
+      ],
+      "options": [],
+      "explanation": "El cambio e → ie aparece con du y er/sie/es: du liest, er sieht.",
+      "speech": "du liest",
+      "errorType": "verbo",
+      "verb": "lesen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-074",
+      "type": "text",
+      "prompt": "er/sie/es ___ (lesen)",
+      "answers": [
+        "liest"
+      ],
+      "options": [],
+      "explanation": "El cambio e → ie aparece con du y er/sie/es: du liest, er sieht.",
+      "speech": "er liest",
+      "errorType": "verbo",
+      "verb": "lesen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-075",
+      "type": "text",
+      "prompt": "wir ___ (lesen)",
+      "answers": [
+        "lesen"
+      ],
+      "options": [],
+      "explanation": "El cambio e → ie aparece con du y er/sie/es: du liest, er sieht.",
+      "speech": "wir lesen",
+      "errorType": "verbo",
+      "verb": "lesen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-076",
+      "type": "text",
+      "prompt": "ihr ___ (lesen)",
+      "answers": [
+        "lest"
+      ],
+      "options": [],
+      "explanation": "El cambio e → ie aparece con du y er/sie/es: du liest, er sieht.",
+      "speech": "ihr lest",
+      "errorType": "verbo",
+      "verb": "lesen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-077",
+      "type": "text",
+      "prompt": "sie/Sie ___ (lesen)",
+      "answers": [
+        "lesen"
+      ],
+      "options": [],
+      "explanation": "El cambio e → ie aparece con du y er/sie/es: du liest, er sieht.",
+      "speech": "wir lesen",
+      "errorType": "verbo",
+      "verb": "lesen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-078",
+      "type": "choice",
+      "prompt": "¿Qué significa sehen?",
+      "answers": [
+        "ver"
+      ],
+      "options": [
+        "ver",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: sehen = ver.",
+      "speech": "sehen",
+      "errorType": "verbo",
+      "verb": "sehen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-079",
+      "type": "text",
+      "prompt": "ich ___ (sehen)",
+      "answers": [
+        "sehe"
+      ],
+      "options": [],
+      "explanation": "El cambio e → ie aparece con du y er/sie/es: du liest, er sieht.",
+      "speech": "ich sehe",
+      "errorType": "verbo",
+      "verb": "sehen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-080",
+      "type": "text",
+      "prompt": "du ___ (sehen)",
+      "answers": [
+        "siehst"
+      ],
+      "options": [],
+      "explanation": "El cambio e → ie aparece con du y er/sie/es: du liest, er sieht.",
+      "speech": "du siehst",
+      "errorType": "verbo",
+      "verb": "sehen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-081",
+      "type": "text",
+      "prompt": "er/sie/es ___ (sehen)",
+      "answers": [
+        "sieht"
+      ],
+      "options": [],
+      "explanation": "El cambio e → ie aparece con du y er/sie/es: du liest, er sieht.",
+      "speech": "er sieht",
+      "errorType": "verbo",
+      "verb": "sehen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-082",
+      "type": "text",
+      "prompt": "wir ___ (sehen)",
+      "answers": [
+        "sehen"
+      ],
+      "options": [],
+      "explanation": "El cambio e → ie aparece con du y er/sie/es: du liest, er sieht.",
+      "speech": "wir sehen",
+      "errorType": "verbo",
+      "verb": "sehen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-083",
+      "type": "text",
+      "prompt": "ihr ___ (sehen)",
+      "answers": [
+        "seht"
+      ],
+      "options": [],
+      "explanation": "El cambio e → ie aparece con du y er/sie/es: du liest, er sieht.",
+      "speech": "ihr seht",
+      "errorType": "verbo",
+      "verb": "sehen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-084",
+      "type": "text",
+      "prompt": "sie/Sie ___ (sehen)",
+      "answers": [
+        "sehen"
+      ],
+      "options": [],
+      "explanation": "El cambio e → ie aparece con du y er/sie/es: du liest, er sieht.",
+      "speech": "wir sehen",
+      "errorType": "verbo",
+      "verb": "sehen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-085",
+      "type": "choice",
+      "prompt": "¿Qué significa fahren?",
+      "answers": [
+        "ir en vehículo"
+      ],
+      "options": [
+        "ir en vehículo",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: fahren = ir en vehículo.",
+      "speech": "fahren",
+      "errorType": "verbo",
+      "verb": "fahren",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-086",
+      "type": "text",
+      "prompt": "ich ___ (fahren)",
+      "answers": [
+        "fahre"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "ich fahre",
+      "errorType": "verbo",
+      "verb": "fahren",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-087",
+      "type": "text",
+      "prompt": "du ___ (fahren)",
+      "answers": [
+        "fährst"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "du fährst",
+      "errorType": "verbo",
+      "verb": "fahren",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-088",
+      "type": "text",
+      "prompt": "er/sie/es ___ (fahren)",
+      "answers": [
+        "fährt"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "er fährt",
+      "errorType": "verbo",
+      "verb": "fahren",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-089",
+      "type": "text",
+      "prompt": "wir ___ (fahren)",
+      "answers": [
+        "fahren"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "wir fahren",
+      "errorType": "verbo",
+      "verb": "fahren",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-090",
+      "type": "text",
+      "prompt": "ihr ___ (fahren)",
+      "answers": [
+        "fahrt"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "ihr fahrt",
+      "errorType": "verbo",
+      "verb": "fahren",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-091",
+      "type": "text",
+      "prompt": "sie/Sie ___ (fahren)",
+      "answers": [
+        "fahren"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "wir fahren",
+      "errorType": "verbo",
+      "verb": "fahren",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-092",
+      "type": "choice",
+      "prompt": "¿Qué significa schlafen?",
+      "answers": [
+        "dormir"
+      ],
+      "options": [
+        "dormir",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: schlafen = dormir.",
+      "speech": "schlafen",
+      "errorType": "verbo",
+      "verb": "schlafen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-093",
+      "type": "text",
+      "prompt": "ich ___ (schlafen)",
+      "answers": [
+        "schlafe"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "ich schlafe",
+      "errorType": "verbo",
+      "verb": "schlafen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-094",
+      "type": "text",
+      "prompt": "du ___ (schlafen)",
+      "answers": [
+        "schläfst"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "du schläfst",
+      "errorType": "verbo",
+      "verb": "schlafen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-095",
+      "type": "text",
+      "prompt": "er/sie/es ___ (schlafen)",
+      "answers": [
+        "schläft"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "er schläft",
+      "errorType": "verbo",
+      "verb": "schlafen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-096",
+      "type": "text",
+      "prompt": "wir ___ (schlafen)",
+      "answers": [
+        "schlafen"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "wir schlafen",
+      "errorType": "verbo",
+      "verb": "schlafen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-097",
+      "type": "text",
+      "prompt": "ihr ___ (schlafen)",
+      "answers": [
+        "schlaft"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "ihr schlaft",
+      "errorType": "verbo",
+      "verb": "schlafen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-098",
+      "type": "text",
+      "prompt": "sie/Sie ___ (schlafen)",
+      "answers": [
+        "schlafen"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "wir schlafen",
+      "errorType": "verbo",
+      "verb": "schlafen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-099",
+      "type": "choice",
+      "prompt": "¿Qué significa nehmen?",
+      "answers": [
+        "tomar"
+      ],
+      "options": [
+        "tomar",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: nehmen = tomar.",
+      "speech": "nehmen",
+      "errorType": "verbo",
+      "verb": "nehmen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-100",
+      "type": "text",
+      "prompt": "ich ___ (nehmen)",
+      "answers": [
+        "nehme"
+      ],
+      "options": [],
+      "explanation": "Nehmen cambia con du y er/sie/es: du nimmst, er nimmt. Wir nehmen.",
+      "speech": "ich nehme",
+      "errorType": "verbo",
+      "verb": "nehmen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-101",
+      "type": "text",
+      "prompt": "du ___ (nehmen)",
+      "answers": [
+        "nimmst"
+      ],
+      "options": [],
+      "explanation": "Nehmen cambia con du y er/sie/es: du nimmst, er nimmt. Wir nehmen.",
+      "speech": "du nimmst",
+      "errorType": "verbo",
+      "verb": "nehmen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-102",
+      "type": "text",
+      "prompt": "er/sie/es ___ (nehmen)",
+      "answers": [
+        "nimmt"
+      ],
+      "options": [],
+      "explanation": "Nehmen cambia con du y er/sie/es: du nimmst, er nimmt. Wir nehmen.",
+      "speech": "er nimmt",
+      "errorType": "verbo",
+      "verb": "nehmen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-103",
+      "type": "text",
+      "prompt": "wir ___ (nehmen)",
+      "answers": [
+        "nehmen"
+      ],
+      "options": [],
+      "explanation": "Nehmen cambia con du y er/sie/es: du nimmst, er nimmt. Wir nehmen.",
+      "speech": "wir nehmen",
+      "errorType": "verbo",
+      "verb": "nehmen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-104",
+      "type": "text",
+      "prompt": "ihr ___ (nehmen)",
+      "answers": [
+        "nehmt"
+      ],
+      "options": [],
+      "explanation": "Nehmen cambia con du y er/sie/es: du nimmst, er nimmt. Wir nehmen.",
+      "speech": "ihr nehmt",
+      "errorType": "verbo",
+      "verb": "nehmen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-105",
+      "type": "text",
+      "prompt": "sie/Sie ___ (nehmen)",
+      "answers": [
+        "nehmen"
+      ],
+      "options": [],
+      "explanation": "Nehmen cambia con du y er/sie/es: du nimmst, er nimmt. Wir nehmen.",
+      "speech": "wir nehmen",
+      "errorType": "verbo",
+      "verb": "nehmen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-106",
+      "type": "choice",
+      "prompt": "¿Qué significa laufen?",
+      "answers": [
+        "correr"
+      ],
+      "options": [
+        "correr",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: laufen = correr.",
+      "speech": "laufen",
+      "errorType": "verbo",
+      "verb": "laufen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-107",
+      "type": "text",
+      "prompt": "ich ___ (laufen)",
+      "answers": [
+        "laufe"
+      ],
+      "options": [],
+      "explanation": "El cambio au → äu aparece solo con du y er/sie/es: du läufst, er läuft.",
+      "speech": "ich laufe",
+      "errorType": "verbo",
+      "verb": "laufen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-108",
+      "type": "text",
+      "prompt": "du ___ (laufen)",
+      "answers": [
+        "läufst"
+      ],
+      "options": [],
+      "explanation": "El cambio au → äu aparece solo con du y er/sie/es: du läufst, er läuft.",
+      "speech": "du läufst",
+      "errorType": "verbo",
+      "verb": "laufen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-109",
+      "type": "text",
+      "prompt": "er/sie/es ___ (laufen)",
+      "answers": [
+        "läuft"
+      ],
+      "options": [],
+      "explanation": "El cambio au → äu aparece solo con du y er/sie/es: du läufst, er läuft.",
+      "speech": "er läuft",
+      "errorType": "verbo",
+      "verb": "laufen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-110",
+      "type": "text",
+      "prompt": "wir ___ (laufen)",
+      "answers": [
+        "laufen"
+      ],
+      "options": [],
+      "explanation": "El cambio au → äu aparece solo con du y er/sie/es: du läufst, er läuft.",
+      "speech": "wir laufen",
+      "errorType": "verbo",
+      "verb": "laufen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-111",
+      "type": "text",
+      "prompt": "ihr ___ (laufen)",
+      "answers": [
+        "lauft"
+      ],
+      "options": [],
+      "explanation": "El cambio au → äu aparece solo con du y er/sie/es: du läufst, er läuft.",
+      "speech": "ihr lauft",
+      "errorType": "verbo",
+      "verb": "laufen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-112",
+      "type": "text",
+      "prompt": "sie/Sie ___ (laufen)",
+      "answers": [
+        "laufen"
+      ],
+      "options": [],
+      "explanation": "El cambio au → äu aparece solo con du y er/sie/es: du läufst, er läuft.",
+      "speech": "wir laufen",
+      "errorType": "verbo",
+      "verb": "laufen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-113",
+      "type": "choice",
+      "prompt": "¿Qué significa tragen?",
+      "answers": [
+        "llevar"
+      ],
+      "options": [
+        "llevar",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: tragen = llevar.",
+      "speech": "tragen",
+      "errorType": "verbo",
+      "verb": "tragen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-114",
+      "type": "text",
+      "prompt": "ich ___ (tragen)",
+      "answers": [
+        "trage"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "ich trage",
+      "errorType": "verbo",
+      "verb": "tragen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-115",
+      "type": "text",
+      "prompt": "du ___ (tragen)",
+      "answers": [
+        "trägst"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "du trägst",
+      "errorType": "verbo",
+      "verb": "tragen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-116",
+      "type": "text",
+      "prompt": "er/sie/es ___ (tragen)",
+      "answers": [
+        "trägt"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "er trägt",
+      "errorType": "verbo",
+      "verb": "tragen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-117",
+      "type": "text",
+      "prompt": "wir ___ (tragen)",
+      "answers": [
+        "tragen"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "wir tragen",
+      "errorType": "verbo",
+      "verb": "tragen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-118",
+      "type": "text",
+      "prompt": "ihr ___ (tragen)",
+      "answers": [
+        "tragt"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "ihr tragt",
+      "errorType": "verbo",
+      "verb": "tragen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-119",
+      "type": "text",
+      "prompt": "sie/Sie ___ (tragen)",
+      "answers": [
+        "tragen"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "wir tragen",
+      "errorType": "verbo",
+      "verb": "tragen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-120",
+      "type": "choice",
+      "prompt": "¿Qué significa waschen?",
+      "answers": [
+        "lavar"
+      ],
+      "options": [
+        "lavar",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: waschen = lavar.",
+      "speech": "waschen",
+      "errorType": "verbo",
+      "verb": "waschen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-121",
+      "type": "text",
+      "prompt": "ich ___ (waschen)",
+      "answers": [
+        "wasche"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "ich wasche",
+      "errorType": "verbo",
+      "verb": "waschen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-122",
+      "type": "text",
+      "prompt": "du ___ (waschen)",
+      "answers": [
+        "wäschst"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "du wäschst",
+      "errorType": "verbo",
+      "verb": "waschen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-123",
+      "type": "text",
+      "prompt": "er/sie/es ___ (waschen)",
+      "answers": [
+        "wäscht"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "er wäscht",
+      "errorType": "verbo",
+      "verb": "waschen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-124",
+      "type": "text",
+      "prompt": "wir ___ (waschen)",
+      "answers": [
+        "waschen"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "wir waschen",
+      "errorType": "verbo",
+      "verb": "waschen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-125",
+      "type": "text",
+      "prompt": "ihr ___ (waschen)",
+      "answers": [
+        "wascht"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "ihr wascht",
+      "errorType": "verbo",
+      "verb": "waschen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-126",
+      "type": "text",
+      "prompt": "sie/Sie ___ (waschen)",
+      "answers": [
+        "waschen"
+      ],
+      "options": [],
+      "explanation": "El cambio a → ä aparece solo con du y er/sie/es: du fährst, er fährt.",
+      "speech": "wir waschen",
+      "errorType": "verbo",
+      "verb": "waschen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-127",
+      "type": "choice",
+      "prompt": "¿Qué significa tanzen?",
+      "answers": [
+        "bailar"
+      ],
+      "options": [
+        "bailar",
+        "aprender",
+        "vivir",
+        "hacer"
+      ],
+      "explanation": "Aprende primero el significado: tanzen = bailar.",
+      "speech": "tanzen",
+      "errorType": "verbo",
+      "verb": "tanzen",
+      "task": "meaning"
+    },
+    {
+      "id": "11-verbos-128",
+      "type": "text",
+      "prompt": "ich ___ (tanzen)",
+      "answers": [
+        "tanze"
+      ],
+      "options": [],
+      "explanation": "Si la raíz acaba en -s, -z o -ß, du añade -t: du heißt, du tanzt. No se añade otra s.",
+      "speech": "ich tanze",
+      "errorType": "verbo",
+      "verb": "tanzen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-129",
+      "type": "text",
+      "prompt": "du ___ (tanzen)",
+      "answers": [
+        "tanzt"
+      ],
+      "options": [],
+      "explanation": "Si la raíz acaba en -s, -z o -ß, du añade -t: du heißt, du tanzt. No se añade otra s.",
+      "speech": "du tanzt",
+      "errorType": "verbo",
+      "verb": "tanzen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-130",
+      "type": "text",
+      "prompt": "er/sie/es ___ (tanzen)",
+      "answers": [
+        "tanzt"
+      ],
+      "options": [],
+      "explanation": "Si la raíz acaba en -s, -z o -ß, du añade -t: du heißt, du tanzt. No se añade otra s.",
+      "speech": "er tanzt",
+      "errorType": "verbo",
+      "verb": "tanzen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-131",
+      "type": "text",
+      "prompt": "wir ___ (tanzen)",
+      "answers": [
+        "tanzen"
+      ],
+      "options": [],
+      "explanation": "Si la raíz acaba en -s, -z o -ß, du añade -t: du heißt, du tanzt. No se añade otra s.",
+      "speech": "wir tanzen",
+      "errorType": "verbo",
+      "verb": "tanzen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-132",
+      "type": "text",
+      "prompt": "ihr ___ (tanzen)",
+      "answers": [
+        "tanzt"
+      ],
+      "options": [],
+      "explanation": "Si la raíz acaba en -s, -z o -ß, du añade -t: du heißt, du tanzt. No se añade otra s.",
+      "speech": "ihr tanzt",
+      "errorType": "verbo",
+      "verb": "tanzen",
+      "task": "conjugation"
+    },
+    {
+      "id": "11-verbos-133",
+      "type": "text",
+      "prompt": "sie/Sie ___ (tanzen)",
+      "answers": [
+        "tanzen"
+      ],
+      "options": [],
+      "explanation": "Si la raíz acaba en -s, -z o -ß, du añade -t: du heißt, du tanzt. No se añade otra s.",
+      "speech": "wir tanzen",
+      "errorType": "verbo",
+      "verb": "tanzen",
+      "task": "conjugation"
+    }
+  ]
+}

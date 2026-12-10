@@ -1,0 +1,83 @@
+import {test,expect} from '@playwright/test';
+import {readFile} from 'node:fs/promises';
+import {initialState,matches,updateLeitner,parseClassList} from '../js/core.js';
+const catalog=JSON.parse(await readFile('data/catalog.json','utf8'));
+const nouns=(await Promise.all(catalog.nounFiles.map(async f=>JSON.parse(await readFile(f,'utf8'))))).flat();
+const lessons=await Promise.all(catalog.lessonFiles.map(async f=>JSON.parse(await readFile(f,'utf8'))));
+const cards=new Map(lessons.flatMap(l=>l.cards.map(c=>[c.id,c])));
+test.beforeEach(async({page})=>{await page.addInitScript(()=>{if(globalThis.speechSynthesis){speechSynthesis.speak=()=>{};speechSynthesis.cancel=()=>{};speechSynthesis.resume=()=>{};}});});
+async function seed(page,stage='p1'){
+ const state=initialState();let previous=true;for(const s of catalog.stages){if(s.id===stage)previous=false;if(previous)state.exams[s.id]={passed:true,score:8};}
+ await page.addInitScript(saved=>{if(!localStorage.getItem('ddd-test-seeded')){localStorage.setItem('ddd-trainer-v1',JSON.stringify({state:saved,words:[]}));localStorage.setItem('ddd-test-seeded','true');}},state);
+}
+async function boot(page){await page.goto('/');await expect(page.getByRole('heading',{name:'Cinco minutos. Un paso más.'})).toBeVisible();}
+async function answerCurrent(page,wrong=false){
+ // Cada tarjeta tiene su id en el progreso, pero el enunciado o imagen resuelve qué datos usar.
+ const image=page.locator('[data-photo]');
+ if(await image.count()){
+  const id=await image.getAttribute('data-photo'),w=nouns.find(w=>w.id===id);
+  if(await page.getByText('1 · ¿Qué es?',{exact:true}).isVisible()){
+   await page.locator('[data-action="name"]').filter({hasText:new RegExp('^'+w.word+'$')}).click();
+   await expect(page.getByText('2 · ¿Qué artículo?',{exact:true})).toBeVisible();
+  }
+  await page.locator(`[data-action="article"][data-value="${wrong?['der','das','die'].find(a=>!w.articles.includes(a)):w.articles[0]}"]`).click();
+ }else{
+  const heading=await page.locator('.study-card h2').innerText();
+  const plural=nouns.find(w=>heading===`¿Cuál es el plural de «${w.word}»?`);
+  if(plural){await page.locator('[data-action="answer"]').filter({hasText:new RegExp('^'+plural.plural+'$')}).click();}
+  else{
+   let card=[...cards.values()].find(c=>c.prompt===heading);
+   if(card?.type==='order'){const actual=(await page.locator('[data-action="token"]').allTextContents()).sort().join('|');card=[...cards.values()].find(c=>c.type==='order'&&[...c.tokens].sort().join('|')===actual);}
+   if(!card)throw Error('Enunciado desconocido: '+heading);
+   if(card.type==='choice')await page.locator(`[data-action="answer"]`).filter({hasText:new RegExp('^'+card.answers[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'$')}).click();
+   else if(card.type==='order'){for(const token of card.tokens){await page.locator('[data-action="token"]:not([disabled])').filter({hasText:new RegExp('^'+token.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'$')}).first().click();}await page.locator('[data-action="order-check"]').click();}
+   else{await page.locator('#answer-input').fill(wrong?'respuesta incorrecta':card.answers[0]);await page.locator('[data-action="submit"]').click();}
+  }
+ }
+ await expect(page.getByText('3 · Corrección',{exact:true})).toBeVisible();
+}
+test('reglas de respuesta y Leitner',()=>{
+ expect(matches(' TISCH ',['Tisch'])).toBe(true);expect(matches('Tur',['Tür'])).toBe(false);expect(matches('sie',['Sie'],true)).toBe(false);
+ expect(updateLeitner({box:4,correct:4,total:4},true,0)).toEqual({box:5,due:1209600000,correct:5,total:5});expect(updateLeitner({box:5},false,0).box).toBe(1);
+ expect(parseClassList('der Tisch, die Tische, mesa',x=>x)[0].pluralForms).toEqual(['Tische']);
+});
+test('tres pasos, pistas, errores separados y persistencia',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));await boot(page);
+ await page.locator('[data-action="nouns"]').click();await page.getByRole('button',{name:'Prefiero escribir',exact:true}).click();
+ await page.locator('#answer-input').fill('NO');await page.locator('[data-action="submit"]').click();await expect(page.locator('#hint')).toContainText('Primera letra');
+ await page.locator('#answer-input').fill('NO');await page.locator('[data-action="submit"]').click();await expect(page.locator('#hint')).toContainText('letras');
+ await page.locator('#answer-input').fill('NO');await page.locator('[data-action="submit"]').click();await expect(page.getByText('2 · ¿Qué artículo?',{exact:true})).toBeVisible();
+ await page.locator('[data-action="article"]').first().click();await expect(page.getByText('3 · Corrección',{exact:true})).toBeVisible();await expect(page.locator('.plural')).toBeVisible();
+ await page.locator('[data-action="finish"]').click();await expect(page.getByRole('heading',{name:'Un paso más, hecho.'})).toBeVisible();
+ await page.getByRole('link',{name:'Mis errores',exact:true}).click();await expect(page.locator('[data-action="review-errors"]')).toBeVisible();
+ await page.reload();await expect(page.locator('#error-filter')).toBeVisible();expect(errors).toEqual([]);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);
+});
+test('mini-exámenes abren las 4 fases y comprueban los 6 escalones de frases',async({page})=>{
+ test.setTimeout(180000);
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));await boot(page);
+ for(const stage of catalog.stages){
+  await page.goto('/#path');await page.locator(`[data-action="exam"][data-stage="${stage.id}"]`).click();
+  for(let i=0;i<10;i++){await answerCurrent(page);await page.locator('[data-action="next"]').click();}
+  await expect(page.getByText('¡Examen aprobado!',{exact:true})).toBeVisible();
+ }
+ const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('ddd-trainer-v1')));expect(Object.values(saved.state.exams).every(e=>e.passed)).toBe(true);expect(errors).toEqual([]);
+});
+test('examen suspendido e incompleto mantienen la fase bloqueada',async({page})=>{
+ await boot(page);await page.goto('/#path');await page.locator('[data-action="exam"][data-stage="p1"]').click();await page.locator('[data-action="finish"]').click();await expect(page.getByText('Examen incompleto: termina las 10 tarjetas para aprobar.')).toBeVisible();await page.goto('/#path');await expect(page.locator('[data-action="start"][data-stage="p2"]')).toBeDisabled();
+});
+test('verbos: significado antes de conjugación y reglas visibles',async({page})=>{
+ await seed(page,'p2');await boot(page);await page.goto('/#lesson/11-verbos');await page.locator('#verb-filter').selectOption('heißen');await page.locator('[data-action="lesson-start"]').click();await expect(page.locator('.study-card h2')).toHaveText('¿Qué significa heißen?');await answerCurrent(page);await page.locator('[data-action="next"]').click();await expect(page.locator('.study-card h2')).toHaveText('ich ___ (heißen)');await page.locator('#answer-input').fill('heiße');await page.locator('[data-action="submit"]').click();await expect(page.locator('.rule')).toContainText('du añade -t');
+});
+test('personalización, foto IndexedDB y JSON exportado',async({page})=>{
+ await boot(page);await page.goto('/#words');await page.locator('#class-list').fill('der Test, die Tests, prueba');await page.locator('[data-action="paste"]').click();await expect(page.getByText('1 palabras personales',{exact:true})).toBeVisible();
+ await page.locator('#photo-form select').selectOption('custom-test');await page.locator('#photo-form input[type="file"]').setInputFiles('images/icon-192.png');await page.locator('[data-action="save-photo"]').click();await expect(page.locator('#toast')).toHaveText('Foto guardada en este dispositivo');
+ const downloadPromise=page.waitForEvent('download');await page.locator('[data-action="export-words"]').click();const download=await downloadPromise;const exported=JSON.parse(await readFile(await download.path(),'utf8'));expect(exported.words[0].word).toBe('Test');expect(exported.photos[0].data).toContain('data:image/jpeg;base64,');
+ await page.locator('#import-words').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{}')});await expect(page.locator('#toast')).toContainText('No se ha importado');
+});
+test('offline real: recarga y práctica con todas las imágenes y lecciones en caché',async({page,context})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});await seed(page,'p4');await boot(page);await expect(page.locator('#connection')).toHaveText('Lista sin conexión',{timeout:30000});await page.evaluate(()=>navigator.serviceWorker.ready);await context.setOffline(true);await page.reload();await expect(page.locator('#connection')).toHaveText('Sin conexión');
+ await page.locator('[data-action="nouns"]').click();await expect(page.locator('[data-photo] img')).toBeVisible();await expect.poll(()=>page.locator('[data-photo] img').evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);await answerCurrent(page);await page.locator('[data-action="finish"]').click();
+ for(const id of ['11-verbos','13-orden','18-formularios']){await page.goto('/#lesson/'+id);await page.locator('[data-action="lesson-start"]').click();await answerCurrent(page);await page.locator('[data-action="finish"]').click();}
+ const counts=await page.evaluate(async()=>{const cache=await caches.open('ddd-trainer-v1.0.0');return (await cache.keys()).length;});expect(counts).toBeGreaterThan(150);expect(errors).toEqual([]);
+});

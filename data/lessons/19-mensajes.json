@@ -1,0 +1,152 @@
+{
+  "id": "19-mensajes",
+  "title": "Mensajes cortos con modelo",
+  "stage": "p4",
+  "notes": "Modelo enfermedad: Guten Morgen, Frau Müller. Ich bin krank. Ich kann heute nicht zum Kurs kommen. Viele Grüße, Ana. Modelo cita: Guten Tag. Ich kann am Montag nicht kommen. Können wir einen neuen Termin machen? Vielen Dank. Ana. Modelo presentación: Hallo! Ich heiße Ana. Ich komme aus Peru. Ich wohne in Berlin. Ich lerne Deutsch.",
+  "cards": [
+    {
+      "id": "19-mensajes-001",
+      "type": "text",
+      "prompt": "Completa el modelo: Ich bin ___. (enferma)",
+      "answers": [
+        "krank"
+      ],
+      "options": [],
+      "explanation": "Krank = enferma/o. No cambia según el género.",
+      "speech": "Ich bin krank.",
+      "errorType": "frase"
+    },
+    {
+      "id": "19-mensajes-002",
+      "type": "text",
+      "prompt": "Completa el modelo: Ich kann heute ___ zum Kurs kommen. (no)",
+      "answers": [
+        "nicht"
+      ],
+      "options": [],
+      "explanation": "Nicht niega poder venir hoy.",
+      "speech": "Ich kann heute nicht zum Kurs kommen.",
+      "errorType": "frase"
+    },
+    {
+      "id": "19-mensajes-003",
+      "type": "text",
+      "prompt": "Completa el modelo: ___ Grüße, Ana.",
+      "answers": [
+        "Viele"
+      ],
+      "options": [],
+      "explanation": "Viele Grüße es una despedida habitual en un mensaje.",
+      "speech": "Viele Grüße, Ana.",
+      "errorType": "frase"
+    },
+    {
+      "id": "19-mensajes-004",
+      "type": "text",
+      "prompt": "Completa el modelo: Guten ___, Frau Müller. (por la mañana)",
+      "answers": [
+        "Morgen"
+      ],
+      "options": [],
+      "explanation": "Guten Morgen saluda por la mañana.",
+      "speech": "Guten Morgen, Frau Müller.",
+      "errorType": "frase"
+    },
+    {
+      "id": "19-mensajes-005",
+      "type": "text",
+      "prompt": "Completa el modelo: Ich kann am Montag nicht ___.",
+      "answers": [
+        "kommen"
+      ],
+      "options": [],
+      "explanation": "Con kann, el infinitivo kommen va al final.",
+      "speech": "Ich kann am Montag nicht kommen.",
+      "errorType": "frase"
+    },
+    {
+      "id": "19-mensajes-006",
+      "type": "text",
+      "prompt": "Completa el modelo: Können wir einen neuen ___ machen?",
+      "answers": [
+        "Termin"
+      ],
+      "options": [],
+      "explanation": "Un nuevo Termin es una nueva cita.",
+      "speech": "Können wir einen neuen Termin machen?",
+      "errorType": "frase"
+    },
+    {
+      "id": "19-mensajes-007",
+      "type": "text",
+      "prompt": "Completa el modelo: Vielen ___.",
+      "answers": [
+        "Dank"
+      ],
+      "options": [],
+      "explanation": "Vielen Dank = muchas gracias.",
+      "speech": "Vielen Dank.",
+      "errorType": "frase"
+    },
+    {
+      "id": "19-mensajes-008",
+      "type": "text",
+      "prompt": "Completa el modelo: Ich ___ Ana.",
+      "answers": [
+        "heiße"
+      ],
+      "options": [],
+      "explanation": "Heißen significa llamarse; ich heiße.",
+      "speech": "Ich heiße Ana.",
+      "errorType": "frase"
+    },
+    {
+      "id": "19-mensajes-009",
+      "type": "text",
+      "prompt": "Completa el modelo: Ich komme ___ Peru.",
+      "answers": [
+        "aus"
+      ],
+      "options": [],
+      "explanation": "Aus introduce el país de origen.",
+      "speech": "Ich komme aus Peru.",
+      "errorType": "frase"
+    },
+    {
+      "id": "19-mensajes-010",
+      "type": "text",
+      "prompt": "Completa el modelo: Ich wohne ___ Berlin.",
+      "answers": [
+        "in"
+      ],
+      "options": [],
+      "explanation": "In introduce aquí la ciudad donde vives.",
+      "speech": "Ich wohne in Berlin.",
+      "errorType": "frase"
+    },
+    {
+      "id": "19-mensajes-011",
+      "type": "text",
+      "prompt": "Completa el modelo: Ich ___ Deutsch. (aprendo)",
+      "answers": [
+        "lerne"
+      ],
+      "options": [],
+      "explanation": "Ich lerne = yo aprendo.",
+      "speech": "Ich lerne Deutsch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "19-mensajes-012",
+      "type": "text",
+      "prompt": "Completa el modelo: Hallo, ich ___ Ana. (soy)",
+      "answers": [
+        "bin"
+      ],
+      "options": [],
+      "explanation": "Ich bin = yo soy.",
+      "speech": "Hallo, ich bin Ana.",
+      "errorType": "frase"
+    }
+  ]
+}

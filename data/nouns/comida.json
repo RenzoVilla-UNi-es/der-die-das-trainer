@@ -1,0 +1,180 @@
+[
+  {
+    "id": "kaese",
+    "word": "Käse",
+    "articles": [
+      "der"
+    ],
+    "plural": "Käse",
+    "pluralForms": [
+      "Käse"
+    ],
+    "singularOnly": false,
+    "translation": "queso",
+    "category": "comida",
+    "lesson": "5",
+    "photoId": null,
+    "example": "Der Käse ist lecker.",
+    "rule": "Excepción: termina en -e, pero es der Käse. Truco: imagina el queso con un sombrero de «der».",
+    "ruleId": "excepcion-e",
+    "exception": true,
+    "image": "images/kaese.svg",
+    "emoji": "🧀",
+    "aliases": [],
+    "illustration": "cheese",
+    "source": "https://de.wiktionary.org/wiki/Käse",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "broetchen",
+    "word": "Brötchen",
+    "articles": [
+      "das"
+    ],
+    "plural": "Brötchen",
+    "pluralForms": [
+      "Brötchen"
+    ],
+    "singularOnly": false,
+    "translation": "panecillo",
+    "category": "comida",
+    "lesson": "5",
+    "photoId": null,
+    "example": "Das Brötchen ist frisch.",
+    "rule": "Los diminutivos con -chen o -lein llevan das.",
+    "ruleId": "diminutivo",
+    "exception": false,
+    "image": "images/broetchen.svg",
+    "emoji": "🥖",
+    "aliases": [],
+    "illustration": "roll",
+    "source": "https://de.wiktionary.org/wiki/Brötchen",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "apfel",
+    "word": "Apfel",
+    "articles": [
+      "der"
+    ],
+    "plural": "Äpfel",
+    "pluralForms": [
+      "Äpfel"
+    ],
+    "singularOnly": false,
+    "translation": "manzana",
+    "category": "comida",
+    "lesson": "5",
+    "photoId": null,
+    "example": "Der Apfel ist frisch.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Apfel» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/apfel.svg",
+    "emoji": "🍎",
+    "aliases": [],
+    "illustration": "apple",
+    "source": "https://de.wiktionary.org/wiki/Apfel",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "brot",
+    "word": "Brot",
+    "articles": [
+      "das"
+    ],
+    "plural": "Brote",
+    "pluralForms": [
+      "Brote"
+    ],
+    "singularOnly": false,
+    "translation": "pan",
+    "category": "comida",
+    "lesson": "5",
+    "photoId": null,
+    "example": "Das Brot ist frisch.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Brot» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/brot.svg",
+    "emoji": "🍞",
+    "aliases": [],
+    "illustration": "bread",
+    "source": "https://de.wiktionary.org/wiki/Brot",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "ei",
+    "word": "Ei",
+    "articles": [
+      "das"
+    ],
+    "plural": "Eier",
+    "pluralForms": [
+      "Eier"
+    ],
+    "singularOnly": false,
+    "translation": "huevo",
+    "category": "comida",
+    "lesson": "5",
+    "photoId": null,
+    "example": "Das Ei ist frisch.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Ei» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/ei.svg",
+    "emoji": "🥚",
+    "aliases": [],
+    "illustration": "egg",
+    "source": "https://de.wiktionary.org/wiki/Ei",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "wasser",
+    "word": "Wasser",
+    "articles": [
+      "das"
+    ],
+    "plural": "—",
+    "pluralForms": [],
+    "singularOnly": true,
+    "translation": "agua",
+    "category": "comida",
+    "lesson": "5",
+    "photoId": null,
+    "example": "Das Wasser ist kalt.",
+    "rule": "Sin regla: hay que memorizarla. Repite «das Wasser» e imagina el objeto.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/wasser.svg",
+    "emoji": "💧",
+    "aliases": [],
+    "illustration": "water",
+    "source": "https://de.wiktionary.org/wiki/Wasser",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  }
+]
