@@ -25,11 +25,24 @@ Contenido original para un estudiante hispanohablante A1 inicial. No se ha recib
 | Enfermedad, cancelar cita y presentación | 19-mensajes.json | 4 | Modelos y huecos, 12 tarjetas |
 | Caja de tienda/gasolinera | 20-caja.json | 4 | Incluido, 4 tarjetas adicionales |
 | Anuncios de vivienda: EG/OG/DG, EFH, Whg., Zi., Kü., EBK, BLK, ZH, NK, qm (+ KM, WM, ZKB) | 21-vivienda.json | 4 | Incluido, 33 tarjetas; anuncios de práctica propios |
+| Acusativo completo: den/einen/keinen, plural sin artículo, sein frente a verbos con objeto, Wer?/Wen?, orden invertido, «Ja, aber wir brauchen kein…», trampa «einen Handy» | 22-acusativo-completo.json | 3f | Incluido, 28 tarjetas |
+| haben, brauchen, kaufen, suchen, wohnen, lernen, arbeiten, finden y sprechen con cada persona; sujetos compuestos (Meine Frau und ich, Herr und Frau Badora, Familie Teles) | 23-verbos-personas.json | 3a | Incluido, 26 tarjetas |
+| De la respuesta a la pregunta, W-Frage frente a Ja/Nein-Frage, Sie/du frente a ich/wir, Wie (no Was) para nombre, dirección y teléfono, auch kein | 24-preguntas-respuestas.json | 3c | Incluido, 19 tarjetas |
+| Edificio: Erdgeschoss, Stock, Dachgeschoss, links/rechts/oben/unten, panel de timbres dibujado, Stockwerk frente a Wohnung, es gibt + acusativo frente a ist | 25-mehrfamilienhaus.json | 4 | Incluido, 21 tarjetas; 8 con panel de timbres |
+| Blogs de familias (jetzt frente a suchen), in der Nähe von, Reihenhaus/Hochhaus/Einfamilienhaus, contar Zimmer, emparejar anuncios | 26-wohnung-suchen.json | 4 | Incluido, 21 tarjetas; textos y anuncios propios |
+| Contrarios (un-), opinión con finden + acusativo, escala de valoración, adjetivos en minúscula | 27-adjetivos-opinion.json | 4 | Incluido, 25 tarjetas |
+| 11 colores con círculo de color: elegir, escribir y solo escuchar | 28-farben.json | 1 | Incluido, 30 tarjetas (11 + 11 + 8) |
+| Comprensión auditiva: tres textos de vivienda con Richtig/Falsch y transcripción después | 29-horen.json | 4 | Incluido, 14 tarjetas |
+| Mayúsculas (frase, sustantivos, Sie), punto o signo de interrogación, errores reales | 30-mayusculas-puntuacion.json | 1 | Incluido, 19 tarjetas; mayúsculas y signos cuentan |
+| Escribir sobre tu vivienda: huecos guiados y tres redacciones con revisión automática | 31-meine-wohnung.json | 4 | Incluido, 16 tarjetas (13 huecos + 3 redacciones) |
+| Preguntas para visitar un piso, ein bisschen, bloques fijos de «ayer» (Gestern habe ich… / bin ich…) | 32-frases-utiles.json | 4 | Incluido, 21 tarjetas |
 
-Total: **531 ejercicios en 21 lecciones**. Las cuatro tarjetas de caja se incluyen en el examen de fase 4 junto con las otras lecciones; no forman una puerta propia.
+Total: **771 ejercicios en 32 lecciones**. Las cuatro tarjetas de caja se incluyen en el examen de fase 4 junto con las otras lecciones; no forman una puerta propia.
 
-Los 115 sustantivos están en data/nouns/: casa.json, aula.json, trabajo.json, ciudad.json, comida.json y tiempo.json. Casa y aula suman exactamente 80. Cada sustantivo genera una tarjeta de nombre/artículo y, cuando hay plural en el sentido elegido, otra de plural. Todos tienen ilustración, emoji de respaldo, traducción, ejemplo y regla o recurso de memoria.
+Los 135 sustantivos están en data/nouns/: casa.json, aula.json, trabajo.json, ciudad.json, comida.json, tiempo.json y vivienda.json (20 palabras de vivienda y direcciones: Schreibtisch, Reihenhaus, Hochhaus, Einfamilienhaus, Terrasse, Garage, Stock, Stockwerk, Adresse, Straße, Hausnummer, Postleitzahl, Telefonnummer, Vorwahl, Miete, Nebenkosten, Wohnzimmer, Schlafzimmer, Kinderzimmer y Arbeitszimmer). Casa y aula suman exactamente 80. Las 20 de vivienda usan por ahora dibujo SVG; la foto está pendiente. Cada sustantivo genera una tarjeta de nombre/artículo y, cuando hay plural en el sentido elegido, otra de plural. Todos tienen ilustración, emoji de respaldo, traducción, ejemplo y regla o recurso de memoria.
 
 Hay nueve puertas: 1, 2, 3a, 3b, 3c, 3d, 3e, 3f y 4. Cada mini-examen toma diez tarjetas. Fase 1 equilibra cuatro objetos, tres plurales y tres preguntas de base. Los otros muestrean sus lecciones. Aprobar conserva el desbloqueo aunque luego suspendas; se guardan por separado mejor puntuación y última puntuación.
 
-Pendiente: ajustar el orden al índice/fotos que compartas; ampliar hacia A2/B1 y DTZ; evaluación docente de redacción libre; revisión de VERIFICAR.md. El material actual no es un simulacro oficial ni un temario completo DTZ.
+Las lecciones 22–32 entran solas en la práctica, el mini-examen de su fase y el examen mezclado, porque cada una declara su stage. Novedades de formato: un elemento visual en el enunciado (círculo de color, panel de timbres o texto para leer), audio sin texto con «Escuchar» y «Más lento» (0,7), transcripción tras responder, tarjetas Richtig/Falsch, comprobación exacta de mayúsculas y signos, y redacción con revisión automática de errores frecuentes.
+
+Pendiente: fotos para las 20 palabras de vivienda; ajustar el orden al índice/fotos que compartas; ampliar hacia A2/B1 y DTZ; evaluación docente de redacción libre; revisión de VERIFICAR.md. El material actual no es un simulacro oficial ni un temario completo DTZ.

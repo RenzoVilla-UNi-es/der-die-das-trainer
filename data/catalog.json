@@ -6,7 +6,8 @@
     "data/nouns/ciudad.json",
     "data/nouns/comida.json",
     "data/nouns/tiempo.json",
-    "data/nouns/trabajo.json"
+    "data/nouns/trabajo.json",
+    "data/nouns/vivienda.json"
   ],
   "verbFiles": [
     "data/verbs/presente.json"
@@ -32,7 +33,18 @@
     "data/lessons/18-formularios.json",
     "data/lessons/19-mensajes.json",
     "data/lessons/20-caja.json",
-    "data/lessons/21-vivienda.json"
+    "data/lessons/21-vivienda.json",
+    "data/lessons/22-acusativo-completo.json",
+    "data/lessons/23-verbos-personas.json",
+    "data/lessons/24-preguntas-respuestas.json",
+    "data/lessons/25-mehrfamilienhaus.json",
+    "data/lessons/26-wohnung-suchen.json",
+    "data/lessons/27-adjetivos-opinion.json",
+    "data/lessons/28-farben.json",
+    "data/lessons/29-horen.json",
+    "data/lessons/30-mayusculas-puntuacion.json",
+    "data/lessons/31-meine-wohnung.json",
+    "data/lessons/32-frases-utiles.json"
   ],
   "stages": [
     {

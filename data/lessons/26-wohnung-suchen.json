@@ -1,0 +1,432 @@
+{
+  "id": "26-wohnung-suchen",
+  "title": "Buscar vivienda: blogs y anuncios",
+  "stage": "p4",
+  "notes": "Al leer un texto sobre una familia, separa dos cosas:\n• Lo que tienen ahora: jetzt wohnen wir…, wir haben…\n• Lo que buscan o necesitan: wir suchen…, wir brauchen…\n\nin der Nähe von Köln = cerca de Köln: NO viven en Köln, viven en un pueblo cerca.\n\nTipos de casa:\n• das Einfamilienhaus: casa para una sola familia.\n• das Reihenhaus: casas iguales pegadas en fila.\n• das Hochhaus: edificio alto con muchos pisos.\n\nZimmer: se cuentan sala y dormitorios. Küche y Bad NO cuentan.\neine 4-Zimmer-Wohnung es UNA vivienda (singular): die Wohnung → eine. El número va unido con guiones.\n\nPara elegir un anuncio compara: ciudad, número de Zimmer, jardín/balcón y precio.",
+  "cards": [
+    {
+      "id": "26-wohnung-001",
+      "type": "choice",
+      "prompt": "Lee el blog. ¿Dónde vive ahora la familia Ramos?",
+      "answers": [
+        "en Köln"
+      ],
+      "options": [
+        "en Köln",
+        "en Bonn",
+        "en Hannover",
+        "en Bergheim"
+      ],
+      "explanation": "«Jetzt wohnen wir in Köln»: jetzt = ahora.",
+      "speech": "Jetzt wohnen wir in Köln.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "Wir sind Familie Ramos: Lucía, Diego und unsere zwei Kinder. Jetzt wohnen wir in Köln, im dritten Stock. Unsere Wohnung hat zwei Zimmer und ist 55 qm groß. Das ist zu klein! Wir suchen eine 4-Zimmer-Wohnung mit Balkon. Die Miete: maximal 1.100 Euro."
+      },
+      "label": "Blog Ramos: dónde viven"
+    },
+    {
+      "id": "26-wohnung-002",
+      "type": "choice",
+      "prompt": "Lee el blog. ¿Qué tiene AHORA la familia Ramos?",
+      "answers": [
+        "eine 2-Zimmer-Wohnung"
+      ],
+      "options": [
+        "eine 2-Zimmer-Wohnung",
+        "eine 4-Zimmer-Wohnung",
+        "eine 4-Zimmer-Wohnung mit Balkon",
+        "ein Haus mit Garten"
+      ],
+      "explanation": "Ahora: «Unsere Wohnung hat zwei Zimmer». Lo de 4 Zimmer y Balkon es lo que buscan (suchen), no lo que tienen.",
+      "speech": "Unsere Wohnung hat zwei Zimmer.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "Wir sind Familie Ramos: Lucía, Diego und unsere zwei Kinder. Jetzt wohnen wir in Köln, im dritten Stock. Unsere Wohnung hat zwei Zimmer und ist 55 qm groß. Das ist zu klein! Wir suchen eine 4-Zimmer-Wohnung mit Balkon. Die Miete: maximal 1.100 Euro."
+      },
+      "label": "Blog Ramos: lo que tienen"
+    },
+    {
+      "id": "26-wohnung-003",
+      "type": "choice",
+      "prompt": "Lee el blog. ¿Qué BUSCA la familia Ramos?",
+      "answers": [
+        "eine 4-Zimmer-Wohnung mit Balkon"
+      ],
+      "options": [
+        "eine 4-Zimmer-Wohnung mit Balkon",
+        "eine 2-Zimmer-Wohnung",
+        "ein Haus mit Garten",
+        "eine Wohnung im dritten Stock"
+      ],
+      "explanation": "«Wir suchen eine 4-Zimmer-Wohnung mit Balkon.» suchen = buscar. Tercer piso es donde viven ahora.",
+      "speech": "Wir suchen eine 4-Zimmer-Wohnung mit Balkon.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "Wir sind Familie Ramos: Lucía, Diego und unsere zwei Kinder. Jetzt wohnen wir in Köln, im dritten Stock. Unsere Wohnung hat zwei Zimmer und ist 55 qm groß. Das ist zu klein! Wir suchen eine 4-Zimmer-Wohnung mit Balkon. Die Miete: maximal 1.100 Euro."
+      },
+      "label": "Blog Ramos: lo que buscan"
+    },
+    {
+      "id": "26-wohnung-004",
+      "type": "choice",
+      "prompt": "Lee el blog. ¿Dónde viven los Weber?",
+      "answers": [
+        "en Bergheim, cerca de Köln"
+      ],
+      "options": [
+        "en Bergheim, cerca de Köln",
+        "en el centro de Köln",
+        "en Bonn",
+        "en Hannover"
+      ],
+      "explanation": "in der Nähe von Köln = cerca de Köln. Viven en Bergheim, no en Köln. Köln es donde quieren vivir.",
+      "speech": "Wir wohnen in Bergheim, in der Nähe von Köln.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "Wir sind Herr und Frau Weber. Unsere Kinder sind schon groß. Jetzt wohnen wir in einem Einfamilienhaus in Bergheim, in der Nähe von Köln. Das Haus hat sechs Zimmer und einen Garten. Es ist zu groß für uns. Wir suchen eine kleine Wohnung in Köln, im Erdgeschoss."
+      },
+      "label": "Blog Weber: dónde viven"
+    },
+    {
+      "id": "26-wohnung-005",
+      "type": "choice",
+      "prompt": "Lee el blog. ¿Por qué buscan los Weber otra vivienda?",
+      "answers": [
+        "Das Haus ist zu groß."
+      ],
+      "options": [
+        "Das Haus ist zu groß.",
+        "Das Haus ist zu klein.",
+        "Das Haus ist zu teuer.",
+        "Sie haben keinen Garten."
+      ],
+      "explanation": "«Es ist zu groß für uns»: zu groß = demasiado grande. Sus hijos ya son mayores.",
+      "speech": "Das Haus ist zu groß für uns.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "Wir sind Herr und Frau Weber. Unsere Kinder sind schon groß. Jetzt wohnen wir in einem Einfamilienhaus in Bergheim, in der Nähe von Köln. Das Haus hat sechs Zimmer und einen Garten. Es ist zu groß für uns. Wir suchen eine kleine Wohnung in Köln, im Erdgeschoss."
+      },
+      "label": "Blog Weber: por qué buscan"
+    },
+    {
+      "id": "26-wohnung-006",
+      "type": "choice",
+      "prompt": "Lee el blog. ¿Qué buscan los Weber?",
+      "answers": [
+        "eine kleine Wohnung in Köln"
+      ],
+      "options": [
+        "eine kleine Wohnung in Köln",
+        "ein Einfamilienhaus",
+        "ein Haus mit Garten in Bergheim",
+        "eine große Wohnung in Bonn"
+      ],
+      "explanation": "«Wir suchen eine kleine Wohnung in Köln, im Erdgeschoss.» Lo que tienen ahora es el Einfamilienhaus.",
+      "speech": "Wir suchen eine kleine Wohnung in Köln.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "Wir sind Herr und Frau Weber. Unsere Kinder sind schon groß. Jetzt wohnen wir in einem Einfamilienhaus in Bergheim, in der Nähe von Köln. Das Haus hat sechs Zimmer und einen Garten. Es ist zu groß für uns. Wir suchen eine kleine Wohnung in Köln, im Erdgeschoss."
+      },
+      "label": "Blog Weber: lo que buscan"
+    },
+    {
+      "id": "26-wohnung-007",
+      "type": "choice",
+      "prompt": "Lee el blog. ¿Cuántos Zimmer tiene ahora Jonas?",
+      "answers": [
+        "1"
+      ],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "explanation": "«Ich habe ein Zimmer, eine kleine Küche und ein Bad»: Küche y Bad no cuentan como Zimmer. Es una 1-Zimmer-Wohnung.",
+      "speech": "Ich habe ein Zimmer, eine kleine Küche und ein Bad.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "Ich heiße Jonas und ich studiere in Hannover. Jetzt wohne ich in einem Hochhaus, im zwölften Stock. Ich habe ein Zimmer, eine kleine Küche und ein Bad. Die Wohnung ist laut. Ich suche eine ruhige 1-Zimmer-Wohnung in Hannover. Ich brauche keinen Balkon."
+      },
+      "label": "Blog Jonas: cuántos Zimmer"
+    },
+    {
+      "id": "26-wohnung-008",
+      "type": "choice",
+      "prompt": "Lee el blog. Richtig oder falsch: «Jonas braucht einen Balkon.»",
+      "answers": [
+        "Falsch"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Falsch: «Ich brauche keinen Balkon.» Fíjate siempre en kein/keinen.",
+      "speech": "Ich brauche keinen Balkon.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "Ich heiße Jonas und ich studiere in Hannover. Jetzt wohne ich in einem Hochhaus, im zwölften Stock. Ich habe ein Zimmer, eine kleine Küche und ein Bad. Die Wohnung ist laut. Ich suche eine ruhige 1-Zimmer-Wohnung in Hannover. Ich brauche keinen Balkon."
+      },
+      "label": "Blog Jonas: Balkon"
+    },
+    {
+      "id": "26-wohnung-009",
+      "type": "choice",
+      "prompt": "Lee el blog. Richtig oder falsch: «Die Wohnung von Jonas ist ruhig.»",
+      "answers": [
+        "Falsch"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Falsch: ahora su vivienda es laut (ruidosa). Busca una ruhige (tranquila).",
+      "speech": "Die Wohnung ist laut.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "Ich heiße Jonas und ich studiere in Hannover. Jetzt wohne ich in einem Hochhaus, im zwölften Stock. Ich habe ein Zimmer, eine kleine Küche und ein Bad. Die Wohnung ist laut. Ich suche eine ruhige 1-Zimmer-Wohnung in Hannover. Ich brauche keinen Balkon."
+      },
+      "label": "Blog Jonas: ruido"
+    },
+    {
+      "id": "26-wohnung-010",
+      "type": "choice",
+      "prompt": "Lee el texto. Richtig oder falsch: «Familie Teles sucht ein Haus.»",
+      "answers": [
+        "Falsch"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Falsch: «Familie Teles sucht nichts»: no busca nada, le encanta su casa.",
+      "speech": "Familie Teles sucht nichts.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "Familie Teles wohnt in einem Reihenhaus in Brühl, in der Nähe von Bonn. Das Haus hat vier Zimmer, eine Küche und ein Bad. Es hat auch einen Garten. Die Kinder spielen gern im Garten. Familie Teles sucht nichts: Sie findet das Haus toll!"
+      },
+      "label": "Familie Teles: busca"
+    },
+    {
+      "id": "26-wohnung-011",
+      "type": "choice",
+      "prompt": "Lee el texto. Richtig oder falsch: «Das Haus von Familie Teles hat einen Garten.»",
+      "answers": [
+        "Richtig"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Richtig: «Es hat auch einen Garten.»",
+      "speech": "Es hat auch einen Garten.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "Familie Teles wohnt in einem Reihenhaus in Brühl, in der Nähe von Bonn. Das Haus hat vier Zimmer, eine Küche und ein Bad. Es hat auch einen Garten. Die Kinder spielen gern im Garten. Familie Teles sucht nichts: Sie findet das Haus toll!"
+      },
+      "label": "Familie Teles: Garten"
+    },
+    {
+      "id": "26-wohnung-012",
+      "type": "choice",
+      "prompt": "Lee el texto. ¿Dónde está Brühl?",
+      "answers": [
+        "cerca de Bonn"
+      ],
+      "options": [
+        "cerca de Bonn",
+        "en Bonn",
+        "en Köln",
+        "lejos de Bonn"
+      ],
+      "explanation": "in der Nähe von Bonn = cerca de Bonn.",
+      "speech": "Brühl ist in der Nähe von Bonn.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "Familie Teles wohnt in einem Reihenhaus in Brühl, in der Nähe von Bonn. Das Haus hat vier Zimmer, eine Küche und ein Bad. Es hat auch einen Garten. Die Kinder spielen gern im Garten. Familie Teles sucht nichts: Sie findet das Haus toll!"
+      },
+      "label": "Familie Teles: dónde"
+    },
+    {
+      "id": "26-wohnung-013",
+      "type": "choice",
+      "prompt": "Mira los anuncios. ¿Cuál es para la familia Ramos (Köln, 4 Zimmer, Balkon, máx. 1.100 €)?",
+      "answers": [
+        "A"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "A: Köln, 4 Zi., Balkon, 1.050 € → cumple todo. D tiene jardín pero está en Bonn y cuesta 1.400 €.",
+      "speech": "Die Wohnung A ist für Familie Ramos.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "A · Köln-Ehrenfeld: 4-Zi.-Whg., 95 qm, 2. OG, Balkon, 1.050 € KM\nB · Köln-Zentrum: 2-Zi.-Whg., 60 qm, EG, 780 € KM\nC · Hannover: 1-Zi.-Whg., 30 qm, ruhig, 420 € KM\nD · Bonn: Reihenhaus, 5 Zi., Garten, 1.400 € KM"
+      },
+      "label": "Anuncios: Ramos"
+    },
+    {
+      "id": "26-wohnung-014",
+      "type": "choice",
+      "prompt": "Mira los anuncios. ¿Cuál es para los Weber (pequeña, en Köln, planta baja)?",
+      "answers": [
+        "B"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "B: Köln-Zentrum, 2 Zi., EG (Erdgeschoss = planta baja).",
+      "speech": "Die Wohnung B ist für Herrn und Frau Weber.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "A · Köln-Ehrenfeld: 4-Zi.-Whg., 95 qm, 2. OG, Balkon, 1.050 € KM\nB · Köln-Zentrum: 2-Zi.-Whg., 60 qm, EG, 780 € KM\nC · Hannover: 1-Zi.-Whg., 30 qm, ruhig, 420 € KM\nD · Bonn: Reihenhaus, 5 Zi., Garten, 1.400 € KM"
+      },
+      "label": "Anuncios: Weber"
+    },
+    {
+      "id": "26-wohnung-015",
+      "type": "choice",
+      "prompt": "Mira los anuncios. ¿Cuál es para Jonas (Hannover, 1 Zimmer, tranquila)?",
+      "answers": [
+        "C"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "C: Hannover, 1-Zi.-Whg., ruhig (tranquila).",
+      "speech": "Die Wohnung C ist für Jonas.",
+      "errorType": "frase",
+      "visual": {
+        "type": "text",
+        "text": "A · Köln-Ehrenfeld: 4-Zi.-Whg., 95 qm, 2. OG, Balkon, 1.050 € KM\nB · Köln-Zentrum: 2-Zi.-Whg., 60 qm, EG, 780 € KM\nC · Hannover: 1-Zi.-Whg., 30 qm, ruhig, 420 € KM\nD · Bonn: Reihenhaus, 5 Zi., Garten, 1.400 € KM"
+      },
+      "label": "Anuncios: Jonas"
+    },
+    {
+      "id": "26-wohnung-016",
+      "type": "choice",
+      "prompt": "Una Wohnung tiene sala, dos dormitorios, cocina y baño. Es una…",
+      "answers": [
+        "3-Zimmer-Wohnung"
+      ],
+      "options": [
+        "3-Zimmer-Wohnung",
+        "5-Zimmer-Wohnung",
+        "4-Zimmer-Wohnung",
+        "2-Zimmer-Wohnung"
+      ],
+      "explanation": "Se cuentan sala + dormitorios: 1 + 2 = 3. Cocina y baño no cuentan.",
+      "speech": "Das ist eine 3-Zimmer-Wohnung.",
+      "errorType": "frase"
+    },
+    {
+      "id": "26-wohnung-017",
+      "type": "choice",
+      "prompt": "Wir suchen ___ 4-Zimmer-Wohnung.",
+      "answers": [
+        "eine"
+      ],
+      "options": [
+        "eine",
+        "einen",
+        "ein",
+        "vier"
+      ],
+      "explanation": "Es UNA vivienda: die Wohnung → eine 4-Zimmer-Wohnung. El 4 forma parte de la palabra.",
+      "speech": "Wir suchen eine 4-Zimmer-Wohnung.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "26-wohnung-018",
+      "type": "choice",
+      "prompt": "Das Reihenhaus es…",
+      "answers": [
+        "una casa pegada a otras iguales, en fila"
+      ],
+      "options": [
+        "una casa pegada a otras iguales, en fila",
+        "un edificio muy alto",
+        "una casa sola para una familia",
+        "una vivienda en el ático"
+      ],
+      "explanation": "Reihe = fila. Reihenhaus: casas iguales una al lado de otra.",
+      "speech": "Familie Teles wohnt in einem Reihenhaus.",
+      "errorType": "nombre"
+    },
+    {
+      "id": "26-wohnung-019",
+      "type": "choice",
+      "prompt": "Das Hochhaus es…",
+      "answers": [
+        "un edificio muy alto"
+      ],
+      "options": [
+        "un edificio muy alto",
+        "una casa pegada a otras",
+        "una casa sola para una familia",
+        "un garaje"
+      ],
+      "explanation": "hoch = alto. Hochhaus = edificio alto con muchos pisos.",
+      "speech": "Jonas wohnt in einem Hochhaus.",
+      "errorType": "nombre"
+    },
+    {
+      "id": "26-wohnung-020",
+      "type": "choice",
+      "prompt": "Das Einfamilienhaus es…",
+      "answers": [
+        "una casa sola para una familia"
+      ],
+      "options": [
+        "una casa sola para una familia",
+        "un edificio muy alto",
+        "una casa pegada a otras",
+        "una vivienda pequeña"
+      ],
+      "explanation": "ein + Familie + Haus: casa para una sola familia.",
+      "speech": "Die Webers wohnen in einem Einfamilienhaus.",
+      "errorType": "nombre"
+    },
+    {
+      "id": "26-wohnung-021",
+      "type": "choice",
+      "prompt": "«Wir wohnen in der Nähe von Köln.» Significa…",
+      "answers": [
+        "Vivimos cerca de Köln."
+      ],
+      "options": [
+        "Vivimos cerca de Köln.",
+        "Vivimos en Köln.",
+        "Vivimos lejos de Köln.",
+        "Vivimos en el centro de Köln."
+      ],
+      "explanation": "in der Nähe von = cerca de. No viven en la ciudad grande.",
+      "speech": "Wir wohnen in der Nähe von Köln.",
+      "errorType": "frase"
+    }
+  ]
+}

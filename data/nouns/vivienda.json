@@ -1,0 +1,610 @@
+[
+  {
+    "id": "schreibtisch",
+    "word": "Schreibtisch",
+    "articles": [
+      "der"
+    ],
+    "plural": "Schreibtische",
+    "pluralForms": [
+      "Schreibtische"
+    ],
+    "singularOnly": false,
+    "translation": "escritorio",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Der Schreibtisch ist neu.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Tisch (der).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/schreibtisch.svg",
+    "emoji": "🖥️",
+    "aliases": [],
+    "illustration": "desk",
+    "source": "https://de.wiktionary.org/wiki/Schreibtisch",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "reihenhaus",
+    "word": "Reihenhaus",
+    "articles": [
+      "das"
+    ],
+    "plural": "Reihenhäuser",
+    "pluralForms": [
+      "Reihenhäuser"
+    ],
+    "singularOnly": false,
+    "translation": "casa adosada (en fila)",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Das Reihenhaus hat einen Garten.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Haus (das). Plural: Häuser → Reihenhäuser.",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/reihenhaus.svg",
+    "emoji": "🏘️",
+    "aliases": [],
+    "illustration": "row house",
+    "source": "https://de.wiktionary.org/wiki/Reihenhaus",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    },
+    "imageContext": "casas iguales pegadas en fila"
+  },
+  {
+    "id": "hochhaus",
+    "word": "Hochhaus",
+    "articles": [
+      "das"
+    ],
+    "plural": "Hochhäuser",
+    "pluralForms": [
+      "Hochhäuser"
+    ],
+    "singularOnly": false,
+    "translation": "edificio alto; torre de pisos",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Das Hochhaus hat 20 Stockwerke.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Haus (das). hoch = alto.",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/hochhaus.svg",
+    "emoji": "🏙️",
+    "aliases": [],
+    "illustration": "high-rise",
+    "source": "https://de.wiktionary.org/wiki/Hochhaus",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "einfamilienhaus",
+    "word": "Einfamilienhaus",
+    "articles": [
+      "das"
+    ],
+    "plural": "Einfamilienhäuser",
+    "pluralForms": [
+      "Einfamilienhäuser"
+    ],
+    "singularOnly": false,
+    "translation": "casa unifamiliar",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Das Einfamilienhaus ist groß.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Haus (das). ein + Familie + Haus = casa para una familia.",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/einfamilienhaus.svg",
+    "emoji": "🏡",
+    "aliases": [],
+    "illustration": "detached house",
+    "source": "https://de.wiktionary.org/wiki/Einfamilienhaus",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "terrasse",
+    "word": "Terrasse",
+    "articles": [
+      "die"
+    ],
+    "plural": "Terrassen",
+    "pluralForms": [
+      "Terrassen"
+    ],
+    "singularOnly": false,
+    "translation": "terraza",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Die Terrasse ist sonnig.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/terrasse.svg",
+    "emoji": "☀️",
+    "aliases": [],
+    "illustration": "terrace",
+    "source": "https://de.wiktionary.org/wiki/Terrasse",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "garage",
+    "word": "Garage",
+    "articles": [
+      "die"
+    ],
+    "plural": "Garagen",
+    "pluralForms": [
+      "Garagen"
+    ],
+    "singularOnly": false,
+    "translation": "garaje; cochera",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Die Garage ist neben dem Haus.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde. Se pronuncia «garashe».",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/garage.svg",
+    "emoji": "🚗",
+    "aliases": [],
+    "illustration": "garage",
+    "source": "https://de.wiktionary.org/wiki/Garage",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "stock",
+    "word": "Stock",
+    "articles": [
+      "der"
+    ],
+    "plural": "—",
+    "pluralForms": [],
+    "singularOnly": true,
+    "translation": "piso, planta (nivel de un edificio)",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Wir wohnen im ersten Stock.",
+    "rule": "Sin regla: hay que memorizarla. Repite «der Stock»: im ersten Stock = en el primer piso encima de la planta baja. Con número no cambia: drei Stock hoch. Para «los pisos» usa die Stockwerke.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/stock.svg",
+    "emoji": "🏢",
+    "aliases": [],
+    "illustration": "floor",
+    "source": "https://www.duden.de/rechtschreibung/Stock_Etage",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    },
+    "imageContext": "un nivel de un edificio, señalado"
+  },
+  {
+    "id": "stockwerk",
+    "word": "Stockwerk",
+    "articles": [
+      "das"
+    ],
+    "plural": "Stockwerke",
+    "pluralForms": [
+      "Stockwerke"
+    ],
+    "singularOnly": false,
+    "translation": "piso, planta (nivel de un edificio)",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Das Haus hat zwei Stockwerke.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Werk (das). Stock + Werk = nivel. Se cuenta: ein Stockwerk, zwei Stockwerke.",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/stockwerk.svg",
+    "emoji": "🏢",
+    "aliases": [],
+    "illustration": "storeys",
+    "source": "https://de.wiktionary.org/wiki/Stockwerk",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    },
+    "imageContext": "edificio con varios niveles"
+  },
+  {
+    "id": "adresse",
+    "word": "Adresse",
+    "articles": [
+      "die"
+    ],
+    "plural": "Adressen",
+    "pluralForms": [
+      "Adressen"
+    ],
+    "singularOnly": false,
+    "translation": "dirección (de una casa)",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Wie ist Ihre Adresse?",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde. Ojo: dos d y dos s.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/adresse.svg",
+    "emoji": "📍",
+    "aliases": [],
+    "illustration": "address",
+    "source": "https://de.wiktionary.org/wiki/Adresse",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    },
+    "imageContext": "sobre con la dirección"
+  },
+  {
+    "id": "strasse",
+    "word": "Straße",
+    "articles": [
+      "die"
+    ],
+    "plural": "Straßen",
+    "pluralForms": [
+      "Straßen"
+    ],
+    "singularOnly": false,
+    "translation": "calle",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Die Straße ist ruhig.",
+    "rule": "Sin regla: hay que memorizarla. Repite «die Straße». Se escribe con ß; en direcciones se abrevia Str.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/strasse.svg",
+    "emoji": "🛣️",
+    "aliases": [],
+    "illustration": "street",
+    "source": "https://de.wiktionary.org/wiki/Straße",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "hausnummer",
+    "word": "Hausnummer",
+    "articles": [
+      "die"
+    ],
+    "plural": "Hausnummern",
+    "pluralForms": [
+      "Hausnummern"
+    ],
+    "singularOnly": false,
+    "translation": "número de casa (portal)",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Die Hausnummer ist 17.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Nummer (die).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/hausnummer.svg",
+    "emoji": "🔢",
+    "aliases": [],
+    "illustration": "house number",
+    "source": "https://de.wiktionary.org/wiki/Hausnummer",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    },
+    "imageContext": "placa con el número de la casa"
+  },
+  {
+    "id": "postleitzahl",
+    "word": "Postleitzahl",
+    "articles": [
+      "die"
+    ],
+    "plural": "Postleitzahlen",
+    "pluralForms": [
+      "Postleitzahlen"
+    ],
+    "singularOnly": false,
+    "translation": "código postal",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Die Postleitzahl ist 30159.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Zahl (die). Se abrevia PLZ.",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/postleitzahl.svg",
+    "emoji": "📮",
+    "aliases": [],
+    "illustration": "postal code",
+    "source": "https://de.wiktionary.org/wiki/Postleitzahl",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    },
+    "imageContext": "sobre con casillas para el código postal"
+  },
+  {
+    "id": "telefonnummer",
+    "word": "Telefonnummer",
+    "articles": [
+      "die"
+    ],
+    "plural": "Telefonnummern",
+    "pluralForms": [
+      "Telefonnummern"
+    ],
+    "singularOnly": false,
+    "translation": "número de teléfono",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Wie ist Ihre Telefonnummer?",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Nummer (die).",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/telefonnummer.svg",
+    "emoji": "☎️",
+    "aliases": [],
+    "illustration": "phone number",
+    "source": "https://de.wiktionary.org/wiki/Telefonnummer",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "vorwahl",
+    "word": "Vorwahl",
+    "articles": [
+      "die"
+    ],
+    "plural": "Vorwahlen",
+    "pluralForms": [
+      "Vorwahlen"
+    ],
+    "singularOnly": false,
+    "translation": "prefijo telefónico",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Die Vorwahl von Hannover ist 0511.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Wahl (die). vor = antes: el número que marcas antes.",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/vorwahl.svg",
+    "emoji": "📞",
+    "aliases": [],
+    "illustration": "dialling code",
+    "source": "https://de.wiktionary.org/wiki/Vorwahl",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    },
+    "imageContext": "teléfono y el signo + del prefijo"
+  },
+  {
+    "id": "miete",
+    "word": "Miete",
+    "articles": [
+      "die"
+    ],
+    "plural": "Mieten",
+    "pluralForms": [
+      "Mieten"
+    ],
+    "singularOnly": false,
+    "translation": "alquiler (lo que pagas cada mes)",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Die Miete ist 650 Euro.",
+    "rule": "La terminación -e suele indicar die, pero tiene excepciones: der Käse y der Kunde.",
+    "ruleId": "e",
+    "exception": false,
+    "image": "images/miete.svg",
+    "emoji": "💶",
+    "aliases": [],
+    "illustration": "rent",
+    "source": "https://de.wiktionary.org/wiki/Miete",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    },
+    "imageContext": "casa y moneda: el pago mensual"
+  },
+  {
+    "id": "nebenkosten",
+    "word": "Nebenkosten",
+    "articles": [
+      "die"
+    ],
+    "plural": "Nebenkosten",
+    "pluralForms": [
+      "Nebenkosten"
+    ],
+    "singularOnly": false,
+    "pluralOnly": true,
+    "translation": "gastos adicionales (agua, calefacción, basura)",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Die Nebenkosten sind 150 Euro.",
+    "rule": "Solo existe en plural (como «los gastos»), por eso siempre lleva die: die Nebenkosten. Se abrevia NK.",
+    "ruleId": "memoria",
+    "exception": false,
+    "image": "images/nebenkosten.svg",
+    "emoji": "🧾",
+    "aliases": [],
+    "illustration": "utilities",
+    "source": "https://de.wiktionary.org/wiki/Nebenkosten",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    },
+    "imageContext": "agua, calefacción y basura"
+  },
+  {
+    "id": "wohnzimmer",
+    "word": "Wohnzimmer",
+    "articles": [
+      "das"
+    ],
+    "plural": "Wohnzimmer",
+    "pluralForms": [
+      "Wohnzimmer"
+    ],
+    "singularOnly": false,
+    "translation": "sala; salón",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Das Wohnzimmer ist hell.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Zimmer (das). Las palabras en -er no cambian en plural: die Wohnzimmer.",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/wohnzimmer.svg",
+    "emoji": "🛋️",
+    "aliases": [],
+    "illustration": "living room",
+    "source": "https://de.wiktionary.org/wiki/Wohnzimmer",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "schlafzimmer",
+    "word": "Schlafzimmer",
+    "articles": [
+      "das"
+    ],
+    "plural": "Schlafzimmer",
+    "pluralForms": [
+      "Schlafzimmer"
+    ],
+    "singularOnly": false,
+    "translation": "dormitorio",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Das Schlafzimmer ist ruhig.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Zimmer (das). schlafen = dormir.",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/schlafzimmer.svg",
+    "emoji": "🛏️",
+    "aliases": [],
+    "illustration": "bedroom",
+    "source": "https://de.wiktionary.org/wiki/Schlafzimmer",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "kinderzimmer",
+    "word": "Kinderzimmer",
+    "articles": [
+      "das"
+    ],
+    "plural": "Kinderzimmer",
+    "pluralForms": [
+      "Kinderzimmer"
+    ],
+    "singularOnly": false,
+    "translation": "cuarto de los niños",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Das Kinderzimmer ist klein.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Zimmer (das). Kinder = niños.",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/kinderzimmer.svg",
+    "emoji": "🧸",
+    "aliases": [],
+    "illustration": "children's room",
+    "source": "https://de.wiktionary.org/wiki/Kinderzimmer",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  },
+  {
+    "id": "arbeitszimmer",
+    "word": "Arbeitszimmer",
+    "articles": [
+      "das"
+    ],
+    "plural": "Arbeitszimmer",
+    "pluralForms": [
+      "Arbeitszimmer"
+    ],
+    "singularOnly": false,
+    "translation": "estudio; despacho en casa",
+    "category": "vivienda",
+    "lesson": "7",
+    "photoId": null,
+    "example": "Das Arbeitszimmer hat einen Schreibtisch.",
+    "rule": "Las palabras compuestas toman el artículo de la última palabra: Zimmer (das). Arbeit = trabajo; la -s- une las dos partes.",
+    "ruleId": "compuesta",
+    "exception": false,
+    "image": "images/arbeitszimmer.svg",
+    "emoji": "💻",
+    "aliases": [],
+    "illustration": "study",
+    "source": "https://de.wiktionary.org/wiki/Arbeitszimmer",
+    "verification": {
+      "grammar": "source-matched",
+      "translation": "editorial",
+      "curriculum": "custom"
+    }
+  }
+]

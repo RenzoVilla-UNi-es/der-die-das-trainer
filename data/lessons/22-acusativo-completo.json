@@ -1,0 +1,423 @@
+{
+  "id": "22-acusativo-completo",
+  "title": "Acusativo completo: den, einen, keinen",
+  "stage": "p3f",
+  "notes": "El acusativo es el objeto: lo que compras, buscas, necesitas o tienes. Se pregunta con Wen? o Was? El sujeto (Nominativ) se pregunta con Wer? o Was?\n\nSolo cambia el masculino:\n• der → den · ein → einen · kein → keinen\n• das, die y el plural no cambian: das Sofa, eine Lampe, keine Stühle.\n• Plural sin artículo: Ich kaufe Blumen. Negado: keine Blumen.\n\nCon sein (ist, sind) y con heißen NO hay acusativo: Das ist ein Stuhl. / Ich kaufe einen Stuhl.\n\nEl orden puede cambiar, pero el artículo manda: Den Tisch kauft die Familie = la familia compra la mesa.\n\nTrampa frecuente: «einen Handy» está mal. Handy es das → ein Handy.",
+  "cards": [
+    {
+      "id": "22-acusativo-001",
+      "type": "choice",
+      "prompt": "Ich kaufe ___ Stuhl. (una silla)",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Stuhl es der (masculino) y es el objeto de kaufen: ein → einen. Solo el masculino cambia en acusativo.",
+      "speech": "Ich kaufe einen Stuhl.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-002",
+      "type": "choice",
+      "prompt": "Wir brauchen ___ Lampe.",
+      "answers": [
+        "eine"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Lampe es die: en acusativo no cambia. Queda eine Lampe.",
+      "speech": "Wir brauchen eine Lampe.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-003",
+      "type": "choice",
+      "prompt": "Hast du ___ Handy?",
+      "answers": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "explanation": "Handy es das (neutro) y el neutro no cambia: ein Handy. «einen Handy» es un error muy frecuente: einen solo va con palabras der.",
+      "speech": "Hast du ein Handy?",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-004",
+      "type": "choice",
+      "prompt": "Er sucht ___ Schlüssel. (la llave)",
+      "answers": [
+        "den"
+      ],
+      "options": [
+        "der",
+        "den",
+        "das",
+        "die"
+      ],
+      "explanation": "Schlüssel es der y es lo que busca: der → den.",
+      "speech": "Er sucht den Schlüssel.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-005",
+      "type": "choice",
+      "prompt": "Wir kaufen ___ Sofa.",
+      "answers": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "explanation": "Sofa es das: en acusativo sigue siendo ein Sofa.",
+      "speech": "Wir kaufen ein Sofa.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-006",
+      "type": "choice",
+      "prompt": "Ich brauche ___ Kuli.",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Kuli (bolígrafo) es der: ein → einen.",
+      "speech": "Ich brauche einen Kuli.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-007",
+      "type": "choice",
+      "prompt": "Ich finde ___ Uhr nicht. (el reloj)",
+      "answers": [
+        "die"
+      ],
+      "options": [
+        "der",
+        "den",
+        "die",
+        "das"
+      ],
+      "explanation": "Uhr es die. El femenino no cambia en acusativo: die Uhr. Ojo: en español es «el reloj», en alemán es femenino.",
+      "speech": "Ich finde die Uhr nicht.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-008",
+      "type": "choice",
+      "prompt": "Er kauft ___ Fernseher. (el televisor)",
+      "answers": [
+        "den"
+      ],
+      "options": [
+        "der",
+        "den",
+        "das",
+        "dem"
+      ],
+      "explanation": "Fernseher es der → den Fernseher.",
+      "speech": "Er kauft den Fernseher.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-009",
+      "type": "choice",
+      "prompt": "Wir haben ___ Balkon.",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Balkon es der y haben lleva acusativo: einen Balkon.",
+      "speech": "Wir haben einen Balkon.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-010",
+      "type": "choice",
+      "prompt": "Habt ihr ___ Garten?",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Garten es der: einen Garten. También en preguntas el objeto va en acusativo.",
+      "speech": "Habt ihr einen Garten?",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-011",
+      "type": "choice",
+      "prompt": "«Compro unas flores.» ¿Cuál es correcta?",
+      "answers": [
+        "Ich kaufe Blumen."
+      ],
+      "options": [
+        "Ich kaufe Blumen.",
+        "Ich kaufe eine Blumen.",
+        "Ich kaufe einen Blumen.",
+        "Ich kaufe ein Blumen."
+      ],
+      "explanation": "En plural no existe ein/eine: Ich kaufe Blumen. Lo que sí existe es el negativo: keine Blumen.",
+      "speech": "Ich kaufe Blumen.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "22-acusativo-012",
+      "type": "choice",
+      "prompt": "«Es una silla.» ¿Cuál es correcta?",
+      "answers": [
+        "Das ist ein Stuhl."
+      ],
+      "options": [
+        "Das ist ein Stuhl.",
+        "Das ist einen Stuhl.",
+        "Das ist eine Stuhl.",
+        "Das sind ein Stuhl."
+      ],
+      "explanation": "Con sein (ist/sind) no hay acusativo: queda ein Stuhl. Compara: Ich kaufe einen Stuhl.",
+      "speech": "Das ist ein Stuhl.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-013",
+      "type": "choice",
+      "prompt": "Das ist ___ Schrank. Ich brauche ___ Schrank.",
+      "answers": [
+        "ein / einen"
+      ],
+      "options": [
+        "ein / einen",
+        "einen / einen",
+        "ein / ein",
+        "einen / ein"
+      ],
+      "explanation": "Primera frase con ist: sin cambio, ein Schrank. Segunda con brauchen: objeto, einen Schrank.",
+      "speech": "Das ist ein Schrank. Ich brauche einen Schrank.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-014",
+      "type": "choice",
+      "prompt": "¿Con qué verbo NO cambia der → den?",
+      "answers": [
+        "sein"
+      ],
+      "options": [
+        "sein",
+        "kaufen",
+        "brauchen",
+        "suchen"
+      ],
+      "explanation": "sein (ist, sind) y heißen no llevan objeto: Der Tisch ist neu. Con kaufen, brauchen, suchen, haben o finden sí: den Tisch.",
+      "speech": "Der Tisch ist neu. Ich kaufe den Tisch.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "22-acusativo-015",
+      "type": "choice",
+      "prompt": "«Der Mann sucht den Schlüssel.» ¿Quién busca?",
+      "answers": [
+        "der Mann"
+      ],
+      "options": [
+        "der Mann",
+        "den Schlüssel",
+        "los dos"
+      ],
+      "explanation": "Wer sucht? → der Mann (Nominativ, sujeto). Was sucht er? → den Schlüssel (Akkusativ, objeto).",
+      "speech": "Der Mann sucht den Schlüssel.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-016",
+      "type": "choice",
+      "prompt": "«Den Tisch kauft die Familie.» ¿Quién compra?",
+      "answers": [
+        "die Familie"
+      ],
+      "options": [
+        "die Familie",
+        "den Tisch",
+        "no se sabe"
+      ],
+      "explanation": "El orden cambió, pero den marca el objeto (acusativo). Por eso quien compra es die Familie. Wer kauft? Die Familie. Was kauft sie? Den Tisch.",
+      "speech": "Den Tisch kauft die Familie.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-017",
+      "type": "choice",
+      "prompt": "«Die Frau braucht einen Laptop.» ¿Qué está en acusativo?",
+      "answers": [
+        "einen Laptop"
+      ],
+      "options": [
+        "einen Laptop",
+        "die Frau",
+        "braucht"
+      ],
+      "explanation": "Was braucht die Frau? → einen Laptop: es el objeto. Wer braucht? → die Frau: el sujeto.",
+      "speech": "Die Frau braucht einen Laptop.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-018",
+      "type": "choice",
+      "prompt": "«Den Teppich findet Anna schön.» ¿Quién opina?",
+      "answers": [
+        "Anna"
+      ],
+      "options": [
+        "Anna",
+        "den Teppich",
+        "los dos"
+      ],
+      "explanation": "den Teppich es el objeto (acusativo). Quien encuentra bonita la alfombra es Anna.",
+      "speech": "Den Teppich findet Anna schön.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-019",
+      "type": "text",
+      "prompt": "Der Schrank ist groß. – Ja, aber wir brauchen ___ Schrank.",
+      "answers": [
+        "keinen"
+      ],
+      "options": [],
+      "explanation": "Schrank es der. Con ist decimos der Schrank; con brauchen es objeto: keinen Schrank.",
+      "speech": "Ja, aber wir brauchen keinen Schrank.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-020",
+      "type": "text",
+      "prompt": "Die Lampe ist elegant. – Ja, aber wir brauchen ___ Lampe.",
+      "answers": [
+        "keine"
+      ],
+      "options": [],
+      "explanation": "Lampe es die: el femenino no cambia. kein → keine Lampe.",
+      "speech": "Ja, aber wir brauchen keine Lampe.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-021",
+      "type": "text",
+      "prompt": "Das Sofa ist gemütlich. – Ja, aber wir brauchen ___ Sofa.",
+      "answers": [
+        "kein"
+      ],
+      "options": [],
+      "explanation": "Sofa es das: el neutro no cambia. kein Sofa.",
+      "speech": "Ja, aber wir brauchen kein Sofa.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-022",
+      "type": "text",
+      "prompt": "Die Stühle sind billig. – Ja, aber wir brauchen ___ Stühle.",
+      "answers": [
+        "keine"
+      ],
+      "options": [],
+      "explanation": "En plural siempre keine, sea der, das o die en singular: keine Stühle.",
+      "speech": "Ja, aber wir brauchen keine Stühle.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-023",
+      "type": "text",
+      "prompt": "Der Teppich ist schön. – Ja, aber ich brauche ___ Teppich.",
+      "answers": [
+        "keinen"
+      ],
+      "options": [],
+      "explanation": "Teppich es der → keinen Teppich.",
+      "speech": "Ja, aber ich brauche keinen Teppich.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-024",
+      "type": "text",
+      "prompt": "Das Regal ist praktisch. – Ja, aber ich brauche ___ Regal.",
+      "answers": [
+        "kein"
+      ],
+      "options": [],
+      "explanation": "Regal es das → kein Regal.",
+      "speech": "Ja, aber ich brauche kein Regal.",
+      "errorType": "frase"
+    },
+    {
+      "id": "22-acusativo-025",
+      "type": "text",
+      "prompt": "Corrige la frase: «Ich habe einen Handy.»",
+      "answers": [
+        "Ich habe ein Handy."
+      ],
+      "options": [],
+      "explanation": "Handy es das: ein Handy. einen solo va con palabras der (einen Laptop, einen Stift).",
+      "speech": "Ich habe ein Handy.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "22-acusativo-026",
+      "type": "text",
+      "prompt": "Corrige la frase: «Wir brauchen kein Schrank.»",
+      "answers": [
+        "Wir brauchen keinen Schrank."
+      ],
+      "options": [],
+      "explanation": "Schrank es der y es el objeto de brauchen: keinen Schrank.",
+      "speech": "Wir brauchen keinen Schrank.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "22-acusativo-027",
+      "type": "text",
+      "prompt": "Corrige la frase: «Ich kaufe eine Bild.»",
+      "answers": [
+        "Ich kaufe ein Bild."
+      ],
+      "options": [],
+      "explanation": "Bild es das: ein Bild. eine solo va con palabras die.",
+      "speech": "Ich kaufe ein Bild.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "22-acusativo-028",
+      "type": "text",
+      "prompt": "Escribe en alemán: «Necesito una cocina (Herd).»",
+      "answers": [
+        "Ich brauche einen Herd."
+      ],
+      "options": [],
+      "explanation": "Herd (la cocina para cocinar) es der → einen Herd. die Küche es la habitación.",
+      "speech": "Ich brauche einen Herd.",
+      "errorType": "frase"
+    }
+  ]
+}

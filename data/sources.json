@@ -1306,5 +1306,227 @@
     "grammarMatched": true,
     "spanishExcerpt": "Spanisch : porte → es m",
     "status": "consulted"
+  },
+  {
+    "word": "Schreibtisch",
+    "url": "https://de.wiktionary.org/wiki/Schreibtisch",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ der Schreibtisch die Schreibtische"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : escritorio → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Reihenhaus",
+    "url": "https://de.wiktionary.org/wiki/Reihenhaus",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ das Reihenhaus die Reihenhäuser"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : chalé adosado → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Hochhaus",
+    "url": "https://de.wiktionary.org/wiki/Hochhaus",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ das Hochhaus die Hochhäuser"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : rascacielos → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Einfamilienhaus",
+    "url": "https://de.wiktionary.org/wiki/Einfamilienhaus",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ das Einfamilienhaus die Einfamilienhäuser"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "",
+    "status": "consulted"
+  },
+  {
+    "word": "Terrasse",
+    "url": "https://de.wiktionary.org/wiki/Terrasse",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ die Terrasse die Terrassen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : terraza → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Garage",
+    "url": "https://de.wiktionary.org/wiki/Garage",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ die Garage die Garagen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : garaje → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Stock",
+    "url": "https://www.duden.de/rechtschreibung/Stock_Etage",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "der Stock (Etage); Plural mit Zahlwort: Stock ‹drei Stock hoch›"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "(Duden) Stockwerk, Etage über dem Erdgeschoss",
+    "status": "consulted"
+  },
+  {
+    "word": "Stockwerk",
+    "url": "https://de.wiktionary.org/wiki/Stockwerk",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ das Stockwerk die Stockwerke"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : piso → es m , planta → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Adresse",
+    "url": "https://de.wiktionary.org/wiki/Adresse",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ die Adresse die Adressen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : dirección → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Straße",
+    "url": "https://de.wiktionary.org/wiki/Straße",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ die Straße die Straßen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : calle → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Hausnummer",
+    "url": "https://de.wiktionary.org/wiki/Hausnummer",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ die Hausnummer die Hausnummern"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : número de la casa → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Postleitzahl",
+    "url": "https://de.wiktionary.org/wiki/Postleitzahl",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ die Postleitzahl die Postleitzahlen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : código postal → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Telefonnummer",
+    "url": "https://de.wiktionary.org/wiki/Telefonnummer",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ die Telefonnummer die Telefonnummern"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : número de teléfono → es , número telefónico → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Vorwahl",
+    "url": "https://de.wiktionary.org/wiki/Vorwahl",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ die Vorwahl die Vorwahlen"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : prefijo → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Miete",
+    "url": "https://de.wiktionary.org/wiki/Miete",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ die Miete die Mieten",
+      "Nominativ die Miete die Mieten",
+      "Nominativ die Miete die Mieten"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : alquiler → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Nebenkosten",
+    "url": "https://de.wiktionary.org/wiki/Nebenkosten",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ — die Nebenkosten"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : costos adicionales → es m pl",
+    "status": "consulted"
+  },
+  {
+    "word": "Wohnzimmer",
+    "url": "https://de.wiktionary.org/wiki/Wohnzimmer",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ das Wohnzimmer die Wohnzimmer"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cuarto de estar → es , salón → es , Am. living → es",
+    "status": "consulted"
+  },
+  {
+    "word": "Schlafzimmer",
+    "url": "https://de.wiktionary.org/wiki/Schlafzimmer",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ das Schlafzimmer die Schlafzimmer"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : dormitorio → es m",
+    "status": "consulted"
+  },
+  {
+    "word": "Kinderzimmer",
+    "url": "https://de.wiktionary.org/wiki/Kinderzimmer",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ das Kinderzimmer die Kinderzimmer"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : cuarto de los niños → es , núrsery → es f , nunsery → es f",
+    "status": "consulted"
+  },
+  {
+    "word": "Arbeitszimmer",
+    "url": "https://de.wiktionary.org/wiki/Arbeitszimmer",
+    "consulted": "2026-12-11",
+    "nominative": [
+      "Nominativ das Arbeitszimmer die Arbeitszimmer"
+    ],
+    "grammarMatched": true,
+    "spanishExcerpt": "Spanisch : despacho → es m , gabinete de trabajo → es m , cuarto de trabajo → es m",
+    "status": "consulted"
   }
 ]

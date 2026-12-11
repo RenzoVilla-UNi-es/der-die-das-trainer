@@ -1,0 +1,423 @@
+{
+  "id": "27-adjetivos-opinion",
+  "title": "Adjetivos y opiniones",
+  "stage": "p4",
+  "notes": "Contrarios útiles:\ngroß – klein · hell – dunkel · laut – ruhig · kalt – warm · teuer – billig / günstig · schön – hässlich · alt – neu / modern · gemütlich – ungemütlich · bequem – unbequem · interessant – langweilig\nRegla: un- delante = lo contrario (bequem → unbequem).\n\nDar tu opinión con finden:\nIch finde den Sessel kitschig. · Ich finde das Sofa schön. · Ich finde die Lampe furchtbar. · Ich finde die Regale nicht schlecht.\n• finden lleva acusativo: der Sessel → den Sessel.\n• El adjetivo va al final.\n• No se usa ist.\nCompara: Der Sessel ist kitschig.\n\nEscala:\n☺ super, toll, sehr schön\n~ okay, nicht schlecht, ganz schön\n☹ langweilig, nicht schön, hässlich, furchtbar\n\nLos adjetivos se escriben con minúscula: hell, ruhig, groß.",
+  "cards": [
+    {
+      "id": "27-adjetivos-001",
+      "type": "choice",
+      "prompt": "¿Cuál es el contrario de «hell»?",
+      "answers": [
+        "dunkel"
+      ],
+      "options": [
+        "dunkel",
+        "laut",
+        "klein",
+        "kalt"
+      ],
+      "explanation": "hell = luminoso; dunkel = oscuro.",
+      "speech": "Die Wohnung ist nicht hell, sie ist dunkel.",
+      "errorType": "frase",
+      "label": "Contrario: hell"
+    },
+    {
+      "id": "27-adjetivos-002",
+      "type": "choice",
+      "prompt": "¿Cuál es el contrario de «laut»?",
+      "answers": [
+        "ruhig"
+      ],
+      "options": [
+        "ruhig",
+        "hell",
+        "klein",
+        "langweilig"
+      ],
+      "explanation": "laut = ruidoso; ruhig = tranquilo.",
+      "speech": "Die Wohnung ist nicht laut, sie ist ruhig.",
+      "errorType": "frase",
+      "label": "Contrario: laut"
+    },
+    {
+      "id": "27-adjetivos-003",
+      "type": "choice",
+      "prompt": "¿Cuál es el contrario de «teuer»?",
+      "answers": [
+        "billig"
+      ],
+      "options": [
+        "billig",
+        "klein",
+        "alt",
+        "hässlich"
+      ],
+      "explanation": "teuer = caro; billig o günstig = barato.",
+      "speech": "Die Wohnung ist nicht teuer, sie ist billig.",
+      "errorType": "frase",
+      "label": "Contrario: teuer"
+    },
+    {
+      "id": "27-adjetivos-004",
+      "type": "choice",
+      "prompt": "¿Cuál es el contrario de «schön»?",
+      "answers": [
+        "hässlich"
+      ],
+      "options": [
+        "hässlich",
+        "schlecht",
+        "langweilig",
+        "alt"
+      ],
+      "explanation": "schön = bonito; hässlich = feo.",
+      "speech": "Die Wohnung ist nicht schön, sie ist hässlich.",
+      "errorType": "frase",
+      "label": "Contrario: schön"
+    },
+    {
+      "id": "27-adjetivos-005",
+      "type": "choice",
+      "prompt": "¿Cuál es el contrario de «alt»?",
+      "answers": [
+        "neu"
+      ],
+      "options": [
+        "neu",
+        "jung",
+        "klein",
+        "kalt"
+      ],
+      "explanation": "Para cosas: alt ↔ neu (o modern). jung es para personas.",
+      "speech": "Die Wohnung ist nicht alt, sie ist neu.",
+      "errorType": "frase",
+      "label": "Contrario: alt"
+    },
+    {
+      "id": "27-adjetivos-006",
+      "type": "choice",
+      "prompt": "¿Cuál es el contrario de «interessant»?",
+      "answers": [
+        "langweilig"
+      ],
+      "options": [
+        "langweilig",
+        "lustig",
+        "furchtbar",
+        "ruhig"
+      ],
+      "explanation": "interessant ↔ langweilig (aburrido).",
+      "speech": "Die Wohnung ist nicht interessant, sie ist langweilig.",
+      "errorType": "frase",
+      "label": "Contrario: interessant"
+    },
+    {
+      "id": "27-adjetivos-007",
+      "type": "choice",
+      "prompt": "¿Cuál es el contrario de «kalt»?",
+      "answers": [
+        "warm"
+      ],
+      "options": [
+        "warm",
+        "kühl",
+        "hell",
+        "dunkel"
+      ],
+      "explanation": "kalt = frío; warm = cálido. kühl = fresco: casi lo mismo que kalt, no lo contrario.",
+      "speech": "Die Wohnung ist nicht kalt, sie ist warm.",
+      "errorType": "frase",
+      "label": "Contrario: kalt"
+    },
+    {
+      "id": "27-adjetivos-008",
+      "type": "text",
+      "prompt": "Escribe el contrario de «bequem».",
+      "answers": [
+        "unbequem"
+      ],
+      "options": [],
+      "explanation": "un- delante da el contrario: bequem (cómodo) → unbequem (incómodo). En minúscula: es un adjetivo.",
+      "speech": "Der Stuhl ist unbequem.",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "27-adjetivos-009",
+      "type": "text",
+      "prompt": "Escribe el contrario de «gemütlich».",
+      "answers": [
+        "ungemütlich"
+      ],
+      "options": [],
+      "explanation": "gemütlich (acogedor) → ungemütlich (poco acogedor).",
+      "speech": "Das Zimmer ist ungemütlich.",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "27-adjetivos-010",
+      "type": "text",
+      "prompt": "Escribe el contrario de «groß».",
+      "answers": [
+        "klein"
+      ],
+      "options": [],
+      "explanation": "groß ↔ klein. Adjetivo: minúscula.",
+      "speech": "Die Küche ist klein.",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "27-adjetivos-011",
+      "type": "text",
+      "prompt": "Escribe el contrario de «teuer» (otra palabra que no sea billig).",
+      "answers": [
+        "günstig",
+        "guenstig"
+      ],
+      "options": [],
+      "explanation": "günstig = barato, a buen precio. Suena más amable que billig.",
+      "speech": "Die Wohnung ist günstig.",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "27-adjetivos-012",
+      "type": "choice",
+      "prompt": "Ich finde ___ Sessel kitschig.",
+      "answers": [
+        "den"
+      ],
+      "options": [
+        "den",
+        "der",
+        "das",
+        "die"
+      ],
+      "explanation": "finden lleva acusativo: der Sessel → den Sessel.",
+      "speech": "Ich finde den Sessel kitschig.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "27-adjetivos-013",
+      "type": "choice",
+      "prompt": "Ich finde ___ Sofa schön.",
+      "answers": [
+        "das"
+      ],
+      "options": [
+        "das",
+        "den",
+        "der",
+        "die"
+      ],
+      "explanation": "Sofa es das: no cambia en acusativo.",
+      "speech": "Ich finde das Sofa schön.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "27-adjetivos-014",
+      "type": "choice",
+      "prompt": "Ich finde ___ Lampe furchtbar.",
+      "answers": [
+        "die"
+      ],
+      "options": [
+        "die",
+        "den",
+        "der",
+        "das"
+      ],
+      "explanation": "Lampe es die: no cambia en acusativo.",
+      "speech": "Ich finde die Lampe furchtbar.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "27-adjetivos-015",
+      "type": "choice",
+      "prompt": "Ich finde ___ Regale nicht schlecht.",
+      "answers": [
+        "die"
+      ],
+      "options": [
+        "die",
+        "den",
+        "der",
+        "das"
+      ],
+      "explanation": "Regale es plural: siempre die.",
+      "speech": "Ich finde die Regale nicht schlecht.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "27-adjetivos-016",
+      "type": "choice",
+      "prompt": "¿Cuál está bien?",
+      "answers": [
+        "Ich finde den Sessel kitschig."
+      ],
+      "options": [
+        "Ich finde den Sessel kitschig.",
+        "Ich finde der Sessel ist kitschig.",
+        "Ich finde den Sessel ist kitschig.",
+        "Ich finde kitschig den Sessel."
+      ],
+      "explanation": "Con finden: acusativo (den), adjetivo al final y sin ist.",
+      "speech": "Ich finde den Sessel kitschig.",
+      "errorType": "frase"
+    },
+    {
+      "id": "27-adjetivos-017",
+      "type": "choice",
+      "prompt": "«Der Sessel ___ kitschig.»",
+      "answers": [
+        "ist"
+      ],
+      "options": [
+        "ist",
+        "finde",
+        "findet",
+        "sind"
+      ],
+      "explanation": "Sin finden se usa sein: Der Sessel ist kitschig. Aquí der no cambia.",
+      "speech": "Der Sessel ist kitschig.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "27-adjetivos-018",
+      "type": "text",
+      "prompt": "Corrige la frase: «Ich finde der Tisch ist schön.»",
+      "answers": [
+        "Ich finde den Tisch schön.",
+        "Ich finde, der Tisch ist schön."
+      ],
+      "options": [],
+      "explanation": "Con finden: den Tisch + adjetivo al final, sin ist. También es correcto con coma: Ich finde, der Tisch ist schön (dos frases).",
+      "speech": "Ich finde den Tisch schön.",
+      "errorType": "frase"
+    },
+    {
+      "id": "27-adjetivos-019",
+      "type": "order",
+      "prompt": "Ordena la opinión.",
+      "answers": [
+        "Ich finde die Lampe furchtbar."
+      ],
+      "options": [],
+      "explanation": "Ich finde + objeto (die Lampe) + adjetivo al final.",
+      "speech": "Ich finde die Lampe furchtbar.",
+      "errorType": "frase",
+      "tokens": [
+        "Ich",
+        "finde",
+        "die",
+        "Lampe",
+        "furchtbar."
+      ]
+    },
+    {
+      "id": "27-adjetivos-020",
+      "type": "order",
+      "prompt": "Ordena la pregunta.",
+      "answers": [
+        "Wie findest du das Sofa?"
+      ],
+      "options": [],
+      "explanation": "Wie + verbo (findest) + du + objeto. Así se pide una opinión.",
+      "speech": "Wie findest du das Sofa?",
+      "errorType": "frase",
+      "tokens": [
+        "Wie",
+        "findest",
+        "du",
+        "das",
+        "Sofa?"
+      ]
+    },
+    {
+      "id": "27-adjetivos-021",
+      "type": "choice",
+      "prompt": "¿Qué opinión es la MÁS positiva?",
+      "answers": [
+        "super"
+      ],
+      "options": [
+        "super",
+        "nicht schlecht",
+        "okay",
+        "ganz schön"
+      ],
+      "explanation": "super, toll y sehr schön son muy positivos. okay y nicht schlecht están en el medio.",
+      "speech": "Ich finde das Sofa super.",
+      "errorType": "frase",
+      "label": "Escala: más positiva"
+    },
+    {
+      "id": "27-adjetivos-022",
+      "type": "choice",
+      "prompt": "¿Qué opinión es la MÁS negativa?",
+      "answers": [
+        "furchtbar"
+      ],
+      "options": [
+        "furchtbar",
+        "nicht schlecht",
+        "okay",
+        "langweilig"
+      ],
+      "explanation": "furchtbar = horrible. langweilig es negativo, pero más suave.",
+      "speech": "Ich finde die Lampe furchtbar.",
+      "errorType": "frase",
+      "label": "Escala: más negativa"
+    },
+    {
+      "id": "27-adjetivos-023",
+      "type": "choice",
+      "prompt": "«Ich finde die Regale nicht schlecht.» Significa…",
+      "answers": [
+        "Las estanterías están bastante bien."
+      ],
+      "options": [
+        "Las estanterías están bastante bien.",
+        "Las estanterías son malas.",
+        "Las estanterías no me gustan nada.",
+        "Las estanterías son caras."
+      ],
+      "explanation": "nicht schlecht = «no está mal»: es una opinión positiva moderada.",
+      "speech": "Ich finde die Regale nicht schlecht.",
+      "errorType": "frase"
+    },
+    {
+      "id": "27-adjetivos-024",
+      "type": "choice",
+      "prompt": "«gemütlich» significa…",
+      "answers": [
+        "acogedor"
+      ],
+      "options": [
+        "acogedor",
+        "cómodo para sentarse",
+        "tranquilo",
+        "luminoso"
+      ],
+      "explanation": "gemütlich = acogedor, agradable. bequem = cómodo (silla, sofá). ruhig = tranquilo. hell = luminoso.",
+      "speech": "Das Wohnzimmer ist gemütlich.",
+      "errorType": "frase"
+    },
+    {
+      "id": "27-adjetivos-025",
+      "type": "text",
+      "prompt": "Escribe en alemán, con la mayúscula correcta: «La cocina es luminosa.»",
+      "answers": [
+        "Die Küche ist hell."
+      ],
+      "options": [],
+      "explanation": "Küche es sustantivo → mayúscula. hell es adjetivo → minúscula.",
+      "speech": "Die Küche ist hell.",
+      "errorType": "frase",
+      "caseSensitive": true
+    }
+  ]
+}

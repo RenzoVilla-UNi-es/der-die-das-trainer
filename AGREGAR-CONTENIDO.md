@@ -49,9 +49,9 @@ Stages válidos iniciales: p1, p2, p3a, p3b, p3c, p3d, p3e, p3f y p4. Una lecci�
 }
 ```
 
-Artículos: der, das o die. Laptop usa `["der", "das"]`. Las variantes de plural van por separado en pluralForms; plural debe ser una de ellas. La app inventa opciones falsas de plural con los patrones alemanes (−e, −er, −(e)n, −s, Umlaut). Si una de esas formas es válida en otro sentido o es otra palabra incómoda, añádela a `notPluralDistractors` (p. ej. Bank → ["Bänke"]). Para una acepción sin plural habitual: singularOnly true, plural "—", pluralForms [], y explicar el alcance en rule y VERIFICAR.md. Eso no significa que ningún uso de la palabra tenga plural.
+Artículos: der, das o die. Laptop usa `["der", "das"]`. Las variantes de plural van por separado en pluralForms; plural debe ser una de ellas. La app inventa opciones falsas de plural con los patrones alemanes (−e, −er, −(e)n, −s, Umlaut). Si una de esas formas es válida en otro sentido o es otra palabra incómoda, añádela a `notPluralDistractors` (p. ej. Bank → ["Bänke"]). Para una palabra que solo existe en plural (die Nebenkosten): `pluralOnly: true`, articles ["die"] y plural/pluralForms con la misma forma; no se genera tarjeta de plural. Para una acepción sin plural habitual: singularOnly true, plural "—", pluralForms [], y explicar el alcance en rule y VERIFICAR.md. Eso no significa que ningún uso de la palabra tenga plural.
 
-Categorías iniciales: casa, aula, trabajo, ciudad, comida, tiempo; las personales usan personal. Una categoría nueva necesita etiqueta en i18n.json → es.categories. Lesson es una etiqueta propia, no un capítulo oficial. Aliases solo admite sinónimos legítimos. Las respuestas de nombre ignoran mayúsculas, pero conservan Umlaut.
+Categorías iniciales: casa, aula, trabajo, ciudad, comida, tiempo, vivienda; las personales usan personal. Una categoría nueva necesita etiqueta en i18n.json → es.categories. Lesson es una etiqueta propia, no un capítulo oficial. Aliases solo admite sinónimos legítimos. Las respuestas de nombre ignoran mayúsculas, pero conservan Umlaut.
 
 El estilo actual es fotográfico: cada sustantivo distribuido usa un JPEG local de 512×512 en images/photos/ y un SVG de respaldo en images/. Nombres en minúsculas, ä→ae, ö→oe, ü→ue, ß→ss. La foto debe mostrar el objeto completo con margen, fondo despejado y tonos naturales, sin texto legible, datos personales ni marcas. Usa los prompts de scripts/photo-prompts.json como referencia de estilo y registra los nuevos. No presentes una imagen generada como foto de cámara.
 
@@ -85,10 +85,10 @@ El ejemplo muestra una tarjeta; entrega normalmente diez o más con variedad rea
 | Campo | Regla |
 | --- | --- |
 | id | Único y estable en todo el proyecto |
-| type | choice, text u order |
+| type | choice, text, order o writing (redacción con revisión automática) |
 | prompt | Enunciado completo, sin revelar respuesta |
 | answers | Lista de respuestas aceptadas; incluir variantes realmente válidas |
-| options | 3–4 opciones únicas para choice; [] para otros tipos |
+| options | 3–4 opciones únicas para choice, o exactamente ["Richtig", "Falsch"]; [] para otros tipos |
 | explanation | Siempre en español; explicar el porqué |
 | speech | Alemán correcto para leer en la corrección |
 | listen | Opcional: alemán que suena al mostrar la tarjeta y con Escuchar, sin revelar la respuesta escrita (p. ej. la letra «Q» se oye «ku») |
@@ -96,8 +96,15 @@ El ejemplo muestra una tarjeta; entrega normalmente diez o más con variedad rea
 | caseSensitive | Opcional: true para distinguir sie de Sie |
 | inputMode | Opcional: numeric para respuestas en cifras |
 | tokens | Para order: lista ordenada de palabras, con mayúsculas/puntuación |
+| visual | Opcional, se dibuja bajo el enunciado: `{"type":"color","color":"#1f5fd1"}` (círculo de color), `{"type":"text","text":"…"}` (texto o anuncio para leer; admite saltos de línea) o `{"type":"bells","rows":[{"left":"Kaya","right":null},{"left":"Novak","right":"Badora"}]}` (panel de timbres: la primera fila es la de arriba; `right:null` hace un timbre ancho) |
+| transcript | Opcional: texto que se muestra solo después de responder (por ejemplo lo que se oyó con listen) |
+| label | Opcional: nombre corto en «Mis errores» cuando el enunciado se repite («¿Qué color es?») |
+| exact | Opcional: true para que cuenten mayúsculas y signos (`Wie wohnen Sie?` ≠ `wie wohnen Sie.`) |
+| minWords, start | Para writing: mínimo de palabras y comienzo que aparece ya escrito. answers[0] es el texto modelo y debe pasar la revisión sin avisos |
 
 Text admite las entradas de answers, ignorando espacios repetidos, mayúsculas salvo caseSensitive y puntuación final. Los Umlaut no se sustituyen por vocales simples. Para order, tokens.join(" ") debe ser una respuesta aceptada; la app baraja las fichas y deja retirarlas pulsándolas.
+
+La revisión de writing (reviewWriting en js/core.js) usa listas cerradas: artículos de las palabras de vivienda, sustantivos que van con mayúscula, adjetivos y números en minúscula, Zimmer contados y punto final. Si un modelo usa palabras nuevas, añádelas a esas listas y comprueba que el modelo no da avisos.
 
 No crees distractores también correctos si solo una opción está en answers. No generalices que todos los irregulares cambian solo con du y er: eso describe ciertos cambios de vocal; sein y haben se aprenden completos. Sein es la excepción principal a wir/sie/Sie = infinitivo.
 
@@ -107,7 +114,7 @@ No crees distractores también correctos si solo una opción está en answers. N
 {"id":"sein", "translation":"ser; estar", "forms":["bin","bist","ist","sind","seid","sind"], "ruleId":"irregular"}
 ```
 
-Orden fijo: ich, du, er/sie/es, wir, ihr, sie/Sie. Comprueba las seis formas. Una tabla sola no genera ejercicios: entrega tarjetas de significado y conjugación. En p2 deben usar verb (id de tabla) y task: meaning o conjugation; la app coloca significado primero. Para un verbo nuevo añade su explicación específica en las tarjetas. Los tres tipos de interacción existentes no requieren cambiar código; un tipo nuevo sí.
+Orden fijo: ich, du, er/sie/es, wir, ihr, sie/Sie. Comprueba las seis formas. Una tabla sola no genera ejercicios: entrega tarjetas de significado y conjugación. En p2 deben usar verb (id de tabla) y task: meaning o conjugation; la app coloca significado primero. Para un verbo nuevo añade su explicación específica en las tarjetas. Los cuatro tipos de interacción existentes (choice, text, order y writing) no requieren cambiar código; un tipo nuevo sí.
 
 ## Antes de entregar
 

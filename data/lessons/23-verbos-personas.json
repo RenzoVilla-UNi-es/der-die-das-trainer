@@ -1,0 +1,426 @@
+{
+  "id": "23-verbos-personas",
+  "title": "Verbos con cada persona",
+  "stage": "p3a",
+  "notes": "El verbo cambia según la persona:\nich -e · du -st · er/sie/es -t · wir -en · ihr -t · sie/Sie -en\n\nhaben es irregular: ich habe, du hast, er hat, wir haben, ihr habt, sie haben.\nRegulares: brauchen, kaufen, suchen, wohnen, lernen.\nSi la raíz termina en -t o -d se añade -e-: du arbeitest, er arbeitet; du findest, er findet.\nsprechen cambia la vocal con du y er: du sprichst, er spricht (wir sprechen).\n\nSujetos compuestos:\n• Meine Frau und ich = wir → wir wohnen.\n• Herr und Frau Badora = sie (ellos) → sie suchen.\n• Familie Teles = sie (ella, singular: die Familie) → hat, wohnt, sucht.",
+  "cards": [
+    {
+      "id": "23-verbos-001",
+      "type": "choice",
+      "prompt": "Ich ___ eine Wohnung in Köln.",
+      "answers": [
+        "habe"
+      ],
+      "options": [
+        "habe",
+        "hast",
+        "hat",
+        "haben"
+      ],
+      "explanation": "ich → habe.",
+      "speech": "Ich habe eine Wohnung in Köln.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-002",
+      "type": "choice",
+      "prompt": "Du ___ einen Balkon.",
+      "answers": [
+        "hast"
+      ],
+      "options": [
+        "habst",
+        "hast",
+        "hat",
+        "habt"
+      ],
+      "explanation": "haben es irregular con du: du hast (no «habst»).",
+      "speech": "Du hast einen Balkon.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-003",
+      "type": "choice",
+      "prompt": "Er ___ ein Auto.",
+      "answers": [
+        "hat"
+      ],
+      "options": [
+        "habt",
+        "hat",
+        "hast",
+        "habe"
+      ],
+      "explanation": "haben es irregular con er/sie/es: er hat.",
+      "speech": "Er hat ein Auto.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-004",
+      "type": "choice",
+      "prompt": "Ihr ___ zwei Kinder.",
+      "answers": [
+        "habt"
+      ],
+      "options": [
+        "hat",
+        "habt",
+        "haben",
+        "hast"
+      ],
+      "explanation": "ihr → habt. No confundir con er hat.",
+      "speech": "Ihr habt zwei Kinder.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-005",
+      "type": "choice",
+      "prompt": "Du ___ einen Stift.",
+      "answers": [
+        "brauchst"
+      ],
+      "options": [
+        "brauchst",
+        "braucht",
+        "brauche",
+        "brauchen"
+      ],
+      "explanation": "du → -st: du brauchst.",
+      "speech": "Du brauchst einen Stift.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-006",
+      "type": "choice",
+      "prompt": "Er ___ einen Fernseher.",
+      "answers": [
+        "kauft"
+      ],
+      "options": [
+        "kaufen",
+        "kaufst",
+        "kauft",
+        "kaufe"
+      ],
+      "explanation": "er → -t: er kauft.",
+      "speech": "Er kauft einen Fernseher.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-007",
+      "type": "choice",
+      "prompt": "Ihr ___ eine Wohnung.",
+      "answers": [
+        "sucht"
+      ],
+      "options": [
+        "suchen",
+        "sucht",
+        "suchst",
+        "suche"
+      ],
+      "explanation": "ihr → -t: ihr sucht. Igual que er sucht.",
+      "speech": "Ihr sucht eine Wohnung.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-008",
+      "type": "choice",
+      "prompt": "Wir ___ Deutsch.",
+      "answers": [
+        "lernen"
+      ],
+      "options": [
+        "lerne",
+        "lernt",
+        "lernen",
+        "lernst"
+      ],
+      "explanation": "wir → -en: wir lernen. «Wir lerne» es un error frecuente: -e solo va con ich.",
+      "speech": "Wir lernen Deutsch.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-009",
+      "type": "choice",
+      "prompt": "Er ___ in Hannover.",
+      "answers": [
+        "arbeitet"
+      ],
+      "options": [
+        "arbeitet",
+        "arbeit",
+        "arbeitst",
+        "arbeiten"
+      ],
+      "explanation": "La raíz arbeit- termina en -t: se añade -e- para poder pronunciarlo: er arbeitet, du arbeitest.",
+      "speech": "Er arbeitet in Hannover.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-010",
+      "type": "choice",
+      "prompt": "Du ___ in einem Büro.",
+      "answers": [
+        "arbeitest"
+      ],
+      "options": [
+        "arbeitst",
+        "arbeitest",
+        "arbeitet",
+        "arbeiten"
+      ],
+      "explanation": "Raíz en -t → du arbeitest.",
+      "speech": "Du arbeitest in einem Büro.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-011",
+      "type": "choice",
+      "prompt": "Wie ___ du die Wohnung?",
+      "answers": [
+        "findest"
+      ],
+      "options": [
+        "findst",
+        "findest",
+        "findet",
+        "finden"
+      ],
+      "explanation": "find- termina en -d → se añade -e-: du findest, er findet.",
+      "speech": "Wie findest du die Wohnung?",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-012",
+      "type": "choice",
+      "prompt": "Du ___ gut Deutsch.",
+      "answers": [
+        "sprichst"
+      ],
+      "options": [
+        "sprechst",
+        "sprichst",
+        "spricht",
+        "sprechen"
+      ],
+      "explanation": "sprechen cambia e → i con du y er: du sprichst, er spricht.",
+      "speech": "Du sprichst gut Deutsch.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-013",
+      "type": "choice",
+      "prompt": "Er ___ Spanisch und Deutsch.",
+      "answers": [
+        "spricht"
+      ],
+      "options": [
+        "sprecht",
+        "spricht",
+        "sprichst",
+        "sprechen"
+      ],
+      "explanation": "er spricht (e → i). Con ihr no cambia: ihr sprecht.",
+      "speech": "Er spricht Spanisch und Deutsch.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-014",
+      "type": "choice",
+      "prompt": "Meine Frau und ich ___ in Hannover.",
+      "answers": [
+        "wohnen"
+      ],
+      "options": [
+        "wohne",
+        "wohnt",
+        "wohnen",
+        "wohnst"
+      ],
+      "explanation": "Meine Frau und ich = wir → wir wohnen. Aunque «ich» esté al final, son dos personas.",
+      "speech": "Meine Frau und ich wohnen in Hannover.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-015",
+      "type": "choice",
+      "prompt": "Herr und Frau Badora ___ eine Wohnung.",
+      "answers": [
+        "suchen"
+      ],
+      "options": [
+        "sucht",
+        "suchen",
+        "suchst",
+        "suche"
+      ],
+      "explanation": "Herr und Frau Badora = sie (ellos, plural) → sie suchen.",
+      "speech": "Herr und Frau Badora suchen eine Wohnung.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-016",
+      "type": "choice",
+      "prompt": "Familie Teles ___ ein Haus in Brühl.",
+      "answers": [
+        "hat"
+      ],
+      "options": [
+        "haben",
+        "hat",
+        "habt",
+        "hast"
+      ],
+      "explanation": "die Familie es una palabra en singular (= sie, ella) → hat. Aunque sean muchas personas.",
+      "speech": "Familie Teles hat ein Haus in Brühl.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-017",
+      "type": "choice",
+      "prompt": "Familie Teles ___ in Brühl.",
+      "answers": [
+        "wohnt"
+      ],
+      "options": [
+        "wohnen",
+        "wohnt",
+        "wohnst",
+        "wohne"
+      ],
+      "explanation": "Familie = sie (singular) → wohnt, igual que sie wohnt.",
+      "speech": "Familie Teles wohnt in Brühl.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-018",
+      "type": "choice",
+      "prompt": "Du und Paul, ___ ihr ein Auto?",
+      "answers": [
+        "habt"
+      ],
+      "options": [
+        "haben",
+        "habt",
+        "hat",
+        "hast"
+      ],
+      "explanation": "Du und Paul = ihr → habt.",
+      "speech": "Habt ihr ein Auto?",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-019",
+      "type": "choice",
+      "prompt": "¿Qué pronombre reemplaza a «Herr und Frau Badora»?",
+      "answers": [
+        "sie (ellos)"
+      ],
+      "options": [
+        "sie (ellos)",
+        "sie (ella)",
+        "wir",
+        "ihr"
+      ],
+      "explanation": "Son dos personas de las que hablamos: sie, plural. El verbo va en -en: sie wohnen.",
+      "speech": "Herr und Frau Badora wohnen in Köln. Sie wohnen in Köln.",
+      "errorType": "frase"
+    },
+    {
+      "id": "23-verbos-020",
+      "type": "choice",
+      "prompt": "¿Qué pronombre reemplaza a «Familie Teles»?",
+      "answers": [
+        "sie (ella, singular)"
+      ],
+      "options": [
+        "sie (ella, singular)",
+        "sie (ellos, plural)",
+        "wir",
+        "es"
+      ],
+      "explanation": "die Familie es femenino y singular → sie, con verbo en -t: sie wohnt.",
+      "speech": "Familie Teles wohnt in Brühl. Sie wohnt in Brühl.",
+      "errorType": "frase"
+    },
+    {
+      "id": "23-verbos-021",
+      "type": "choice",
+      "prompt": "¿Qué pronombre reemplaza a «Meine Frau und ich»?",
+      "answers": [
+        "wir"
+      ],
+      "options": [
+        "wir",
+        "ich",
+        "sie",
+        "ihr"
+      ],
+      "explanation": "Yo + otra persona = nosotros: wir.",
+      "speech": "Meine Frau und ich lernen Deutsch. Wir lernen Deutsch.",
+      "errorType": "frase"
+    },
+    {
+      "id": "23-verbos-022",
+      "type": "text",
+      "prompt": "Corrige la frase: «Maria habt zwei Kinder.»",
+      "answers": [
+        "Maria hat zwei Kinder."
+      ],
+      "options": [],
+      "explanation": "Maria = sie (ella) → hat. habt es solo para ihr.",
+      "speech": "Maria hat zwei Kinder.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-023",
+      "type": "text",
+      "prompt": "Corrige la frase: «Wir lerne Deutsch.»",
+      "answers": [
+        "Wir lernen Deutsch."
+      ],
+      "options": [],
+      "explanation": "wir → -en: wir lernen. -e es solo para ich.",
+      "speech": "Wir lernen Deutsch.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-024",
+      "type": "text",
+      "prompt": "Corrige la frase: «Er arbeit in Köln.»",
+      "answers": [
+        "Er arbeitet in Köln."
+      ],
+      "options": [],
+      "explanation": "Raíz en -t → er arbeitet.",
+      "speech": "Er arbeitet in Köln.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-025",
+      "type": "text",
+      "prompt": "Corrige la frase: «Du sprechst gut Deutsch.»",
+      "answers": [
+        "Du sprichst gut Deutsch."
+      ],
+      "options": [],
+      "explanation": "sprechen cambia e → i con du: du sprichst.",
+      "speech": "Du sprichst gut Deutsch.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "23-verbos-026",
+      "type": "text",
+      "prompt": "Escribe la forma: ihr + wohnen",
+      "answers": [
+        "wohnt",
+        "ihr wohnt"
+      ],
+      "options": [],
+      "explanation": "ihr → -t: ihr wohnt.",
+      "speech": "Ihr wohnt in Bonn.",
+      "errorType": "verbo"
+    }
+  ]
+}

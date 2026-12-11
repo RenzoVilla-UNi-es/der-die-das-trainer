@@ -1,0 +1,352 @@
+{
+  "id": "32-frases-utiles",
+  "title": "Frases útiles: visitar un piso",
+  "stage": "p4",
+  "notes": "Preguntas para visitar una vivienda:\n• Wie groß ist die Wohnung? · Wie viele Zimmer hat die Wohnung?\n• In welchem Stock ist die Wohnung?\n• Gibt es einen Balkon? · Gibt es eine Einbauküche?\n• Wie hoch ist die Miete? · Wie hoch sind die Nebenkosten? (Nebenkosten es plural → sind)\n• Ist die Miete mit oder ohne Nebenkosten?\n• Gibt es einen Supermarkt in der Nähe?\n• Wann ist die Wohnung frei? · Kann ich die Wohnung sehen?\n\nein bisschen = un poco: Die Wohnung ist ein bisschen laut.\n\nBloques fijos para contar qué hiciste ayer (apréndelos como frases; el pasado se estudia más adelante):\nGestern habe ich gearbeitet / Deutsch gelernt / Hausaufgaben gemacht / gekocht / eingekauft / einen Film gesehen.\nGestern bin ich mit dem Bus gefahren. · Gestern bin ich zu Hause geblieben.\nFíjate: con gefahren y geblieben se usa bin, no habe.",
+  "cards": [
+    {
+      "id": "32-frases-001",
+      "type": "order",
+      "prompt": "Ordena la pregunta.",
+      "answers": [
+        "Wie groß ist die Wohnung?"
+      ],
+      "options": [],
+      "explanation": "Palabra W + verbo + sujeto.",
+      "speech": "Wie groß ist die Wohnung?",
+      "errorType": "frase",
+      "tokens": [
+        "Wie",
+        "groß",
+        "ist",
+        "die",
+        "Wohnung?"
+      ]
+    },
+    {
+      "id": "32-frases-002",
+      "type": "order",
+      "prompt": "Ordena la pregunta.",
+      "answers": [
+        "Wie viele Zimmer hat die Wohnung?"
+      ],
+      "options": [],
+      "explanation": "Wie viele Zimmer (cuántas habitaciones) funciona como palabra W; después el verbo hat.",
+      "speech": "Wie viele Zimmer hat die Wohnung?",
+      "errorType": "frase",
+      "tokens": [
+        "Wie",
+        "viele",
+        "Zimmer",
+        "hat",
+        "die",
+        "Wohnung?"
+      ]
+    },
+    {
+      "id": "32-frases-003",
+      "type": "order",
+      "prompt": "Ordena la pregunta.",
+      "answers": [
+        "In welchem Stock ist die Wohnung?"
+      ],
+      "options": [],
+      "explanation": "In welchem Stock = ¿en qué piso? Después el verbo ist.",
+      "speech": "In welchem Stock ist die Wohnung?",
+      "errorType": "frase",
+      "tokens": [
+        "In",
+        "welchem",
+        "Stock",
+        "ist",
+        "die",
+        "Wohnung?"
+      ]
+    },
+    {
+      "id": "32-frases-004",
+      "type": "order",
+      "prompt": "Ordena la pregunta.",
+      "answers": [
+        "Ist die Miete mit oder ohne Nebenkosten?"
+      ],
+      "options": [],
+      "explanation": "Pregunta sí/no: el verbo va primero. mit = con, ohne = sin.",
+      "speech": "Ist die Miete mit oder ohne Nebenkosten?",
+      "errorType": "frase",
+      "tokens": [
+        "Ist",
+        "die",
+        "Miete",
+        "mit",
+        "oder",
+        "ohne",
+        "Nebenkosten?"
+      ]
+    },
+    {
+      "id": "32-frases-005",
+      "type": "order",
+      "prompt": "Ordena la pregunta.",
+      "answers": [
+        "Gibt es einen Supermarkt in der Nähe?"
+      ],
+      "options": [],
+      "explanation": "Gibt es…? = ¿hay…? El verbo va primero. in der Nähe = cerca.",
+      "speech": "Gibt es einen Supermarkt in der Nähe?",
+      "errorType": "frase",
+      "tokens": [
+        "Gibt",
+        "es",
+        "einen",
+        "Supermarkt",
+        "in",
+        "der",
+        "Nähe?"
+      ]
+    },
+    {
+      "id": "32-frases-006",
+      "type": "order",
+      "prompt": "Ordena la pregunta.",
+      "answers": [
+        "Kann ich die Wohnung sehen?"
+      ],
+      "options": [],
+      "explanation": "Kann ich…? = ¿puedo…? El segundo verbo (sehen) va al final.",
+      "speech": "Kann ich die Wohnung sehen?",
+      "errorType": "frase",
+      "tokens": [
+        "Kann",
+        "ich",
+        "die",
+        "Wohnung",
+        "sehen?"
+      ]
+    },
+    {
+      "id": "32-frases-007",
+      "type": "text",
+      "prompt": "Escribe en alemán: ¿Hay balcón?",
+      "answers": [
+        "Gibt es einen Balkon?"
+      ],
+      "options": [],
+      "explanation": "¿Hay…? = Gibt es…? + acusativo: Balkon es der → einen Balkon.",
+      "speech": "Gibt es einen Balkon?",
+      "errorType": "frase"
+    },
+    {
+      "id": "32-frases-008",
+      "type": "text",
+      "prompt": "Escribe en alemán: ¿Hay cocina equipada? (Einbauküche)",
+      "answers": [
+        "Gibt es eine Einbauküche?"
+      ],
+      "options": [],
+      "explanation": "Einbauküche es die (Küche) → eine Einbauküche. En los anuncios: EBK.",
+      "speech": "Gibt es eine Einbauküche?",
+      "errorType": "frase"
+    },
+    {
+      "id": "32-frases-009",
+      "type": "text",
+      "prompt": "Escribe en alemán: ¿Cuánto es el alquiler? (Wie hoch…)",
+      "answers": [
+        "Wie hoch ist die Miete?"
+      ],
+      "options": [],
+      "explanation": "Para precios de alquiler se dice Wie hoch (qué tan alto). die Miete → ist.",
+      "speech": "Wie hoch ist die Miete?",
+      "errorType": "frase"
+    },
+    {
+      "id": "32-frases-010",
+      "type": "text",
+      "prompt": "Escribe en alemán: ¿Cuándo está libre la vivienda?",
+      "answers": [
+        "Wann ist die Wohnung frei?"
+      ],
+      "options": [],
+      "explanation": "Wann = cuándo. frei = libre (disponible).",
+      "speech": "Wann ist die Wohnung frei?",
+      "errorType": "frase"
+    },
+    {
+      "id": "32-frases-011",
+      "type": "choice",
+      "prompt": "Wie hoch ___ die Nebenkosten?",
+      "answers": [
+        "sind"
+      ],
+      "options": [
+        "sind",
+        "ist",
+        "seid"
+      ],
+      "explanation": "Nebenkosten solo existe en plural → sind. Con die Miete (singular) → ist.",
+      "speech": "Wie hoch sind die Nebenkosten?",
+      "errorType": "verbo"
+    },
+    {
+      "id": "32-frases-012",
+      "type": "choice",
+      "prompt": "«Die Wohnung ist ein bisschen laut.» Significa…",
+      "answers": [
+        "La vivienda es un poco ruidosa."
+      ],
+      "options": [
+        "La vivienda es un poco ruidosa.",
+        "La vivienda es muy ruidosa.",
+        "La vivienda no es ruidosa.",
+        "La vivienda es pequeña y ruidosa."
+      ],
+      "explanation": "ein bisschen = un poco.",
+      "speech": "Die Wohnung ist ein bisschen laut.",
+      "errorType": "frase"
+    },
+    {
+      "id": "32-frases-013",
+      "type": "text",
+      "prompt": "Escribe en alemán: un poco",
+      "answers": [
+        "ein bisschen"
+      ],
+      "options": [],
+      "explanation": "ein bisschen = un poco. bisschen con dos s.",
+      "speech": "ein bisschen",
+      "errorType": "frase"
+    },
+    {
+      "id": "32-frases-014",
+      "type": "text",
+      "prompt": "Escribe en alemán: Ayer trabajé.",
+      "answers": [
+        "Gestern habe ich gearbeitet.",
+        "Ich habe gestern gearbeitet."
+      ],
+      "options": [],
+      "explanation": "Bloque fijo: Gestern habe ich gearbeitet. Gestern al principio → el verbo habe va segundo.",
+      "speech": "Gestern habe ich gearbeitet.",
+      "errorType": "frase"
+    },
+    {
+      "id": "32-frases-015",
+      "type": "text",
+      "prompt": "Escribe en alemán: Ayer aprendí alemán.",
+      "answers": [
+        "Gestern habe ich Deutsch gelernt.",
+        "Ich habe gestern Deutsch gelernt."
+      ],
+      "options": [],
+      "explanation": "Bloque fijo: habe … gelernt. Lo que aprendes va en el medio.",
+      "speech": "Gestern habe ich Deutsch gelernt.",
+      "errorType": "frase"
+    },
+    {
+      "id": "32-frases-016",
+      "type": "text",
+      "prompt": "Escribe en alemán: Ayer hice las tareas.",
+      "answers": [
+        "Gestern habe ich Hausaufgaben gemacht.",
+        "Ich habe gestern Hausaufgaben gemacht.",
+        "Gestern habe ich die Hausaufgaben gemacht."
+      ],
+      "options": [],
+      "explanation": "Bloque fijo: Hausaufgaben machen → habe … gemacht.",
+      "speech": "Gestern habe ich Hausaufgaben gemacht.",
+      "errorType": "frase"
+    },
+    {
+      "id": "32-frases-017",
+      "type": "choice",
+      "prompt": "Ayer cociné. →",
+      "answers": [
+        "Gestern habe ich gekocht."
+      ],
+      "options": [
+        "Gestern habe ich gekocht.",
+        "Gestern ich habe gekocht.",
+        "Gestern bin ich gekocht.",
+        "Gestern habe ich kochen."
+      ],
+      "explanation": "Gestern al principio → el verbo (habe) va segundo. kochen → gekocht, con habe.",
+      "speech": "Gestern habe ich gekocht.",
+      "errorType": "frase"
+    },
+    {
+      "id": "32-frases-018",
+      "type": "choice",
+      "prompt": "Ayer hice las compras. →",
+      "answers": [
+        "Gestern habe ich eingekauft."
+      ],
+      "options": [
+        "Gestern habe ich eingekauft.",
+        "Gestern habe ich geeinkauft.",
+        "Gestern bin ich eingekauft.",
+        "Gestern habe ich einkaufen."
+      ],
+      "explanation": "einkaufen → eingekauft: el ge- va en el medio (ein-ge-kauft).",
+      "speech": "Gestern habe ich eingekauft.",
+      "errorType": "frase"
+    },
+    {
+      "id": "32-frases-019",
+      "type": "order",
+      "prompt": "Ordena: Ayer vi una película.",
+      "answers": [
+        "Gestern habe ich einen Film gesehen."
+      ],
+      "options": [],
+      "explanation": "Bloque fijo: habe … gesehen. einen Film: der Film → einen (acusativo).",
+      "speech": "Gestern habe ich einen Film gesehen.",
+      "errorType": "frase",
+      "tokens": [
+        "Gestern",
+        "habe",
+        "ich",
+        "einen",
+        "Film",
+        "gesehen."
+      ]
+    },
+    {
+      "id": "32-frases-020",
+      "type": "choice",
+      "prompt": "Ayer fui en bus. →",
+      "answers": [
+        "Gestern bin ich mit dem Bus gefahren."
+      ],
+      "options": [
+        "Gestern bin ich mit dem Bus gefahren.",
+        "Gestern habe ich mit dem Bus gefahren.",
+        "Gestern bin ich mit der Bus gefahren.",
+        "Gestern ich bin mit dem Bus gefahren."
+      ],
+      "explanation": "Con fahren (moverse de un sitio a otro) se usa bin: bin … gefahren. mit dem Bus es un bloque fijo.",
+      "speech": "Gestern bin ich mit dem Bus gefahren.",
+      "errorType": "frase"
+    },
+    {
+      "id": "32-frases-021",
+      "type": "order",
+      "prompt": "Ordena: Ayer me quedé en casa.",
+      "answers": [
+        "Gestern bin ich zu Hause geblieben."
+      ],
+      "options": [],
+      "explanation": "Bloque fijo con bin: bin … geblieben. zu Hause = en casa.",
+      "speech": "Gestern bin ich zu Hause geblieben.",
+      "errorType": "frase",
+      "tokens": [
+        "Gestern",
+        "bin",
+        "ich",
+        "zu",
+        "Hause",
+        "geblieben."
+      ]
+    }
+  ]
+}

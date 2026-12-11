@@ -1,8 +1,9 @@
 export const TYPES=['nombre','articulo','plural','verbo','frase'];
 export const INTERVALS=[0,864e5,3*864e5,7*864e5,14*864e5];
 export const normalize=(s,caseSensitive=false)=>String(s??'').normalize('NFC').trim().replace(/\s+/g,' ')[caseSensitive?'toString':'toLocaleLowerCase']('de-DE');
-export function matches(input,answers,caseSensitive=false){
-  const clean=s=>normalize(s,caseSensitive).replace(/[.!?…]+$/u,'').replace(/[’‘]/g,"'");
+export function matches(input,answers,caseSensitive=false,exact=false){
+  // exact: mayúsculas y puntuación cuentan (lección de mayúsculas y signos).
+  const clean=exact?s=>String(s??'').normalize('NFC').trim().replace(/\s+/g,' ').replace(/\s+([.!?,:])/g,'$1').replace(/[’‘]/g,"'"):s=>normalize(s,caseSensitive).replace(/[.!?…]+$/u,'').replace(/[’‘]/g,"'");
   return answers.some(a=>clean(a)===clean(input));
 }
 export function shuffle(items){return [...items].map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);}
@@ -60,3 +61,58 @@ export function pluralPattern(singular,plural){
  if(p.startsWith(s))return {type:'suffix',suffix:plural.slice(s.length)};
  return null;
 }
+
+// Revisión de escritura guiada: detecta errores frecuentes A1 y propone una versión corregida.
+const WRITING_GENDER={Wohnzimmer:'n',Schlafzimmer:'n',Kinderzimmer:'n',Arbeitszimmer:'n',Badezimmer:'n',Bad:'n',Zimmer:'n',Haus:'n',Reihenhaus:'n',Hochhaus:'n',Einfamilienhaus:'n',Stockwerk:'n',Küche:'f',Einbauküche:'f',Wohnung:'f',Terrasse:'f',Garage:'f',Miete:'f',Straße:'f',Stadt:'f',Adresse:'f',Balkon:'m',Garten:'m',Keller:'m',Flur:'m',Aufzug:'m',Stock:'m',Schreibtisch:'m'};
+const WRITING_NOUNS=[...Object.keys(WRITING_GENDER),'Nebenkosten','Euro','Quadratmeter','Familie','Kinder','Monat'];
+const WRITING_LOWER=['groß','klein','hell','dunkel','laut','ruhig','kalt','warm','teuer','billig','günstig','schön','hässlich','alt','neu','modern','gemütlich','ungemütlich','bequem','unbequem','praktisch','sauber','zentral','eins','zwei','drei','vier','fünf','sechs','sieben','acht','neun','zehn','ersten','zweiten','dritten','vierten','fünften'];
+const WRITING_TYPOS={wohnnung:'Wohnung',kuche:'Küche',kueche:'Küche',wohnzimer:'Wohnzimmer',schlafzimer:'Schlafzimmer',balkong:'Balkon'};
+const WRITING_NEW_SENTENCE=['Meine','Mein','Wir','Ich','Die','Der','Das','Es','Unsere','Unser'];
+const ACCUSATIVE_VERB=/(^|\s)(habe|hast|hat|haben|habt|brauche|brauchst|braucht|brauchen|suche|suchst|sucht|suchen|kaufe|kaufst|kauft|kaufen|gibt|möchte|möchten)(?=\s|[.,!?:]|$)/iu;
+const NUMBER_WORDS={ein:1,eins:1,zwei:2,drei:3,vier:4,'fünf':5,sechs:6};
+const capital=s=>s.charAt(0).toLocaleUpperCase('de-DE')+s.slice(1);
+export function reviewWriting(input,minWords=0){
+ const issues=[],say=(message)=>{if(!issues.includes(message))issues.push(message);};
+ let text=String(input??'').normalize('NFC').replace(/\s+/g,' ').trim();
+ const words=text?text.split(' ').length:0;
+ if(minWords&&words<minWords)say(`Escribe al menos ${minWords} palabras siguiendo el modelo (ahora hay ${words}).`);
+ if(!text)return {issues,corrected:'',words};
+ text=text.replace(/\p{L}+/gu,w=>{const fix=WRITING_TYPOS[w.toLocaleLowerCase('de-DE')];if(!fix)return w;say(`Ortografía: «${w}» se escribe «${fix}».`);return fix;});
+ // Falta de punto: una palabra que suele abrir frase aparece en mayúscula a mitad de frase.
+ text=text.replace(/([\p{L}\d])\s+(\p{Lu}\p{Ll}*)/gu,(all,prev,word)=>{if(!WRITING_NEW_SENTENCE.includes(word))return all;say(`Parece que falta un punto antes de «${word}»: cada frase termina con punto.`);return `${prev}. ${word}`;});
+ const sentences=text.split(/(?<=[.!?])\s+/u).map(sentence=>{
+  let tokens=sentence.split(' ');
+  tokens=tokens.map((token,i)=>{
+   const m=token.match(/^(\p{L}+)(.*)$/u);if(!m)return token;let [,word,rest]=m;
+   if(i===0&&word!==capital(word)){say(`La primera palabra de cada frase va en mayúscula: «${capital(word)}».`);word=capital(word);}
+   if(i>0&&WRITING_LOWER.includes(word.toLocaleLowerCase('de-DE'))&&word!==word.toLocaleLowerCase('de-DE')){say(`Adjetivos y números van en minúscula dentro de la frase: «${word.toLocaleLowerCase('de-DE')}».`);word=word.toLocaleLowerCase('de-DE');}
+   const noun=WRITING_NOUNS.find(n=>n.toLocaleLowerCase('de-DE')===word.toLocaleLowerCase('de-DE'));
+   if(noun&&word!==noun){say(`Los sustantivos van con mayúscula: «${noun}».`);word=noun;}
+   return word+rest;
+  });
+  const accusative=ACCUSATIVE_VERB.test(tokens.join(' '));
+  for(let i=0;i<tokens.length-1;i++){
+   const art=tokens[i].match(/^(ein|eine|einen|einem|einer|kein|keine|keinen)$/iu),noun=tokens[i+1].match(/^(\p{L}+)/u);if(!art||!noun)continue;
+   const gender=WRITING_GENDER[noun[1]];if(!gender)continue;
+   const base=/^k/i.test(art[1])?'kein':'ein',expected=gender==='f'?base+'e':gender==='m'&&accusative?base+'en':base;
+   if(art[1].toLocaleLowerCase('de-DE')===expected)continue;
+   const why=gender==='f'?`${noun[1]} es femenino (die)`:gender==='n'?`${noun[1]} es neutro (das)`:accusative?`${noun[1]} es masculino (der) y va en acusativo después del verbo`:`${noun[1]} es masculino (der)`;
+   const fixed=/^\p{Lu}/u.test(art[1])?capital(expected):expected;
+   say(`«${art[1]} ${noun[1]}» → «${fixed} ${noun[1]}»: ${why}.`);tokens[i]=fixed;
+  }
+  return tokens.join(' ');
+ });
+ text=sentences.join(' ');
+ text=text.replace(/(\d+|ein|eins|zwei|drei|vier|fünf|sechs)\s+Zimmer\s*:\s*([^.!?]+)/giu,(all,count,list)=>{
+  const items=list.split(/,|\s+und\s+/u).map(s=>s.trim()).filter(Boolean),rooms=items.filter(it=>/zimmer$/iu.test(it)&&!/badezimmer$/iu.test(it)).length;
+  const said=/^\d+$/.test(count)?Number(count):NUMBER_WORDS[count.toLocaleLowerCase('de-DE')];
+  if(!rooms||rooms===said)return all;
+  const others=items.filter(it=>/(küche|bad)$/iu.test(it)).length?' Küche y Bad no cuentan como Zimmer.':'';
+  say(`Dices ${count} Zimmer, pero nombras ${rooms} cuarto(s).${others}`);
+  const fixed=/^\d+$/.test(count)?String(rooms):(Object.keys(NUMBER_WORDS).find(k=>NUMBER_WORDS[k]===rooms&&k!=='ein'&&k!=='eins')||String(rooms));
+  return all.replace(count,fixed);
+ });
+ if(!/[.!?]$/u.test(text)){say('Cada frase termina con punto: falta el punto final.');text+='.';}
+ return {issues,corrected:text,words};
+}
+

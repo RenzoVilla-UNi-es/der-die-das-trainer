@@ -1,0 +1,296 @@
+{
+  "id": "24-preguntas-respuestas",
+  "title": "Preguntas y respuestas",
+  "stage": "p3c",
+  "notes": "Dos tipos de pregunta:\n• W-Frage: empieza con wer, wie, wo, was, wann… → Wo wohnen Sie?\n• Ja/Nein-Frage: empieza con el verbo → Wohnen Sie in Köln?\n\nLa pregunta usa Sie o du; la respuesta usa ich o wir:\nWohnen Sie im ersten Stock? – Ja, wir wohnen im ersten Stock.\n\nkein va solo en la respuesta negativa: Haben Sie eine Terrasse? – Nein, wir haben keine Terrasse.\n\nNombre, dirección y teléfono se preguntan con Wie, no con Was: Wie heißen Sie? Wie ist Ihre Adresse? Wie ist Ihre Telefonnummer?\n\nauch kein = tampoco: Ich brauche kein Auto. – Ich brauche auch kein Auto.",
+  "cards": [
+    {
+      "id": "24-preguntas-001",
+      "type": "choice",
+      "prompt": "Respuesta: «Wir haben eine 3-Zimmer-Wohnung.» ¿Cuál fue la pregunta?",
+      "answers": [
+        "Wie groß ist Ihre Wohnung?"
+      ],
+      "options": [
+        "Wie groß ist Ihre Wohnung?",
+        "Wo ist Ihre Wohnung?",
+        "Wie ist Ihre Adresse?",
+        "Haben wir eine Wohnung?"
+      ],
+      "explanation": "Se pregunta por el tamaño (Wie groß?) y se responde con el número de habitaciones. La pregunta usa Ihre (de usted); la respuesta, wir.",
+      "speech": "Wie groß ist Ihre Wohnung? – Wir haben eine 3-Zimmer-Wohnung.",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-002",
+      "type": "choice",
+      "prompt": "Respuesta: «Die Adresse ist Südstraße 17.» ¿Cuál fue la pregunta?",
+      "answers": [
+        "Wie ist Ihre Adresse?"
+      ],
+      "options": [
+        "Wie ist Ihre Adresse?",
+        "Was ist Ihre Adresse?",
+        "Wo ist Ihre Adresse?",
+        "Wer ist Ihre Adresse?"
+      ],
+      "explanation": "Dirección, nombre y teléfono se preguntan con Wie, no con Was (aunque en español digas «¿cuál es…?»).",
+      "speech": "Wie ist Ihre Adresse? – Die Adresse ist Südstraße 17.",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-003",
+      "type": "choice",
+      "prompt": "Respuesta: «Ja, wir wohnen im ersten Stock.» ¿Cuál fue la pregunta?",
+      "answers": [
+        "Wohnen Sie im ersten Stock?"
+      ],
+      "options": [
+        "Wohnen Sie im ersten Stock?",
+        "Wohnen wir im ersten Stock?",
+        "Wo wohnen Sie?",
+        "Wie wohnen Sie?"
+      ],
+      "explanation": "La respuesta empieza con Ja: era una pregunta sí/no, con el verbo primero. La pregunta usa Sie; la respuesta, wir.",
+      "speech": "Wohnen Sie im ersten Stock? – Ja, wir wohnen im ersten Stock.",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-004",
+      "type": "choice",
+      "prompt": "Respuesta: «Nein, wir haben keine Terrasse.» ¿Cuál fue la pregunta?",
+      "answers": [
+        "Haben Sie eine Terrasse?"
+      ],
+      "options": [
+        "Haben Sie eine Terrasse?",
+        "Haben wir eine Terrasse?",
+        "Was ist Ihre Terrasse?",
+        "Wo ist eine Terrasse?"
+      ],
+      "explanation": "kein solo aparece en la respuesta negativa. La pregunta es normal: Haben Sie eine Terrasse?",
+      "speech": "Haben Sie eine Terrasse? – Nein, wir haben keine Terrasse.",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-005",
+      "type": "choice",
+      "prompt": "«Haben Sie eine Garage?» ¿Qué tipo de pregunta es?",
+      "answers": [
+        "Ja/Nein-Frage"
+      ],
+      "options": [
+        "Ja/Nein-Frage",
+        "W-Frage",
+        "No es una pregunta"
+      ],
+      "explanation": "Empieza con el verbo (Haben): se responde con ja o nein.",
+      "speech": "Haben Sie eine Garage?",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-006",
+      "type": "choice",
+      "prompt": "«Wo ist die Küche?» ¿Qué tipo de pregunta es?",
+      "answers": [
+        "W-Frage"
+      ],
+      "options": [
+        "Ja/Nein-Frage",
+        "W-Frage",
+        "No es una pregunta"
+      ],
+      "explanation": "Empieza con una palabra W (Wo): se responde con información, no con ja/nein.",
+      "speech": "Wo ist die Küche?",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-007",
+      "type": "choice",
+      "prompt": "«Gibt es einen Balkon?» ¿Qué tipo de pregunta es?",
+      "answers": [
+        "Ja/Nein-Frage"
+      ],
+      "options": [
+        "Ja/Nein-Frage",
+        "W-Frage",
+        "No es una pregunta"
+      ],
+      "explanation": "Empieza con el verbo (Gibt): pregunta sí/no.",
+      "speech": "Gibt es einen Balkon?",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-008",
+      "type": "choice",
+      "prompt": "«Wie viele Zimmer hat die Wohnung?» ¿Qué tipo de pregunta es?",
+      "answers": [
+        "W-Frage"
+      ],
+      "options": [
+        "Ja/Nein-Frage",
+        "W-Frage",
+        "No es una pregunta"
+      ],
+      "explanation": "Wie viele = cuántos: es una palabra W. La respuesta es un número.",
+      "speech": "Wie viele Zimmer hat die Wohnung?",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-009",
+      "type": "choice",
+      "prompt": "Pregunta: «Haben Sie eine Garage?» ¿Qué respuesta es correcta?",
+      "answers": [
+        "Nein, wir haben keine Garage."
+      ],
+      "options": [
+        "Nein, wir haben keine Garage.",
+        "Nein, wir haben nicht Garage.",
+        "Nein, haben wir keine Garage.",
+        "Nein, wir haben keinen Garage."
+      ],
+      "explanation": "Sustantivo negado → kein. Garage es die → keine. Después de Nein, el orden es normal: wir haben.",
+      "speech": "Nein, wir haben keine Garage.",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-010",
+      "type": "choice",
+      "prompt": "«Ich brauche kein Auto.» – Tú tampoco. ¿Qué dices?",
+      "answers": [
+        "Ich brauche auch kein Auto."
+      ],
+      "options": [
+        "Ich brauche auch kein Auto.",
+        "Ich brauche auch ein Auto.",
+        "Ich brauche kein auch Auto.",
+        "Auch ich brauche nicht Auto."
+      ],
+      "explanation": "auch kein = tampoco. auch va justo antes de kein.",
+      "speech": "Ich brauche auch kein Auto.",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-011",
+      "type": "text",
+      "prompt": "«Wir haben keinen Garten.» – Nosotros tampoco: Wir haben ___ Garten.",
+      "answers": [
+        "auch keinen"
+      ],
+      "options": [],
+      "explanation": "tampoco = auch kein. Garten es der → auch keinen Garten.",
+      "speech": "Wir haben auch keinen Garten.",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-012",
+      "type": "text",
+      "prompt": "«Ich habe keine Terrasse.» – Yo tampoco: Ich habe ___ Terrasse.",
+      "answers": [
+        "auch keine"
+      ],
+      "options": [],
+      "explanation": "Terrasse es die → auch keine Terrasse.",
+      "speech": "Ich habe auch keine Terrasse.",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-013",
+      "type": "text",
+      "prompt": "Respuesta: «Ich heiße Ana Torres.» Escribe la pregunta formal (Sie).",
+      "answers": [
+        "Wie heißen Sie?",
+        "Wie heissen Sie?"
+      ],
+      "options": [],
+      "explanation": "Para el nombre se usa Wie: Wie heißen Sie? (no «Was ist Ihr Name?»).",
+      "speech": "Wie heißen Sie?",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-014",
+      "type": "text",
+      "prompt": "Respuesta: «Meine Telefonnummer ist 0511 43721.» Escribe la pregunta formal.",
+      "answers": [
+        "Wie ist Ihre Telefonnummer?"
+      ],
+      "options": [],
+      "explanation": "Teléfono → Wie ist Ihre Telefonnummer? Ihre con mayúscula porque es de usted.",
+      "speech": "Wie ist Ihre Telefonnummer?",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-015",
+      "type": "text",
+      "prompt": "Respuesta: «Ja, ich habe einen Balkon.» Escribe la pregunta con du.",
+      "answers": [
+        "Hast du einen Balkon?"
+      ],
+      "options": [],
+      "explanation": "Respuesta con Ja → el verbo va primero. Con du: hast. La respuesta usa ich.",
+      "speech": "Hast du einen Balkon?",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-016",
+      "type": "text",
+      "prompt": "Respuesta: «Ich wohne in Hannover.» Escribe la pregunta formal.",
+      "answers": [
+        "Wo wohnen Sie?"
+      ],
+      "options": [],
+      "explanation": "Se pregunta el lugar: Wo. Sie → wohnen.",
+      "speech": "Wo wohnen Sie?",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-017",
+      "type": "text",
+      "prompt": "Respuesta: «Die Wohnung ist 70 qm groß.» Escribe la pregunta.",
+      "answers": [
+        "Wie groß ist die Wohnung?",
+        "Wie groß ist Ihre Wohnung?",
+        "Wie gross ist die Wohnung?",
+        "Wie groß ist deine Wohnung?"
+      ],
+      "options": [],
+      "explanation": "Tamaño → Wie groß? El verbo en segundo lugar: Wie groß ist die Wohnung?",
+      "speech": "Wie groß ist die Wohnung?",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-018",
+      "type": "choice",
+      "prompt": "Pregunta: «Wohnt ihr in Lima?» – Ja, ___ wohnen in Lima.",
+      "answers": [
+        "wir"
+      ],
+      "options": [
+        "wir",
+        "ihr",
+        "sie",
+        "ich"
+      ],
+      "explanation": "La pregunta usa ihr (vosotros/ustedes); quien responde dice wir.",
+      "speech": "Ja, wir wohnen in Lima.",
+      "errorType": "frase"
+    },
+    {
+      "id": "24-preguntas-019",
+      "type": "choice",
+      "prompt": "Pregunta: «Wo wohnen Sie?» – ___ wohne in Bonn.",
+      "answers": [
+        "Ich"
+      ],
+      "options": [
+        "Ich",
+        "Sie",
+        "Wir",
+        "Er"
+      ],
+      "explanation": "Sie en la pregunta (usted) → ich en la respuesta. El verbo wohne confirma: -e es de ich.",
+      "speech": "Ich wohne in Bonn.",
+      "errorType": "frase"
+    }
+  ]
+}

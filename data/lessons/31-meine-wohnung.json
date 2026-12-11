@@ -1,0 +1,235 @@
+{
+  "id": "31-meine-wohnung",
+  "title": "Escribir: mi vivienda",
+  "stage": "p4",
+  "notes": "Modelo para describir tu vivienda:\nIch wohne in … , im … Stock. Meine Wohnung ist … und … . Sie kostet … Euro Miete ohne Nebenkosten. Sie ist … qm groß. Sie hat … Zimmer: ein Wohnzimmer, ein Schlafzimmer, eine Küche und ein Bad. Wir haben einen / keinen Balkon. Die Küche ist … .\n\nVocabulario (todas son das, porque Zimmer es das): das Wohnzimmer (sala), das Schlafzimmer (dormitorio), das Kinderzimmer (cuarto de los niños), das Arbeitszimmer (estudio), das Badezimmer = das Bad (baño). die Küche es femenino.\n\nAl revisar tu texto la app comprueba:\n• ein / eine según el artículo (ein Wohnzimmer, eine Küche),\n• einen / keinen con Balkon y Garten (son der),\n• que el número de Zimmer coincida con los que nombras (Küche y Bad no cuentan),\n• mayúscula en sustantivos y al empezar la frase; minúscula en adjetivos y números,\n• punto al final de cada frase.\nLa revisión automática es una ayuda: no sustituye a tu profesora.",
+  "cards": [
+    {
+      "id": "31-meine-001",
+      "type": "text",
+      "prompt": "Ich wohne ___ Lima. (en)",
+      "answers": [
+        "in"
+      ],
+      "options": [],
+      "explanation": "Ciudad → in: Ich wohne in Lima.",
+      "speech": "Ich wohne in Lima.",
+      "errorType": "frase"
+    },
+    {
+      "id": "31-meine-002",
+      "type": "text",
+      "prompt": "Ich wohne im dritten ___. (piso, nivel)",
+      "answers": [
+        "Stock"
+      ],
+      "options": [],
+      "explanation": "der Stock = piso (nivel). Sustantivo → mayúscula.",
+      "speech": "Ich wohne im dritten Stock.",
+      "errorType": "nombre",
+      "caseSensitive": true
+    },
+    {
+      "id": "31-meine-003",
+      "type": "text",
+      "prompt": "Meine Wohnung ist ___ und ruhig. (luminosa)",
+      "answers": [
+        "hell"
+      ],
+      "options": [],
+      "explanation": "hell = luminoso. Adjetivo → minúscula.",
+      "speech": "Meine Wohnung ist hell und ruhig.",
+      "errorType": "frase",
+      "caseSensitive": true
+    },
+    {
+      "id": "31-meine-004",
+      "type": "text",
+      "prompt": "Sie kostet 650 Euro Miete ___ Nebenkosten. (sin)",
+      "answers": [
+        "ohne"
+      ],
+      "options": [],
+      "explanation": "ohne = sin; mit = con. Miete ohne Nebenkosten = alquiler sin gastos.",
+      "speech": "Sie kostet 650 Euro Miete ohne Nebenkosten.",
+      "errorType": "frase"
+    },
+    {
+      "id": "31-meine-005",
+      "type": "text",
+      "prompt": "Sie ist 70 ___ groß. (metros cuadrados, abreviado)",
+      "answers": [
+        "qm",
+        "m²",
+        "Quadratmeter"
+      ],
+      "options": [],
+      "explanation": "qm = Quadratmeter (m²).",
+      "speech": "Sie ist 70 qm groß.",
+      "errorType": "frase"
+    },
+    {
+      "id": "31-meine-006",
+      "type": "choice",
+      "prompt": "Sie hat zwei Zimmer: ___ Wohnzimmer, ein Schlafzimmer…",
+      "answers": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Wohnzimmer es das (Zimmer es das) → ein Wohnzimmer.",
+      "speech": "Sie hat zwei Zimmer: ein Wohnzimmer, ein Schlafzimmer.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "31-meine-007",
+      "type": "choice",
+      "prompt": "…ein Schlafzimmer, ___ Küche und ein Bad.",
+      "answers": [
+        "eine"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Küche es die → eine Küche.",
+      "speech": "Ein Schlafzimmer, eine Küche und ein Bad.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "31-meine-008",
+      "type": "choice",
+      "prompt": "Wir haben ___ Balkon. (un)",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Balkon es der y va después de haben → einen Balkon.",
+      "speech": "Wir haben einen Balkon.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "31-meine-009",
+      "type": "choice",
+      "prompt": "Wir haben ___ Garten. (ningún)",
+      "answers": [
+        "keinen"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "keinen"
+      ],
+      "explanation": "Garten es der → keinen Garten.",
+      "speech": "Wir haben keinen Garten.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "31-meine-010",
+      "type": "text",
+      "prompt": "Ein Wohnzimmer, zwei Schlafzimmer, eine Küche und ein Bad: Die Wohnung hat ___ Zimmer.",
+      "answers": [
+        "3",
+        "drei"
+      ],
+      "options": [],
+      "explanation": "Se cuentan sala y dormitorios: 1 + 2 = 3. Küche y Bad no cuentan. Es una 3-Zimmer-Wohnung.",
+      "speech": "Die Wohnung hat drei Zimmer.",
+      "errorType": "frase",
+      "inputMode": "numeric"
+    },
+    {
+      "id": "31-meine-011",
+      "type": "choice",
+      "prompt": "¿Qué artículo tienen Wohnzimmer, Schlafzimmer y Kinderzimmer?",
+      "answers": [
+        "das"
+      ],
+      "options": [
+        "das",
+        "der",
+        "die"
+      ],
+      "explanation": "Palabra compuesta: manda la última parte, Zimmer → das.",
+      "speech": "Das Wohnzimmer, das Schlafzimmer, das Kinderzimmer.",
+      "errorType": "articulo"
+    },
+    {
+      "id": "31-meine-012",
+      "type": "text",
+      "prompt": "Escribe en alemán: el estudio (habitación para trabajar en casa), con artículo.",
+      "answers": [
+        "das Arbeitszimmer"
+      ],
+      "options": [],
+      "explanation": "Arbeit (trabajo) + s + Zimmer → das Arbeitszimmer.",
+      "speech": "das Arbeitszimmer",
+      "errorType": "nombre"
+    },
+    {
+      "id": "31-meine-013",
+      "type": "text",
+      "prompt": "Escribe en alemán: el cuarto de los niños, con artículo.",
+      "answers": [
+        "das Kinderzimmer"
+      ],
+      "options": [],
+      "explanation": "Kinder (niños) + Zimmer → das Kinderzimmer.",
+      "speech": "das Kinderzimmer",
+      "errorType": "nombre"
+    },
+    {
+      "id": "31-meine-014",
+      "type": "writing",
+      "prompt": "Describe TU vivienda (mínimo 25 palabras). Sigue el modelo y cambia los datos.",
+      "answers": [
+        "Ich wohne in Lima, im dritten Stock. Meine Wohnung ist hell und ruhig. Sie kostet 650 Euro Miete ohne Nebenkosten. Sie ist 70 qm groß. Sie hat zwei Zimmer: ein Wohnzimmer, ein Schlafzimmer, eine Küche und ein Bad. Wir haben einen Balkon. Die Küche ist klein, aber modern."
+      ],
+      "options": [],
+      "explanation": "Modelo: ciudad y piso, cómo es, precio, tamaño, Zimmer (que el número coincida), Balkon/Garten con einen o keinen, y la cocina.",
+      "speech": "Ich wohne in Lima, im dritten Stock. Meine Wohnung ist hell und ruhig. Sie kostet 650 Euro Miete ohne Nebenkosten. Sie ist 70 qm groß. Sie hat zwei Zimmer: ein Wohnzimmer, ein Schlafzimmer, eine Küche und ein Bad. Wir haben einen Balkon. Die Küche ist klein, aber modern.",
+      "errorType": "frase",
+      "minWords": 25,
+      "start": "Ich wohne in ",
+      "label": "Escribir: mi vivienda"
+    },
+    {
+      "id": "31-meine-015",
+      "type": "writing",
+      "prompt": "Describe la vivienda de una familia (mínimo 25 palabras). Empieza con «Wir wohnen in…».",
+      "answers": [
+        "Wir wohnen in Hannover, im Erdgeschoss. Unsere Wohnung ist groß und gemütlich. Sie kostet 900 Euro Miete ohne Nebenkosten. Sie ist 85 qm groß. Sie hat drei Zimmer: ein Wohnzimmer, ein Schlafzimmer, ein Kinderzimmer, eine Küche und ein Bad. Wir haben keinen Balkon, aber einen Garten."
+      ],
+      "options": [],
+      "explanation": "Modelo con wir: Wir wohnen… Unsere Wohnung ist… Fíjate en el número de Zimmer: Kinderzimmer sí cuenta.",
+      "speech": "Wir wohnen in Hannover, im Erdgeschoss. Unsere Wohnung ist groß und gemütlich. Sie kostet 900 Euro Miete ohne Nebenkosten. Sie ist 85 qm groß. Sie hat drei Zimmer: ein Wohnzimmer, ein Schlafzimmer, ein Kinderzimmer, eine Küche und ein Bad. Wir haben keinen Balkon, aber einen Garten.",
+      "errorType": "frase",
+      "minWords": 25,
+      "start": "Wir wohnen in ",
+      "label": "Escribir: vivienda de una familia"
+    },
+    {
+      "id": "31-meine-016",
+      "type": "writing",
+      "prompt": "Escribe un mensaje a un amigo sobre tu nueva vivienda (mínimo 25 palabras).",
+      "answers": [
+        "Hallo Paul, ich habe eine neue Wohnung! Sie ist im zweiten Stock. Sie hat drei Zimmer: ein Wohnzimmer, ein Schlafzimmer und ein Arbeitszimmer. Die Küche ist modern. Wir haben keinen Balkon, aber einen Garten. Die Miete ist 800 Euro."
+      ],
+      "options": [],
+      "explanation": "Modelo de mensaje: Hallo …, ich habe eine neue Wohnung! Después: piso, Zimmer, cocina, Balkon/Garten y alquiler.",
+      "speech": "Hallo Paul, ich habe eine neue Wohnung! Sie ist im zweiten Stock. Sie hat drei Zimmer: ein Wohnzimmer, ein Schlafzimmer und ein Arbeitszimmer. Die Küche ist modern. Wir haben keinen Balkon, aber einen Garten. Die Miete ist 800 Euro.",
+      "errorType": "frase",
+      "minWords": 25,
+      "start": "Hallo ",
+      "label": "Escribir: mensaje a un amigo"
+    }
+  ]
+}

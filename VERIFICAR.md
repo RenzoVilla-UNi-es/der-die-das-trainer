@@ -54,6 +54,29 @@ Abreviaturas contrastadas el 10-12-2026 con glosarios universitarios de búsqued
 | KM, WM, ZKB | Añadidas porque son necesarias para leer el precio y la distribución; no venían en la lista inicial. |
 | Ejercicio 22 del libro | No se copió su anuncio; los anuncios de práctica son propios. |
 
+### Ampliación de vivienda (lecciones 22–32 y vivienda.json, 11-12-2026)
+
+**Qué se comprobó y cómo.** Los 20 sustantivos nuevos se contrastaron uno por uno con Wiktionary alemán (artículo y plural en la tabla de declinación) y quedaron en data/sources.json con `grammar = "source-matched"`. Para **Stock** la tabla de Wiktionary corresponde a otra acepción (bastón, plural Stöcke), así que se usó el [Duden, Stock (Etage)](https://www.duden.de/rechtschreibung/Stock_Etage): «Stockwerk über dem Erdgeschoss»; con número el plural no cambia («drei Stock hoch»). Nebenkosten solo se usa en plural.
+
+Las frases de las lecciones son propias y se revisaron editorialmente: casos, conjugación, orden del verbo y mayúsculas. **No se buscó cada frase en el Duden**: el Duden documenta palabras, no frases. Una revisión automática recorrió las 240 tarjetas nuevas respondiendo la solución y comprobó que la app las acepta. Durante la revisión se corrigió «für Herr» → «für Herrn und Frau Weber».
+
+| Asunto | Decisión actual y punto a confirmar |
+| --- | --- |
+| Stock sin plural | Se marca singularOnly y se explica «drei Stock hoch» y die Stockwerke. Confirmar si el curso prefiere enseñar solo Stockwerk/Etage para el plural. |
+| Erdgeschoss y «erster Stock» | Se explica que im ersten Stock en Perú se llama «segundo piso». Confirmar la explicación con la profesora. |
+| Wie frente a Was | Se enseña Wie ist Ihre Adresse / Telefonnummer y Wie heißen Sie. «Was ist Ihre Adresse?» se marca como error de nivel A1, aunque se oye en la calle. Confirmar el criterio del curso. |
+| Asienladen | Se usa porque venía en tu lista. En el uso diario también se dice Asialaden o Asia-Laden. Confirmar la forma del libro. |
+| Familie + verbo | Familie Teles hat/wohnt (singular). Herr und Frau Badora suchen (plural). Confirmar que el curso no admite el plural con Familie. |
+| Ich finde, der Tisch ist schön | Se acepta también con coma como corrección de «Ich finde der Tisch ist schön». El objetivo de la lección es la forma con acusativo. |
+| Opuestos | interessant ↔ langweilig, alt ↔ neu/modern, teuer ↔ billig/günstig. Confirmar si el curso usa uninteressant o preiswert. |
+| Pronunciación de colores | «guelp», «vais» y «shvarts» son aproximaciones para hispanohablantes, no fonética exacta. Usa siempre el audio. |
+| Textos para escuchar | Se leen con la voz alemana del sistema: la calidad depende del teléfono. Los ordinales se escriben en letras para que la voz no lea «1.» como «eins». |
+| Bloques «Gestern habe ich…» | Se presentan como frases fijas sin explicar el Perfekt. Se aceptan «Gestern habe ich…» y «Ich habe gestern…». Confirmar cuándo se estudia el pasado. |
+| Revisión automática de la redacción | Solo detecta errores frecuentes con listas cerradas: ein/eine/einen con las palabras de vivienda, mayúsculas de sustantivos conocidos, adjetivos y números en minúscula, Zimmer contados, punto final y algunas faltas de ortografía. **No detecta**: nombres de ciudad en minúscula, un punto que falta antes de «meine» en minúscula, orden del verbo ni conjugación. No sustituye a la corrección de la profesora. |
+| Nombres de personas | Ramos, Weber, Jonas, Novak, Kaya, Lindner, Ahmadi, Schulz, Moreno y Tomás son inventados. Badora y Teles vienen de tu lista. Los anuncios, textos y direcciones son ficticios. |
+
+**Imágenes nuevas.** Las 20 palabras de vivienda tienen por ahora un dibujo SVG propio con el mismo estilo de líneas que los dibujos de respaldo, y emoji si falla. Todavía no tienen foto de estilo fotográfico. Para los conceptos abstractos (Stock, Stockwerk, Adresse, Hausnummer, Postleitzahl, Vorwahl, Miete, Nebenkosten) el dibujo es una asociación y lleva una aclaración en español (imageContext). Comprobar con un estudiante que Stock (un nivel señalado) y Stockwerk (edificio con niveles) se distinguen.
+
 ## Imágenes posiblemente ambiguas
 
 Las 115 tarjetas utilizan ahora imágenes generadas de aspecto fotográfico, con fondo despejado y tonos naturales. Son 113 imágenes diferentes: Kuli/Kugelschreiber comparten el bolígrafo y Kunde/Kundin comparten una asociación de compra. No proceden de una cámara ni del libro. Los prompts se conservan en scripts/photo-prompts.json. Se mantienen los 115 SVG originales como respaldo y después se usa el emoji si también falla el dibujo.

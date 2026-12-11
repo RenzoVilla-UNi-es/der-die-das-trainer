@@ -25,8 +25,8 @@ El servidor también escucha en la red local. HTTP por LAN sirve para ver el dis
 
 ## Qué incluye
 
-- 115 sustantivos, de los que 80 son de casa y aula, con imágenes generadas de estilo fotográfico en JPEG de 512 × 512. SVG originales y emojis como respaldo. Paquetes adicionales de trabajo, ciudad, comida y tiempo.
-- 21 lecciones y 531 ejercicios propios (incluye abreviaturas de anuncios de vivienda), además de las tarjetas dinámicas de nombre/artículo y plural. 19 verbos con las seis formas del presente.
+- 135 sustantivos, de los que 80 son de casa y aula. Los 115 originales tienen imágenes generadas de estilo fotográfico en JPEG de 512 × 512; los 20 de vivienda, por ahora, un dibujo SVG. SVG y emojis como respaldo. Paquetes adicionales de trabajo, ciudad, comida, tiempo y vivienda.
+- 32 lecciones y 771 ejercicios propios (incluye abreviaturas de anuncios de vivienda y el bloque de vivienda 22–32), además de las tarjetas dinámicas de nombre/artículo y plural. 19 verbos con las seis formas del presente.
 - Cuatro fases, con seis escalones dentro de la tercera. Cada puerta se abre con al menos 8/10 en el mini-examen anterior. Un examen incompleto no desbloquea nada. El examen mezclado utiliza lo desbloqueado.
 - Sustantivos: identificar el objeto con cuatro opciones o escritura, elegir artículo, ver siempre la corrección con plural, traducción, ejemplo y regla. Pistas progresivas al escribir. Plurales en tarjetas separadas.
 - Verbos: significado antes de conjugación, comenzando por sein/haben; selector dentro de su lección. Frases para ordenar, preguntas, negación, acusativo introductorio, formularios ficticios y mensajes con huecos.
@@ -39,7 +39,29 @@ El servidor también escucha en la red local. HTTP por LAN sirve para ver el dis
 - Al publicar una versión nueva, la app avisa con un botón «Actualizar» (fuera de las sesiones).
 - Sin analítica ni recursos de terceros. La síntesis de voz es del sistema y su implementación puede utilizar servicios de voz del dispositivo.
 
-La fase 4 usa modelos y respuestas delimitadas, no evalúa redacción libre. **A2/B1 y simulacros DTZ aún no están incluidos**. [TEMARIO.md](TEMARIO.md) detalla lo cubierto y [VERIFICAR.md](VERIFICAR.md) separa las fuentes de las dudas.
+La fase 4 usa modelos y respuestas delimitadas. La redacción de la lección 31 tiene una revisión automática de errores frecuentes, que no sustituye a la profesora. **A2/B1 y simulacros DTZ aún no están incluidos**. [TEMARIO.md](TEMARIO.md) detalla lo cubierto y [VERIFICAR.md](VERIFICAR.md) separa las fuentes de las dudas.
+
+## Novedades: lecciones 22–32 (vivienda)
+
+Once lecciones nuevas, registradas en data/catalog.json. Cada una entra sola en la práctica, en el mini-examen de su fase y en el examen mezclado:
+
+| Lección | Fase | Qué practica |
+| --- | --- | --- |
+| 22 · Acusativo completo | 3f | den/einen/keinen; das/die/plural sin cambio; sein frente a kaufen/brauchen; Wer? frente a Wen?; «Den Tisch kauft die Familie»; trampa «einen Handy» |
+| 23 · Verbos con cada persona | 3a | haben, arbeiten, finden, sprechen…; Meine Frau und ich = wir; Familie Teles = sie (singular) |
+| 24 · Preguntas y respuestas | 3c | de la respuesta a la pregunta; W-Frage o Ja/Nein; Wie ist Ihre Adresse?; auch kein |
+| 25 · Edificio | 4 | Erdgeschoss, Stock, Dachgeschoss; panel de timbres dibujado; Stockwerk frente a Wohnung; es gibt |
+| 26 · Buscar vivienda | 4 | blogs de familias (ahora frente a lo que buscan), in der Nähe von, emparejar anuncios |
+| 27 · Adjetivos y opiniones | 4 | contrarios con un-, Ich finde den Sessel kitschig, escala de valoración |
+| 28 · Colores | 1 | círculo de color: elegir, escribir y solo escuchar |
+| 29 · Escuchar | 4 | tres textos con audio (Escuchar / Más lento), Richtig/Falsch y transcripción al final |
+| 30 · Mayúsculas y signos | 1 | corregir mayúsculas, Sie, punto o signo de interrogación; aquí cuentan mayúsculas y signos |
+| 31 · Mi vivienda | 4 | huecos guiados y tres redacciones con revisión automática y versión corregida |
+| 32 · Frases útiles | 4 | preguntas para visitar un piso, ein bisschen, bloques fijos «Gestern habe ich…» |
+
+También hay 20 sustantivos nuevos en data/nouns/vivienda.json (de Schreibtisch a Arbeitszimmer), con artículo, plural, regla y dibujo; Stock no tiene plural y Nebenkosten solo existe en plural. No cambia el diseño: solo se añadieron los elementos visuales que necesitan estas tarjetas (círculo de color, timbres, texto para leer, transcripción y cuadro de redacción). Lo que conviene revisar con la profesora está en [VERIFICAR.md](VERIFICAR.md).
+
+No hace falta copiar nada a public/: GitHub Pages publica la carpeta raíz. public/ solo lo genera `scripts/prepare-pages.mjs` para la opción de Cloudflare y está en .gitignore.
 
 ## Instalar y usar offline
 
@@ -60,7 +82,7 @@ npm.cmd test
 
 Las dependencias son solo para desarrollo/pruebas. Chromium usa tamaño móvil; no equivale a un iPhone físico. Las pruebas silencian la voz nativa para no depender del audio instalado. El servidor se inicia automáticamente si no está abierto.
 
-Check valida JSON, campos, artículos, plurales, duplicados, imágenes, opciones/respuestas, claves de interfaz y tamaño suficiente de los exámenes. El navegador comprueba los tres pasos, pistas, errores persistentes, puertas de las cuatro fases, conjugación, fotos/JSON y una recarga con la red realmente desconectada. `node scripts/preview.mjs` guarda capturas móviles en test-results/previews si el servidor está abierto.
+Check valida JSON, campos, elementos visuales, transcripciones, artículos, plurales, duplicados, imágenes, opciones/respuestas, claves de interfaz y tamaño suficiente de los exámenes. El navegador comprueba los tres pasos, pistas, errores persistentes, puertas de las cuatro fases, conjugación, fotos/JSON, una recarga con la red realmente desconectada, que las lecciones 22–32 cargan y se practican, el panel de timbres (cuatro filas, ático arriba, planta baja abajo) y la revisión de la redacción. `node scripts/preview.mjs` guarda capturas móviles en test-results/previews si el servidor está abierto.
 
 ## Cloudflare Pages desde GitHub
 
@@ -91,7 +113,7 @@ El comando solo copia los archivos estáticos públicos: **no compila** ni neces
 
 Guías consultadas el 10-12-2026: [Static HTML en Pages](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/) y [conexión con GitHub](https://developers.cloudflare.com/pages/get-started/git-integration/). Cloudflare también ofrece Workers; selecciona expresamente Pages para seguir estos pasos.
 
-No se ha creado un repositorio remoto ni publicado desde este equipo: la entrega está preparada para esos pasos en tus cuentas.
+Es una alternativa: la app ya está publicada con GitHub Pages (arriba).
 
 ## Ampliar sin saber alemán
 
@@ -111,4 +133,4 @@ Los scripts Python create-*.py son herramientas opcionales utilizadas para crear
 
 ## Validación de esta entrega
 
-El 10-12-2026: check correcto para 115 sustantivos, 498 ejercicios y 19 verbos; **8 pruebas de navegador aprobadas** en 22,3 segundos. Se comprobó el umbral 8/10, el bloqueo con 7/10 o examen incompleto, las cuatro fases, repaso de errores, fotos/JSON y recarga offline. Las pruebas detectan excepciones y mensajes de error en la consola. Los colores de artículos/plural y texto secundario superan 4,5:1 sobre el fondo principal. La revisión docente y el iPhone físico siguen pendientes según VERIFICAR.md.
+El 11-12-2026: check correcto para 135 sustantivos, 771 ejercicios y 19 verbos; **19 pruebas aprobadas** (13 de navegador y 6 de lógica). Las 240 tarjetas nuevas se respondieron una por una en el navegador y todas se aceptan sin errores de consola. Se comprobaron el umbral 8/10, el bloqueo con 7/10 o examen incompleto, las cuatro fases, repaso de errores, fotos/JSON y recarga offline. La revisión docente y el iPhone físico siguen pendientes según VERIFICAR.md.

@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 import {readFile} from 'node:fs/promises';
-import {initialState,matches,updateLeitner,parseClassList,currentStreak,reviewOrder,dayKey} from '../js/core.js';
+import {initialState,matches,updateLeitner,parseClassList,currentStreak,reviewOrder,dayKey,reviewWriting} from '../js/core.js';
 const catalog=JSON.parse(await readFile('data/catalog.json','utf8'));
 const nouns=(await Promise.all(catalog.nounFiles.map(async f=>JSON.parse(await readFile(f,'utf8'))))).flat();
 const lessons=await Promise.all(catalog.lessonFiles.map(async f=>JSON.parse(await readFile(f,'utf8'))));
@@ -28,11 +28,13 @@ async function answerCurrent(page,wrong=false){
   const plural=nouns.find(w=>heading===`¿Cuál es el plural de «${w.word}»?`);
   if(plural){const value=wrong?(await page.locator('[data-action="answer"]').allTextContents()).find(x=>!plural.pluralForms.includes(x)):plural.plural;await page.locator('[data-action="answer"]').filter({hasText:new RegExp('^'+value+'$')}).click();}
   else{
-   const available=await page.locator('[data-action="answer"]').allTextContents();let card=[...cards.values()].find(c=>c.prompt===heading&&(c.type!=='choice'||c.answers.some(a=>available.includes(a))));
-   if(card?.type==='order'){const actual=(await page.locator('[data-action="token"]').allTextContents()).sort().join('|');card=[...cards.values()].find(c=>c.type==='order'&&[...c.tokens].sort().join('|')===actual);}
+   const available=await page.locator('[data-action="answer"]').allTextContents();const tagged=page.locator('.study-card[data-card]');
+   let card=await tagged.count()?cards.get(await tagged.getAttribute('data-card')):[...cards.values()].find(c=>c.prompt===heading&&(c.type!=='choice'||c.answers.some(a=>available.includes(a))));
+   if(card?.type==='order'&&!await tagged.count()){const actual=(await page.locator('[data-action="token"]').allTextContents()).sort().join('|');card=[...cards.values()].find(c=>c.type==='order'&&[...c.tokens].sort().join('|')===actual);}
    if(!card)throw Error('Enunciado desconocido: '+heading);
    if(card.type==='choice'){const value=wrong?available.find(x=>!card.answers.includes(x)):card.answers[0];await page.locator(`[data-action="answer"]`).filter({hasText:new RegExp('^'+value.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'$')}).click();}
    else if(card.type==='order'){for(const token of card.tokens){await page.locator('[data-action="token"]:not([disabled])').filter({hasText:new RegExp('^'+token.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'$')}).first().click();}await page.locator('[data-action="order-check"]').click();}
+   else if(card.type==='writing'){await page.locator('#writing-input').fill(wrong?'ich wohne in lima':card.answers[0]);await page.locator('[data-action="submit"]').click();}
    else{await page.locator('#answer-input').fill(wrong?'respuesta incorrecta':card.answers[0]);await page.locator('[data-action="submit"]').click();}
   }
  }
@@ -125,4 +127,50 @@ test('offline real: recarga y práctica con todas las imágenes y lecciones en c
  await page.locator('[data-action="nouns"]').click();await expect(page.locator('[data-photo] img')).toBeVisible();await expect.poll(()=>page.locator('[data-photo] img').evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);await answerCurrent(page);await page.locator('[data-action="finish"]').click();
  for(const id of ['11-verbos','13-orden','18-formularios']){await page.goto('/#lesson/'+id);await page.locator('[data-action="lesson-start"]').click();await answerCurrent(page);await page.locator('[data-action="finish"]').click();}
  const counts=await page.evaluate(async()=>{const key=(await caches.keys()).find(k=>k.startsWith('ddd-trainer-'));const cache=await caches.open(key);return (await cache.keys()).length;});expect(counts).toBeGreaterThan(150);expect(errors).toEqual([]);
+});
+
+async function focusCard(page,lessonId,cardId){
+ // Todas las tarjetas de la lección salvo una quedan para más adelante: la práctica empieza justo con esa.
+ const state=initialState();for(const s of catalog.stages)if(s.id!=='p4')state.exams[s.id]={passed:true,score:8};
+ for(const c of lessons.find(l=>l.id===lessonId).cards)if(c.id!==cardId)state.cards[c.id]={box:1,due:9e15,correct:0,total:0};
+ await page.addInitScript(saved=>localStorage.setItem('ddd-trainer-v1',JSON.stringify({state:saved,words:[]})),state);
+ await boot(page);await page.goto('/#lesson/'+lessonId);await page.locator('[data-action="lesson-start"]').click();
+ await expect(page.locator(`.study-card[data-card="${cardId}"]`)).toBeVisible();
+}
+const newLessons=['22-acusativo-completo','23-verbos-personas','24-preguntas-respuestas','25-mehrfamilienhaus','26-wohnung-suchen','27-adjetivos-opinion','28-farben','29-horen','30-mayusculas-puntuacion','31-meine-wohnung','32-frases-utiles'];
+test('las lecciones 22–32 están en el catálogo, cargan y se pueden practicar',async({page})=>{
+ test.setTimeout(120000);
+ for(const id of newLessons)expect(catalog.lessonFiles).toContain(`data/lessons/${id}.json`);
+ await seed(page,'p4');await boot(page);
+ for(const id of newLessons){
+  await page.goto('/#lesson/'+id);await expect(page.locator('.notes')).toBeVisible();await page.locator('[data-action="lesson-start"]').click();
+  for(let i=0;i<3;i++){await answerCurrent(page);await expect(page.locator('.feedback')).toContainText('¡Bien!');if(i<2)await page.locator('[data-action="next"]').click();}
+  await page.locator('[data-action="finish"]').click();
+ }
+});
+test('panel de timbres: cuatro filas, ático arriba y planta baja abajo',async({page})=>{
+ await focusCard(page,'25-mehrfamilienhaus','25-mehrfamilienhaus-001');
+ const bells=page.locator('.bells');await expect(bells).toBeVisible();await expect(bells.locator('.bell-row')).toHaveCount(4);
+ await expect(bells.locator('.bell-row').first()).toContainText('Kaya');await expect(bells.locator('.bell-row').last()).toContainText('Schulz');await expect(bells.locator('.bell-row').last()).toContainText('Moreno');
+ const box=async name=>(await bells.getByText(name,{exact:true}).boundingBox());
+ expect((await box('Schulz')).x).toBeLessThan((await box('Moreno')).x);expect((await box('Kaya')).y).toBeLessThan((await box('Schulz')).y);
+ await page.locator('[data-action="answer"]').filter({hasText:/^Familie Schulz$/}).click();
+ await expect(page.locator('.feedback')).toContainText('¡Bien!');await expect(page.locator('.rule, .explanation, .correction').first()).toContainText('Erdgeschoss');
+});
+test('redacción guiada: corrige los errores y acepta el modelo',async({page})=>{
+ const model=cards.get('31-meine-014').answers[0];
+ expect(reviewWriting(model,25).issues).toEqual([]);
+ const flawed=reviewWriting('ich wohne in Lima, im Dritten stock. Meine wohnnung ist Hell. Sie hat 2 Zimmer: ein Wohnzimmer, ein Küche und ein Bad. Wir haben ein Balkon',0);
+ expect(flawed.corrected).toContain('im dritten Stock');expect(flawed.corrected).toContain('eine Küche');expect(flawed.corrected).toContain('einen Balkon');expect(flawed.corrected).toContain('Sie hat 1 Zimmer');expect(flawed.corrected.endsWith('.')).toBe(true);
+ await focusCard(page,'31-meine-wohnung','31-meine-014');
+ await expect(page.locator('#writing-input')).toHaveValue('Ich wohne in ');
+ await page.locator('#writing-input').fill('Ich wohne in Lima, im dritten Stock. Meine Wohnung ist hell. Sie hat zwei Zimmer: ein Wohnzimmer, ein Schlafzimmer und ein Küche. Wir haben ein Balkon. Die Küche ist klein und modern');
+ await page.locator('[data-action="submit"]').click();
+ const review=page.locator('.writing-review');await expect(review).toBeVisible();await expect(review).toContainText('eine Küche');await expect(review).toContainText('einen Balkon');await expect(review).toContainText(model);
+});
+test('signos exactos y colores: mayúsculas y puntuación cuentan solo donde se pide',()=>{
+ expect(matches('Wie wohnen Sie?',['Wie wohnen Sie?'],false,true)).toBe(true);expect(matches('wie wohnen Sie?',['Wie wohnen Sie?'],false,true)).toBe(false);expect(matches('Wie wohnen Sie.',['Wie wohnen Sie?'],false,true)).toBe(false);
+ expect(matches('Wie wohnen Sie ?',['Wie wohnen Sie?'],false,true)).toBe(true);expect(matches('wie wohnen sie',['Wie wohnen Sie?'])).toBe(true);
+ for(const c of lessons.find(l=>l.id==='28-farben').cards)if(c.visual)expect(c.visual.color).toMatch(/^#[0-9a-f]{6}$/i);
+ for(const c of lessons.find(l=>l.id==='29-horen').cards){expect(c.listen).toBeTruthy();expect(c.transcript).toBe(c.listen);expect(c.options).toEqual(['Richtig','Falsch']);}
 });

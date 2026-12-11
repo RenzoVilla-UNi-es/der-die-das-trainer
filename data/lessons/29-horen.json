@@ -1,0 +1,260 @@
+{
+  "id": "29-horen",
+  "title": "Escuchar: textos de vivienda",
+  "stage": "p4",
+  "notes": "Escucha el texto sin leerlo. Pulsa «Escuchar» para repetirlo y «Más lento» para oírlo despacio. En Ajustes puedes cambiar la velocidad normal (0,7 · 0,85 · 1,0).\n\nDespués decide si la frase es Richtig (correcta) o Falsch (falsa). Las frases falsas cambian un solo detalle:\n• un número (zwei / drei, 40 / 50),\n• kein / keine (tener o no tener),\n• aber (pero): lo que viene después de aber es lo que sí hay,\n• Stockwerke (niveles) / Wohnungen (viviendas),\n• jetzt (ahora) / suchen, brauchen (lo que quieren).\n\nAl responder verás el texto completo y la explicación.",
+  "cards": [
+    {
+      "id": "29-horen-001",
+      "type": "choice",
+      "prompt": "Escucha el texto 1. Richtig oder falsch: «Sie wohnen in Hannover.»",
+      "answers": [
+        "Richtig"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Richtig. «Meine Frau und ich wohnen in Hannover.» Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Sie wohnen in Hannover.",
+      "errorType": "frase",
+      "listen": "Meine Frau und ich wohnen in Hannover, in der Südstraße 17. Wir haben eine 3-Zimmer-Wohnung. Das Haus hat zwei Stockwerke und drei Wohnungen. Wir wohnen im ersten Stock. Sie hat keine Terrasse, aber einen Balkon.",
+      "transcript": "Meine Frau und ich wohnen in Hannover, in der Südstraße 17. Wir haben eine 3-Zimmer-Wohnung. Das Haus hat zwei Stockwerke und drei Wohnungen. Wir wohnen im ersten Stock. Sie hat keine Terrasse, aber einen Balkon.",
+      "label": "Hören 1: Hannover"
+    },
+    {
+      "id": "29-horen-002",
+      "type": "choice",
+      "prompt": "Escucha el texto 1. Richtig oder falsch: «Die Wohnung hat zwei Zimmer.»",
+      "answers": [
+        "Falsch"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Falsch. Es una 3-Zimmer-Wohnung: tres Zimmer. «zwei» aparece, pero con Stockwerke. Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Die Wohnung hat zwei Zimmer.",
+      "errorType": "frase",
+      "listen": "Meine Frau und ich wohnen in Hannover, in der Südstraße 17. Wir haben eine 3-Zimmer-Wohnung. Das Haus hat zwei Stockwerke und drei Wohnungen. Wir wohnen im ersten Stock. Sie hat keine Terrasse, aber einen Balkon.",
+      "transcript": "Meine Frau und ich wohnen in Hannover, in der Südstraße 17. Wir haben eine 3-Zimmer-Wohnung. Das Haus hat zwei Stockwerke und drei Wohnungen. Wir wohnen im ersten Stock. Sie hat keine Terrasse, aber einen Balkon.",
+      "label": "Hören 1: Zimmer"
+    },
+    {
+      "id": "29-horen-003",
+      "type": "choice",
+      "prompt": "Escucha el texto 1. Richtig oder falsch: «Das Haus hat drei Stockwerke.»",
+      "answers": [
+        "Falsch"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Falsch. El edificio tiene zwei Stockwerke (niveles) y drei Wohnungen (viviendas). Se cambiaron los números. Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Das Haus hat drei Stockwerke.",
+      "errorType": "frase",
+      "listen": "Meine Frau und ich wohnen in Hannover, in der Südstraße 17. Wir haben eine 3-Zimmer-Wohnung. Das Haus hat zwei Stockwerke und drei Wohnungen. Wir wohnen im ersten Stock. Sie hat keine Terrasse, aber einen Balkon.",
+      "transcript": "Meine Frau und ich wohnen in Hannover, in der Südstraße 17. Wir haben eine 3-Zimmer-Wohnung. Das Haus hat zwei Stockwerke und drei Wohnungen. Wir wohnen im ersten Stock. Sie hat keine Terrasse, aber einen Balkon.",
+      "label": "Hören 1: Stockwerke"
+    },
+    {
+      "id": "29-horen-004",
+      "type": "choice",
+      "prompt": "Escucha el texto 1. Richtig oder falsch: «Die Wohnung hat einen Balkon.»",
+      "answers": [
+        "Richtig"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Richtig. «keine Terrasse, aber einen Balkon»: después de aber viene lo que sí tienen. Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Die Wohnung hat einen Balkon.",
+      "errorType": "frase",
+      "listen": "Meine Frau und ich wohnen in Hannover, in der Südstraße 17. Wir haben eine 3-Zimmer-Wohnung. Das Haus hat zwei Stockwerke und drei Wohnungen. Wir wohnen im ersten Stock. Sie hat keine Terrasse, aber einen Balkon.",
+      "transcript": "Meine Frau und ich wohnen in Hannover, in der Südstraße 17. Wir haben eine 3-Zimmer-Wohnung. Das Haus hat zwei Stockwerke und drei Wohnungen. Wir wohnen im ersten Stock. Sie hat keine Terrasse, aber einen Balkon.",
+      "label": "Hören 1: Balkon"
+    },
+    {
+      "id": "29-horen-005",
+      "type": "choice",
+      "prompt": "Escucha el texto 1. Richtig oder falsch: «Die Wohnung hat eine Terrasse.»",
+      "answers": [
+        "Falsch"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Falsch. «Sie hat keine Terrasse»: keine = no tiene. Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Die Wohnung hat eine Terrasse.",
+      "errorType": "frase",
+      "listen": "Meine Frau und ich wohnen in Hannover, in der Südstraße 17. Wir haben eine 3-Zimmer-Wohnung. Das Haus hat zwei Stockwerke und drei Wohnungen. Wir wohnen im ersten Stock. Sie hat keine Terrasse, aber einen Balkon.",
+      "transcript": "Meine Frau und ich wohnen in Hannover, in der Südstraße 17. Wir haben eine 3-Zimmer-Wohnung. Das Haus hat zwei Stockwerke und drei Wohnungen. Wir wohnen im ersten Stock. Sie hat keine Terrasse, aber einen Balkon.",
+      "label": "Hören 1: Terrasse"
+    },
+    {
+      "id": "29-horen-006",
+      "type": "choice",
+      "prompt": "Escucha el texto 2. Richtig oder falsch: «Tomás wohnt im ersten Stock.»",
+      "answers": [
+        "Falsch"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Falsch. Vive im Erdgeschoss (planta baja), no en el primer piso. Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Tomás wohnt im ersten Stock.",
+      "errorType": "frase",
+      "listen": "Hallo, ich bin Tomás. Ich wohne in Bonn, in der Bergstraße 4. Meine Wohnung ist im Erdgeschoss. Sie ist klein, nur 40 Quadratmeter, aber sehr hell. Die Miete ist 520 Euro ohne Nebenkosten. Einen Garten habe ich nicht.",
+      "transcript": "Hallo, ich bin Tomás. Ich wohne in Bonn, in der Bergstraße 4. Meine Wohnung ist im Erdgeschoss. Sie ist klein, nur 40 Quadratmeter, aber sehr hell. Die Miete ist 520 Euro ohne Nebenkosten. Einen Garten habe ich nicht.",
+      "label": "Hören 2: Stock"
+    },
+    {
+      "id": "29-horen-007",
+      "type": "choice",
+      "prompt": "Escucha el texto 2. Richtig oder falsch: «Die Wohnung ist 40 Quadratmeter groß.»",
+      "answers": [
+        "Richtig"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Richtig. «nur 40 Quadratmeter»: solo 40 m². Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Die Wohnung ist 40 Quadratmeter groß.",
+      "errorType": "frase",
+      "listen": "Hallo, ich bin Tomás. Ich wohne in Bonn, in der Bergstraße 4. Meine Wohnung ist im Erdgeschoss. Sie ist klein, nur 40 Quadratmeter, aber sehr hell. Die Miete ist 520 Euro ohne Nebenkosten. Einen Garten habe ich nicht.",
+      "transcript": "Hallo, ich bin Tomás. Ich wohne in Bonn, in der Bergstraße 4. Meine Wohnung ist im Erdgeschoss. Sie ist klein, nur 40 Quadratmeter, aber sehr hell. Die Miete ist 520 Euro ohne Nebenkosten. Einen Garten habe ich nicht.",
+      "label": "Hören 2: Quadratmeter"
+    },
+    {
+      "id": "29-horen-008",
+      "type": "choice",
+      "prompt": "Escucha el texto 2. Richtig oder falsch: «Die Miete ist 520 Euro mit Nebenkosten.»",
+      "answers": [
+        "Falsch"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Falsch. Son 520 Euro ohne Nebenkosten (sin gastos). mit = con, ohne = sin. Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Die Miete ist 520 Euro mit Nebenkosten.",
+      "errorType": "frase",
+      "listen": "Hallo, ich bin Tomás. Ich wohne in Bonn, in der Bergstraße 4. Meine Wohnung ist im Erdgeschoss. Sie ist klein, nur 40 Quadratmeter, aber sehr hell. Die Miete ist 520 Euro ohne Nebenkosten. Einen Garten habe ich nicht.",
+      "transcript": "Hallo, ich bin Tomás. Ich wohne in Bonn, in der Bergstraße 4. Meine Wohnung ist im Erdgeschoss. Sie ist klein, nur 40 Quadratmeter, aber sehr hell. Die Miete ist 520 Euro ohne Nebenkosten. Einen Garten habe ich nicht.",
+      "label": "Hören 2: Miete"
+    },
+    {
+      "id": "29-horen-009",
+      "type": "choice",
+      "prompt": "Escucha el texto 2. Richtig oder falsch: «Die Wohnung ist dunkel.»",
+      "answers": [
+        "Falsch"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Falsch. «klein, aber sehr hell»: es luminosa. Después de aber viene lo positivo. Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Die Wohnung ist dunkel.",
+      "errorType": "frase",
+      "listen": "Hallo, ich bin Tomás. Ich wohne in Bonn, in der Bergstraße 4. Meine Wohnung ist im Erdgeschoss. Sie ist klein, nur 40 Quadratmeter, aber sehr hell. Die Miete ist 520 Euro ohne Nebenkosten. Einen Garten habe ich nicht.",
+      "transcript": "Hallo, ich bin Tomás. Ich wohne in Bonn, in der Bergstraße 4. Meine Wohnung ist im Erdgeschoss. Sie ist klein, nur 40 Quadratmeter, aber sehr hell. Die Miete ist 520 Euro ohne Nebenkosten. Einen Garten habe ich nicht.",
+      "label": "Hören 2: hell"
+    },
+    {
+      "id": "29-horen-010",
+      "type": "choice",
+      "prompt": "Escucha el texto 2. Richtig oder falsch: «Tomás hat einen Garten.»",
+      "answers": [
+        "Falsch"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Falsch. «Einen Garten habe ich nicht»: no tiene jardín. La frase empieza con el objeto, pero nicht al final niega. Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Tomás hat einen Garten.",
+      "errorType": "frase",
+      "listen": "Hallo, ich bin Tomás. Ich wohne in Bonn, in der Bergstraße 4. Meine Wohnung ist im Erdgeschoss. Sie ist klein, nur 40 Quadratmeter, aber sehr hell. Die Miete ist 520 Euro ohne Nebenkosten. Einen Garten habe ich nicht.",
+      "transcript": "Hallo, ich bin Tomás. Ich wohne in Bonn, in der Bergstraße 4. Meine Wohnung ist im Erdgeschoss. Sie ist klein, nur 40 Quadratmeter, aber sehr hell. Die Miete ist 520 Euro ohne Nebenkosten. Einen Garten habe ich nicht.",
+      "label": "Hören 2: Garten"
+    },
+    {
+      "id": "29-horen-011",
+      "type": "choice",
+      "prompt": "Escucha el texto 3. Richtig oder falsch: «Familie Novak hat drei Kinder.»",
+      "answers": [
+        "Richtig"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Richtig. «sie haben drei Kinder». Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Familie Novak hat drei Kinder.",
+      "errorType": "frase",
+      "listen": "Familie Novak sucht eine neue Wohnung. Jetzt wohnen sie in Köln, im dritten Stock. Die Wohnung hat zwei Zimmer, aber sie haben drei Kinder. Sie brauchen vier Zimmer und einen Balkon. Ein Auto haben sie nicht. Sie brauchen also keine Garage.",
+      "transcript": "Familie Novak sucht eine neue Wohnung. Jetzt wohnen sie in Köln, im dritten Stock. Die Wohnung hat zwei Zimmer, aber sie haben drei Kinder. Sie brauchen vier Zimmer und einen Balkon. Ein Auto haben sie nicht. Sie brauchen also keine Garage.",
+      "label": "Hören 3: Kinder"
+    },
+    {
+      "id": "29-horen-012",
+      "type": "choice",
+      "prompt": "Escucha el texto 3. Richtig oder falsch: «Die Wohnung hat jetzt vier Zimmer.»",
+      "answers": [
+        "Falsch"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Falsch. Ahora (jetzt) tiene zwei Zimmer. Cuatro es lo que necesitan (brauchen). Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Die Wohnung hat jetzt vier Zimmer.",
+      "errorType": "frase",
+      "listen": "Familie Novak sucht eine neue Wohnung. Jetzt wohnen sie in Köln, im dritten Stock. Die Wohnung hat zwei Zimmer, aber sie haben drei Kinder. Sie brauchen vier Zimmer und einen Balkon. Ein Auto haben sie nicht. Sie brauchen also keine Garage.",
+      "transcript": "Familie Novak sucht eine neue Wohnung. Jetzt wohnen sie in Köln, im dritten Stock. Die Wohnung hat zwei Zimmer, aber sie haben drei Kinder. Sie brauchen vier Zimmer und einen Balkon. Ein Auto haben sie nicht. Sie brauchen also keine Garage.",
+      "label": "Hören 3: Zimmer"
+    },
+    {
+      "id": "29-horen-013",
+      "type": "choice",
+      "prompt": "Escucha el texto 3. Richtig oder falsch: «Sie wohnen jetzt im dritten Stock.»",
+      "answers": [
+        "Richtig"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Richtig. «Jetzt wohnen sie in Köln, im dritten Stock.» Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Sie wohnen jetzt im dritten Stock.",
+      "errorType": "frase",
+      "listen": "Familie Novak sucht eine neue Wohnung. Jetzt wohnen sie in Köln, im dritten Stock. Die Wohnung hat zwei Zimmer, aber sie haben drei Kinder. Sie brauchen vier Zimmer und einen Balkon. Ein Auto haben sie nicht. Sie brauchen also keine Garage.",
+      "transcript": "Familie Novak sucht eine neue Wohnung. Jetzt wohnen sie in Köln, im dritten Stock. Die Wohnung hat zwei Zimmer, aber sie haben drei Kinder. Sie brauchen vier Zimmer und einen Balkon. Ein Auto haben sie nicht. Sie brauchen also keine Garage.",
+      "label": "Hören 3: Stock"
+    },
+    {
+      "id": "29-horen-014",
+      "type": "choice",
+      "prompt": "Escucha el texto 3. Richtig oder falsch: «Sie brauchen eine Garage.»",
+      "answers": [
+        "Falsch"
+      ],
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explanation": "Falsch. No tienen coche: «Sie brauchen also keine Garage». Consejo: al escuchar, atención a los números, a kein/keine y a aber (pero).",
+      "speech": "Sie brauchen eine Garage.",
+      "errorType": "frase",
+      "listen": "Familie Novak sucht eine neue Wohnung. Jetzt wohnen sie in Köln, im dritten Stock. Die Wohnung hat zwei Zimmer, aber sie haben drei Kinder. Sie brauchen vier Zimmer und einen Balkon. Ein Auto haben sie nicht. Sie brauchen also keine Garage.",
+      "transcript": "Familie Novak sucht eine neue Wohnung. Jetzt wohnen sie in Köln, im dritten Stock. Die Wohnung hat zwei Zimmer, aber sie haben drei Kinder. Sie brauchen vier Zimmer und einen Balkon. Ein Auto haben sie nicht. Sie brauchen also keine Garage.",
+      "label": "Hören 3: Garage"
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "id": "25-mehrfamilienhaus",
+  "title": "Edificio: pisos, timbres y es gibt",
+  "stage": "p4",
+  "notes": "Un Mehrfamilienhaus es un edificio con varias viviendas. Los pisos se cuentan desde abajo:\n• Erdgeschoss (EG): planta baja, a nivel del suelo. NO es el primer piso.\n• im ersten Stock: el primer piso encima de la planta baja (en Perú: segundo piso).\n• im zweiten / dritten Stock.\n• Dachgeschoss: bajo el techo, ganz oben (arriba del todo).\n\nlinks = izquierda · rechts = derecha · oben = arriba · unten = abajo.\n\nStockwerk = nivel del edificio. Wohnung = vivienda de una familia. Das Haus hat 2 Stockwerke und 3 Wohnungen: 2 niveles, 3 viviendas.\n\nes gibt + acusativo presenta algo que existe: Es gibt einen Asienladen, ein Café, eine Bäckerei. No cambia en plural: Es gibt zwei Supermärkte.\nPara ubicar algo concreto se usa ist: Der Supermarkt ist links.\n\nEn el panel de timbres, la fila de abajo es el Erdgeschoss.",
+  "cards": [
+    {
+      "id": "25-mehrfamilienhaus-001",
+      "type": "choice",
+      "prompt": "Mira los timbres. Wer wohnt unten links?",
+      "answers": [
+        "Familie Schulz"
+      ],
+      "options": [
+        "Familie Schulz",
+        "Familie Lindner",
+        "Familie Moreno",
+        "Familie Novak"
+      ],
+      "explanation": "unten = abajo: la fila de abajo es el Erdgeschoss. links = izquierda → Schulz.",
+      "speech": "Familie Schulz wohnt unten links, im Erdgeschoss.",
+      "errorType": "frase",
+      "visual": {
+        "type": "bells",
+        "rows": [
+          {
+            "left": "Kaya",
+            "right": null
+          },
+          {
+            "left": "Novak",
+            "right": "Badora"
+          },
+          {
+            "left": "Lindner",
+            "right": "Ahmadi"
+          },
+          {
+            "left": "Schulz",
+            "right": "Moreno"
+          }
+        ]
+      }
+    },
+    {
+      "id": "25-mehrfamilienhaus-002",
+      "type": "choice",
+      "prompt": "Mira los timbres. Wer wohnt im zweiten Stock rechts?",
+      "answers": [
+        "Familie Badora"
+      ],
+      "options": [
+        "Familie Badora",
+        "Familie Ahmadi",
+        "Familie Novak",
+        "Familie Moreno"
+      ],
+      "explanation": "Cuenta desde abajo: Erdgeschoss (fila 1), 1. Stock (fila 2), 2. Stock (fila 3). El Erdgeschoss no cuenta como primer piso. rechts = derecha → Badora.",
+      "speech": "Familie Badora wohnt im zweiten Stock rechts.",
+      "errorType": "frase",
+      "visual": {
+        "type": "bells",
+        "rows": [
+          {
+            "left": "Kaya",
+            "right": null
+          },
+          {
+            "left": "Novak",
+            "right": "Badora"
+          },
+          {
+            "left": "Lindner",
+            "right": "Ahmadi"
+          },
+          {
+            "left": "Schulz",
+            "right": "Moreno"
+          }
+        ]
+      }
+    },
+    {
+      "id": "25-mehrfamilienhaus-003",
+      "type": "choice",
+      "prompt": "Mira los timbres. Wer wohnt im ersten Stock links?",
+      "answers": [
+        "Familie Lindner"
+      ],
+      "options": [
+        "Familie Lindner",
+        "Familie Schulz",
+        "Familie Novak",
+        "Familie Ahmadi"
+      ],
+      "explanation": "Fila de abajo = Erdgeschoss (Schulz). La siguiente = erster Stock → links: Lindner. Trampa: pensar que la fila de abajo es el primer piso.",
+      "speech": "Familie Lindner wohnt im ersten Stock links.",
+      "errorType": "frase",
+      "visual": {
+        "type": "bells",
+        "rows": [
+          {
+            "left": "Kaya",
+            "right": null
+          },
+          {
+            "left": "Novak",
+            "right": "Badora"
+          },
+          {
+            "left": "Lindner",
+            "right": "Ahmadi"
+          },
+          {
+            "left": "Schulz",
+            "right": "Moreno"
+          }
+        ]
+      }
+    },
+    {
+      "id": "25-mehrfamilienhaus-004",
+      "type": "choice",
+      "prompt": "Mira los timbres. Wer wohnt ganz oben?",
+      "answers": [
+        "Frau Kaya"
+      ],
+      "options": [
+        "Frau Kaya",
+        "Familie Novak",
+        "Familie Badora",
+        "Familie Schulz"
+      ],
+      "explanation": "ganz oben = arriba del todo: el Dachgeschoss, bajo el techo. Allí solo hay un timbre.",
+      "speech": "Frau Kaya wohnt ganz oben, im Dachgeschoss.",
+      "errorType": "frase",
+      "visual": {
+        "type": "bells",
+        "rows": [
+          {
+            "left": "Kaya",
+            "right": null
+          },
+          {
+            "left": "Novak",
+            "right": "Badora"
+          },
+          {
+            "left": "Lindner",
+            "right": "Ahmadi"
+          },
+          {
+            "left": "Schulz",
+            "right": "Moreno"
+          }
+        ]
+      }
+    },
+    {
+      "id": "25-mehrfamilienhaus-005",
+      "type": "choice",
+      "prompt": "Mira los timbres. Wo wohnt Familie Moreno?",
+      "answers": [
+        "im Erdgeschoss rechts"
+      ],
+      "options": [
+        "im Erdgeschoss rechts",
+        "im ersten Stock rechts",
+        "im Erdgeschoss links",
+        "im Dachgeschoss"
+      ],
+      "explanation": "Moreno está en la fila de abajo (Erdgeschoss), a la derecha (rechts).",
+      "speech": "Familie Moreno wohnt im Erdgeschoss rechts.",
+      "errorType": "frase",
+      "visual": {
+        "type": "bells",
+        "rows": [
+          {
+            "left": "Kaya",
+            "right": null
+          },
+          {
+            "left": "Novak",
+            "right": "Badora"
+          },
+          {
+            "left": "Lindner",
+            "right": "Ahmadi"
+          },
+          {
+            "left": "Schulz",
+            "right": "Moreno"
+          }
+        ]
+      }
+    },
+    {
+      "id": "25-mehrfamilienhaus-006",
+      "type": "choice",
+      "prompt": "Mira los timbres. Wo wohnt Familie Ahmadi?",
+      "answers": [
+        "im ersten Stock rechts"
+      ],
+      "options": [
+        "im ersten Stock rechts",
+        "im zweiten Stock rechts",
+        "im Erdgeschoss rechts",
+        "im ersten Stock links"
+      ],
+      "explanation": "Ahmadi está en la segunda fila desde abajo: Erdgeschoss → erster Stock. A la derecha: rechts.",
+      "speech": "Familie Ahmadi wohnt im ersten Stock rechts.",
+      "errorType": "frase",
+      "visual": {
+        "type": "bells",
+        "rows": [
+          {
+            "left": "Kaya",
+            "right": null
+          },
+          {
+            "left": "Novak",
+            "right": "Badora"
+          },
+          {
+            "left": "Lindner",
+            "right": "Ahmadi"
+          },
+          {
+            "left": "Schulz",
+            "right": "Moreno"
+          }
+        ]
+      }
+    },
+    {
+      "id": "25-mehrfamilienhaus-007",
+      "type": "choice",
+      "prompt": "Mira los timbres. Wo wohnt Familie Novak?",
+      "answers": [
+        "im zweiten Stock links"
+      ],
+      "options": [
+        "im zweiten Stock links",
+        "im ersten Stock links",
+        "im dritten Stock links",
+        "im zweiten Stock rechts"
+      ],
+      "explanation": "Desde abajo: Erdgeschoss, 1. Stock, 2. Stock → Novak, izquierda.",
+      "speech": "Familie Novak wohnt im zweiten Stock links.",
+      "errorType": "frase",
+      "visual": {
+        "type": "bells",
+        "rows": [
+          {
+            "left": "Kaya",
+            "right": null
+          },
+          {
+            "left": "Novak",
+            "right": "Badora"
+          },
+          {
+            "left": "Lindner",
+            "right": "Ahmadi"
+          },
+          {
+            "left": "Schulz",
+            "right": "Moreno"
+          }
+        ]
+      }
+    },
+    {
+      "id": "25-mehrfamilienhaus-008",
+      "type": "choice",
+      "prompt": "Mira los timbres. Wie viele Wohnungen hat das Haus?",
+      "answers": [
+        "sieben"
+      ],
+      "options": [
+        "sieben",
+        "vier",
+        "acht",
+        "drei"
+      ],
+      "explanation": "Cada timbre es una vivienda (Wohnung): 1 + 2 + 2 + 2 = 7. Las filas son los niveles (Stockwerke).",
+      "speech": "Das Haus hat sieben Wohnungen.",
+      "errorType": "frase",
+      "visual": {
+        "type": "bells",
+        "rows": [
+          {
+            "left": "Kaya",
+            "right": null
+          },
+          {
+            "left": "Novak",
+            "right": "Badora"
+          },
+          {
+            "left": "Lindner",
+            "right": "Ahmadi"
+          },
+          {
+            "left": "Schulz",
+            "right": "Moreno"
+          }
+        ]
+      }
+    },
+    {
+      "id": "25-mehrfamilienhaus-009",
+      "type": "choice",
+      "prompt": "«Das Haus hat 2 Stockwerke und 3 Wohnungen.» ¿Qué significa?",
+      "answers": [
+        "La casa tiene 2 niveles y 3 viviendas."
+      ],
+      "options": [
+        "La casa tiene 2 niveles y 3 viviendas.",
+        "La casa tiene 2 viviendas y 3 niveles.",
+        "La casa tiene 2 niveles y 3 habitaciones.",
+        "La casa tiene 5 viviendas."
+      ],
+      "explanation": "Stockwerk = nivel del edificio. Wohnung = vivienda donde vive una familia. Zimmer = habitación.",
+      "speech": "Das Haus hat zwei Stockwerke und drei Wohnungen.",
+      "errorType": "frase"
+    },
+    {
+      "id": "25-mehrfamilienhaus-010",
+      "type": "choice",
+      "prompt": "Erdgeschoss significa…",
+      "answers": [
+        "planta baja"
+      ],
+      "options": [
+        "planta baja",
+        "primer piso",
+        "sótano",
+        "ático"
+      ],
+      "explanation": "Erde = tierra: el nivel del suelo. Abreviatura: EG.",
+      "speech": "Wir wohnen im Erdgeschoss.",
+      "errorType": "frase"
+    },
+    {
+      "id": "25-mehrfamilienhaus-011",
+      "type": "choice",
+      "prompt": "Vives «im ersten Stock». En Perú dirías que vives en…",
+      "answers": [
+        "el segundo piso"
+      ],
+      "options": [
+        "el segundo piso",
+        "el primer piso",
+        "la planta baja",
+        "el ático"
+      ],
+      "explanation": "En Alemania la planta baja (Erdgeschoss) no se cuenta. El primer piso encima de ella es «erster Stock». En Perú se cuenta la planta baja como primer piso.",
+      "speech": "Ich wohne im ersten Stock.",
+      "errorType": "frase"
+    },
+    {
+      "id": "25-mehrfamilienhaus-012",
+      "type": "choice",
+      "prompt": "«Dachgeschoss» es…",
+      "answers": [
+        "el piso bajo el techo"
+      ],
+      "options": [
+        "el piso bajo el techo",
+        "la planta baja",
+        "el sótano",
+        "el balcón"
+      ],
+      "explanation": "Dach = techo. Es el último nivel, ganz oben.",
+      "speech": "Die Wohnung ist im Dachgeschoss.",
+      "errorType": "frase"
+    },
+    {
+      "id": "25-mehrfamilienhaus-013",
+      "type": "choice",
+      "prompt": "«oben rechts» significa…",
+      "answers": [
+        "arriba a la derecha"
+      ],
+      "options": [
+        "arriba a la derecha",
+        "abajo a la derecha",
+        "arriba a la izquierda",
+        "abajo a la izquierda"
+      ],
+      "explanation": "oben = arriba, unten = abajo, rechts = derecha, links = izquierda.",
+      "speech": "Wir wohnen oben rechts.",
+      "errorType": "frase"
+    },
+    {
+      "id": "25-mehrfamilienhaus-014",
+      "type": "choice",
+      "prompt": "Es gibt ___ Asienladen in der Straße.",
+      "answers": [
+        "einen"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "es gibt lleva acusativo. Laden es der → einen Asienladen.",
+      "speech": "Es gibt einen Asienladen in der Straße.",
+      "errorType": "frase"
+    },
+    {
+      "id": "25-mehrfamilienhaus-015",
+      "type": "choice",
+      "prompt": "Es gibt ___ Café.",
+      "answers": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Café es das: no cambia en acusativo → ein Café.",
+      "speech": "Es gibt ein Café.",
+      "errorType": "frase"
+    },
+    {
+      "id": "25-mehrfamilienhaus-016",
+      "type": "choice",
+      "prompt": "Es gibt ___ Bäckerei.",
+      "answers": [
+        "eine"
+      ],
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "explanation": "Bäckerei es die (-ei es femenino): eine Bäckerei.",
+      "speech": "Es gibt eine Bäckerei.",
+      "errorType": "frase"
+    },
+    {
+      "id": "25-mehrfamilienhaus-017",
+      "type": "choice",
+      "prompt": "Es ___ zwei Supermärkte.",
+      "answers": [
+        "gibt"
+      ],
+      "options": [
+        "gibt",
+        "geben",
+        "sind",
+        "gebt"
+      ],
+      "explanation": "es gibt no cambia en plural: Es gibt zwei Supermärkte (no «es geben»).",
+      "speech": "Es gibt zwei Supermärkte.",
+      "errorType": "verbo"
+    },
+    {
+      "id": "25-mehrfamilienhaus-018",
+      "type": "choice",
+      "prompt": "___ einen Park in der Nähe.",
+      "answers": [
+        "Es gibt"
+      ],
+      "options": [
+        "Es gibt",
+        "Es ist",
+        "Er ist",
+        "Ist es"
+      ],
+      "explanation": "Para decir que algo existe: es gibt + acusativo (einen Park).",
+      "speech": "Es gibt einen Park in der Nähe.",
+      "errorType": "frase"
+    },
+    {
+      "id": "25-mehrfamilienhaus-019",
+      "type": "choice",
+      "prompt": "Wo ___ der Supermarkt? – Links.",
+      "answers": [
+        "ist"
+      ],
+      "options": [
+        "ist",
+        "gibt",
+        "gibt es",
+        "sind"
+      ],
+      "explanation": "Para ubicar algo concreto (der Supermarkt) se usa ist. es gibt solo presenta que algo existe.",
+      "speech": "Wo ist der Supermarkt?",
+      "errorType": "verbo"
+    },
+    {
+      "id": "25-mehrfamilienhaus-020",
+      "type": "order",
+      "prompt": "Ordena la frase.",
+      "answers": [
+        "In der Straße gibt es einen Asienladen."
+      ],
+      "options": [],
+      "explanation": "El verbo (gibt) va en segunda posición. Si la frase empieza con «In der Straße», es va después del verbo.",
+      "speech": "In der Straße gibt es einen Asienladen.",
+      "errorType": "frase",
+      "tokens": [
+        "In",
+        "der",
+        "Straße",
+        "gibt",
+        "es",
+        "einen",
+        "Asienladen."
+      ]
+    },
+    {
+      "id": "25-mehrfamilienhaus-021",
+      "type": "text",
+      "prompt": "Escribe en alemán: planta baja",
+      "answers": [
+        "Erdgeschoss",
+        "das Erdgeschoss"
+      ],
+      "options": [],
+      "explanation": "Erdgeschoss (Erde = tierra + Geschoss = nivel). Es das: das Geschoss.",
+      "speech": "Das Erdgeschoss.",
+      "errorType": "nombre"
+    }
+  ]
+}

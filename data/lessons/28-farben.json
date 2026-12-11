@@ -1,0 +1,553 @@
+{
+  "id": "28-farben",
+  "title": "Los colores",
+  "stage": "p1",
+  "notes": "Colores: rot (rojo) · rosa · lila · blau (azul) · grün (verde) · gelb (amarillo) · orange (naranja) · braun (marrón) · weiß (blanco) · grau (gris) · schwarz (negro).\n\nSon adjetivos: van con minúscula. Das Sofa ist blau.\n\nCuidado al escuchar:\n• blau / braun / grau: solo cambia el inicio (bl-, br-, gr-).\n• gelb suena «guelp».\n• weiß suena «vais» (sin ß: weiss).\n• schwarz suena «shvarts».\n• grün lleva ü (sin ü: gruen).\n\nModos: primero elige el color, después escríbelo y al final escúchalo sin verlo (pulsa «Escuchar» o «Más lento»).",
+  "cards": [
+    {
+      "id": "28-farben-001",
+      "type": "choice",
+      "prompt": "¿Qué color es?",
+      "answers": [
+        "rot"
+      ],
+      "options": [
+        "rot",
+        "rosa",
+        "orange",
+        "braun"
+      ],
+      "explanation": "rot = rojo. rot = rojo. La r alemana suena en la garganta.",
+      "speech": "Das ist rot.",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#d62828"
+      },
+      "label": "Color (elegir): rot"
+    },
+    {
+      "id": "28-farben-002",
+      "type": "choice",
+      "prompt": "¿Qué color es?",
+      "answers": [
+        "rosa"
+      ],
+      "options": [
+        "rosa",
+        "lila",
+        "rot",
+        "orange"
+      ],
+      "explanation": "rosa = rosa. rosa = rosado. Igual que en español.",
+      "speech": "Das ist rosa.",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#f4a6c0"
+      },
+      "label": "Color (elegir): rosa"
+    },
+    {
+      "id": "28-farben-003",
+      "type": "choice",
+      "prompt": "¿Qué color es?",
+      "answers": [
+        "lila"
+      ],
+      "options": [
+        "lila",
+        "blau",
+        "rosa",
+        "grau"
+      ],
+      "explanation": "lila = lila, morado. lila = lila, morado. Igual que en español.",
+      "speech": "Das ist lila.",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#8e5bd8"
+      },
+      "label": "Color (elegir): lila"
+    },
+    {
+      "id": "28-farben-004",
+      "type": "choice",
+      "prompt": "¿Qué color es?",
+      "answers": [
+        "blau"
+      ],
+      "options": [
+        "blau",
+        "braun",
+        "grau",
+        "lila"
+      ],
+      "explanation": "blau = azul. blau (azul), braun (marrón) y grau (gris) solo cambian el inicio: bl-, br-, gr-. Escúchalas despacio.",
+      "speech": "Das ist blau.",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#1f5fd1"
+      },
+      "label": "Color (elegir): blau"
+    },
+    {
+      "id": "28-farben-005",
+      "type": "choice",
+      "prompt": "¿Qué color es?",
+      "answers": [
+        "grün"
+      ],
+      "options": [
+        "grün",
+        "gelb",
+        "grau",
+        "blau"
+      ],
+      "explanation": "grün = verde. grün lleva ü (labios redondos diciendo «i»). Sin ü puedes escribir gruen.",
+      "speech": "Das ist grün.",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#2a9d55"
+      },
+      "label": "Color (elegir): grün"
+    },
+    {
+      "id": "28-farben-006",
+      "type": "choice",
+      "prompt": "¿Qué color es?",
+      "answers": [
+        "gelb"
+      ],
+      "options": [
+        "gelb",
+        "grün",
+        "orange",
+        "weiß"
+      ],
+      "explanation": "gelb = amarillo. gelb se pronuncia «guelp»: la g es dura y la b final suena p.",
+      "speech": "Das ist gelb.",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#f2c500"
+      },
+      "label": "Color (elegir): gelb"
+    },
+    {
+      "id": "28-farben-007",
+      "type": "choice",
+      "prompt": "¿Qué color es?",
+      "answers": [
+        "orange"
+      ],
+      "options": [
+        "orange",
+        "gelb",
+        "rot",
+        "braun"
+      ],
+      "explanation": "orange = naranja. orange se pronuncia a la francesa: «oransh».",
+      "speech": "Das ist orange.",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#f28c28"
+      },
+      "label": "Color (elegir): orange"
+    },
+    {
+      "id": "28-farben-008",
+      "type": "choice",
+      "prompt": "¿Qué color es?",
+      "answers": [
+        "braun"
+      ],
+      "options": [
+        "braun",
+        "blau",
+        "grau",
+        "rot"
+      ],
+      "explanation": "braun = marrón. braun = marrón. No confundir con blau (azul) ni grau (gris): br- / bl- / gr-.",
+      "speech": "Das ist braun.",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#7b4a2a"
+      },
+      "label": "Color (elegir): braun"
+    },
+    {
+      "id": "28-farben-009",
+      "type": "choice",
+      "prompt": "¿Qué color es?",
+      "answers": [
+        "weiß"
+      ],
+      "options": [
+        "weiß",
+        "grau",
+        "gelb",
+        "schwarz"
+      ],
+      "explanation": "weiß = blanco. weiß se pronuncia «vais»: w suena v y ß suena s. Si no tienes ß, escribe weiss.",
+      "speech": "Das ist weiß.",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#ffffff"
+      },
+      "label": "Color (elegir): weiß"
+    },
+    {
+      "id": "28-farben-010",
+      "type": "choice",
+      "prompt": "¿Qué color es?",
+      "answers": [
+        "grau"
+      ],
+      "options": [
+        "grau",
+        "blau",
+        "braun",
+        "weiß"
+      ],
+      "explanation": "grau = gris. grau = gris. No confundir con blau ni braun.",
+      "speech": "Das ist grau.",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#8d8d8d"
+      },
+      "label": "Color (elegir): grau"
+    },
+    {
+      "id": "28-farben-011",
+      "type": "choice",
+      "prompt": "¿Qué color es?",
+      "answers": [
+        "schwarz"
+      ],
+      "options": [
+        "schwarz",
+        "grau",
+        "braun",
+        "blau"
+      ],
+      "explanation": "schwarz = negro. schwarz se pronuncia «shvarts»: sch = sh, w = v, z = ts.",
+      "speech": "Das ist schwarz.",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#1b1b1b"
+      },
+      "label": "Color (elegir): schwarz"
+    },
+    {
+      "id": "28-farben-012",
+      "type": "text",
+      "prompt": "Escribe el color en alemán.",
+      "answers": [
+        "rot"
+      ],
+      "options": [],
+      "explanation": "rot = rojo. rot = rojo. La r alemana suena en la garganta.",
+      "speech": "rot",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#d62828"
+      },
+      "label": "Color (escribir): rot"
+    },
+    {
+      "id": "28-farben-013",
+      "type": "text",
+      "prompt": "Escribe el color en alemán.",
+      "answers": [
+        "rosa"
+      ],
+      "options": [],
+      "explanation": "rosa = rosa. rosa = rosado. Igual que en español.",
+      "speech": "rosa",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#f4a6c0"
+      },
+      "label": "Color (escribir): rosa"
+    },
+    {
+      "id": "28-farben-014",
+      "type": "text",
+      "prompt": "Escribe el color en alemán.",
+      "answers": [
+        "lila"
+      ],
+      "options": [],
+      "explanation": "lila = lila, morado. lila = lila, morado. Igual que en español.",
+      "speech": "lila",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#8e5bd8"
+      },
+      "label": "Color (escribir): lila"
+    },
+    {
+      "id": "28-farben-015",
+      "type": "text",
+      "prompt": "Escribe el color en alemán.",
+      "answers": [
+        "blau"
+      ],
+      "options": [],
+      "explanation": "blau = azul. blau (azul), braun (marrón) y grau (gris) solo cambian el inicio: bl-, br-, gr-. Escúchalas despacio.",
+      "speech": "blau",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#1f5fd1"
+      },
+      "label": "Color (escribir): blau"
+    },
+    {
+      "id": "28-farben-016",
+      "type": "text",
+      "prompt": "Escribe el color en alemán.",
+      "answers": [
+        "grün",
+        "gruen"
+      ],
+      "options": [],
+      "explanation": "grün = verde. grün lleva ü (labios redondos diciendo «i»). Sin ü puedes escribir gruen.",
+      "speech": "grün",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#2a9d55"
+      },
+      "label": "Color (escribir): grün"
+    },
+    {
+      "id": "28-farben-017",
+      "type": "text",
+      "prompt": "Escribe el color en alemán.",
+      "answers": [
+        "gelb"
+      ],
+      "options": [],
+      "explanation": "gelb = amarillo. gelb se pronuncia «guelp»: la g es dura y la b final suena p.",
+      "speech": "gelb",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#f2c500"
+      },
+      "label": "Color (escribir): gelb"
+    },
+    {
+      "id": "28-farben-018",
+      "type": "text",
+      "prompt": "Escribe el color en alemán.",
+      "answers": [
+        "orange"
+      ],
+      "options": [],
+      "explanation": "orange = naranja. orange se pronuncia a la francesa: «oransh».",
+      "speech": "orange",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#f28c28"
+      },
+      "label": "Color (escribir): orange"
+    },
+    {
+      "id": "28-farben-019",
+      "type": "text",
+      "prompt": "Escribe el color en alemán.",
+      "answers": [
+        "braun"
+      ],
+      "options": [],
+      "explanation": "braun = marrón. braun = marrón. No confundir con blau (azul) ni grau (gris): br- / bl- / gr-.",
+      "speech": "braun",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#7b4a2a"
+      },
+      "label": "Color (escribir): braun"
+    },
+    {
+      "id": "28-farben-020",
+      "type": "text",
+      "prompt": "Escribe el color en alemán.",
+      "answers": [
+        "weiß",
+        "weiss"
+      ],
+      "options": [],
+      "explanation": "weiß = blanco. weiß se pronuncia «vais»: w suena v y ß suena s. Si no tienes ß, escribe weiss.",
+      "speech": "weiß",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#ffffff"
+      },
+      "label": "Color (escribir): weiß"
+    },
+    {
+      "id": "28-farben-021",
+      "type": "text",
+      "prompt": "Escribe el color en alemán.",
+      "answers": [
+        "grau"
+      ],
+      "options": [],
+      "explanation": "grau = gris. grau = gris. No confundir con blau ni braun.",
+      "speech": "grau",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#8d8d8d"
+      },
+      "label": "Color (escribir): grau"
+    },
+    {
+      "id": "28-farben-022",
+      "type": "text",
+      "prompt": "Escribe el color en alemán.",
+      "answers": [
+        "schwarz"
+      ],
+      "options": [],
+      "explanation": "schwarz = negro. schwarz se pronuncia «shvarts»: sch = sh, w = v, z = ts.",
+      "speech": "schwarz",
+      "errorType": "nombre",
+      "visual": {
+        "type": "color",
+        "color": "#1b1b1b"
+      },
+      "label": "Color (escribir): schwarz"
+    },
+    {
+      "id": "28-farben-023",
+      "type": "text",
+      "prompt": "Solo escuchar: escribe el color que oyes.",
+      "answers": [
+        "blau"
+      ],
+      "options": [],
+      "explanation": "Era blau (azul). blau (azul), braun (marrón) y grau (gris) solo cambian el inicio: bl-, br-, gr-. Escúchalas despacio.",
+      "speech": "blau",
+      "errorType": "nombre",
+      "listen": "blau",
+      "label": "Color (escuchar): blau"
+    },
+    {
+      "id": "28-farben-024",
+      "type": "text",
+      "prompt": "Solo escuchar: escribe el color que oyes.",
+      "answers": [
+        "braun"
+      ],
+      "options": [],
+      "explanation": "Era braun (marrón). braun = marrón. No confundir con blau (azul) ni grau (gris): br- / bl- / gr-.",
+      "speech": "braun",
+      "errorType": "nombre",
+      "listen": "braun",
+      "label": "Color (escuchar): braun"
+    },
+    {
+      "id": "28-farben-025",
+      "type": "text",
+      "prompt": "Solo escuchar: escribe el color que oyes.",
+      "answers": [
+        "grau"
+      ],
+      "options": [],
+      "explanation": "Era grau (gris). grau = gris. No confundir con blau ni braun.",
+      "speech": "grau",
+      "errorType": "nombre",
+      "listen": "grau",
+      "label": "Color (escuchar): grau"
+    },
+    {
+      "id": "28-farben-026",
+      "type": "text",
+      "prompt": "Solo escuchar: escribe el color que oyes.",
+      "answers": [
+        "gelb"
+      ],
+      "options": [],
+      "explanation": "Era gelb (amarillo). gelb se pronuncia «guelp»: la g es dura y la b final suena p.",
+      "speech": "gelb",
+      "errorType": "nombre",
+      "listen": "gelb",
+      "label": "Color (escuchar): gelb"
+    },
+    {
+      "id": "28-farben-027",
+      "type": "text",
+      "prompt": "Solo escuchar: escribe el color que oyes.",
+      "answers": [
+        "weiß",
+        "weiss"
+      ],
+      "options": [],
+      "explanation": "Era weiß (blanco). weiß se pronuncia «vais»: w suena v y ß suena s. Si no tienes ß, escribe weiss.",
+      "speech": "weiß",
+      "errorType": "nombre",
+      "listen": "weiß",
+      "label": "Color (escuchar): weiß"
+    },
+    {
+      "id": "28-farben-028",
+      "type": "text",
+      "prompt": "Solo escuchar: escribe el color que oyes.",
+      "answers": [
+        "schwarz"
+      ],
+      "options": [],
+      "explanation": "Era schwarz (negro). schwarz se pronuncia «shvarts»: sch = sh, w = v, z = ts.",
+      "speech": "schwarz",
+      "errorType": "nombre",
+      "listen": "schwarz",
+      "label": "Color (escuchar): schwarz"
+    },
+    {
+      "id": "28-farben-029",
+      "type": "text",
+      "prompt": "Solo escuchar: escribe el color que oyes.",
+      "answers": [
+        "grün",
+        "gruen"
+      ],
+      "options": [],
+      "explanation": "Era grün (verde). grün lleva ü (labios redondos diciendo «i»). Sin ü puedes escribir gruen.",
+      "speech": "grün",
+      "errorType": "nombre",
+      "listen": "grün",
+      "label": "Color (escuchar): grün"
+    },
+    {
+      "id": "28-farben-030",
+      "type": "text",
+      "prompt": "Solo escuchar: escribe el color que oyes.",
+      "answers": [
+        "rot"
+      ],
+      "options": [],
+      "explanation": "Era rot (rojo). rot = rojo. La r alemana suena en la garganta.",
+      "speech": "rot",
+      "errorType": "nombre",
+      "listen": "rot",
+      "label": "Color (escuchar): rot"
+    }
+  ]
+}

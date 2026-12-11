@@ -1,0 +1,281 @@
+{
+  "id": "30-mayusculas-puntuacion",
+  "title": "Mayúsculas y puntuación",
+  "stage": "p1",
+  "notes": "Reglas de escritura en alemán:\n1. La primera palabra de la frase va con mayúscula.\n2. Todos los sustantivos van con mayúscula: die Wohnung, der Stock, die Küche.\n3. Sie (usted) va siempre con mayúscula, también en medio de la frase. sie (ella / ellos) va con minúscula.\n4. Adjetivos, números y verbos van con minúscula: hell, dritten, zwei, wohnen.\n\nSignos al final:\n• Empieza con palabra W (wie, wo, was…) → pregunta → ?\n• Empieza con el verbo (Haben Sie…, Ist die…) → pregunta → ?\n• Empieza con el sujeto (Wir wohnen…, Es geht…) o con Ja/Nein → afirmación → .\n• En alemán no existe el signo ¿ al principio.\n\nErrores reales:\n• im Dritten stock → im dritten Stock\n• Wohnnung → Wohnung\n• sie hat 2-Zimmer → Sie hat zwei Zimmer (el guion solo va en palabras compuestas: eine 2-Zimmer-Wohnung)\n• ein Küche → eine Küche\n• Bruhl → Brühl (la diéresis cambia la palabra)\n\nEn esta lección cuentan las mayúsculas y los signos.",
+  "cards": [
+    {
+      "id": "30-mayusculas-001",
+      "type": "text",
+      "prompt": "Escribe bien (mayúsculas y signo final): «wie wohnen Sie»",
+      "answers": [
+        "Wie wohnen Sie?"
+      ],
+      "options": [],
+      "explanation": "Primera palabra con mayúscula. Empieza con palabra W → pregunta → ?. Sie (usted) siempre con mayúscula.",
+      "speech": "Wie wohnen Sie?",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-002",
+      "type": "text",
+      "prompt": "Escribe bien (mayúsculas y signo final): «ist die Wohnung ruhig»",
+      "answers": [
+        "Ist die Wohnung ruhig?"
+      ],
+      "options": [],
+      "explanation": "Empieza con el verbo (Ist) → pregunta sí/no → ?. Wohnung es sustantivo: mayúscula. ruhig es adjetivo: minúscula.",
+      "speech": "Ist die Wohnung ruhig?",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-003",
+      "type": "text",
+      "prompt": "Escribe bien (mayúsculas y signo final): «es geht, nicht sehr ruhig»",
+      "answers": [
+        "Es geht, nicht sehr ruhig."
+      ],
+      "options": [],
+      "explanation": "Es una respuesta (afirmación) → punto. Primera palabra con mayúscula: Es.",
+      "speech": "Es geht, nicht sehr ruhig.",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-004",
+      "type": "text",
+      "prompt": "Escribe bien (mayúsculas y signo final): «haben Sie einen Balkon»",
+      "answers": [
+        "Haben Sie einen Balkon?"
+      ],
+      "options": [],
+      "explanation": "Empieza con el verbo → pregunta → ?. Balkon es sustantivo: mayúscula.",
+      "speech": "Haben Sie einen Balkon?",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-005",
+      "type": "text",
+      "prompt": "Escribe bien (mayúsculas y signo final): «ja, er ist schön groß»",
+      "answers": [
+        "Ja, er ist schön groß."
+      ],
+      "options": [],
+      "explanation": "Respuesta con Ja → punto. Ja va con mayúscula porque empieza la frase; er sigue en minúscula después de la coma.",
+      "speech": "Ja, er ist schön groß.",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-006",
+      "type": "text",
+      "prompt": "Escribe bien (mayúsculas y signo final): «wir wohnen im dritten stock»",
+      "answers": [
+        "Wir wohnen im dritten Stock."
+      ],
+      "options": [],
+      "explanation": "Stock es sustantivo → mayúscula. dritten es número ordinal → minúscula. Afirmación → punto.",
+      "speech": "Wir wohnen im dritten Stock.",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-007",
+      "type": "text",
+      "prompt": "Escribe bien (mayúsculas y signo final): «wo ist die küche»",
+      "answers": [
+        "Wo ist die Küche?"
+      ],
+      "options": [],
+      "explanation": "Palabra W → pregunta → ?. Küche es sustantivo → mayúscula.",
+      "speech": "Wo ist die Küche?",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-008",
+      "type": "text",
+      "prompt": "Escribe bien. Es una pregunta formal (usted): «haben sie eine terrasse»",
+      "answers": [
+        "Haben Sie eine Terrasse?"
+      ],
+      "options": [],
+      "explanation": "Sie (usted) siempre con mayúscula. Terrasse es sustantivo. Verbo primero → ?.",
+      "speech": "Haben Sie eine Terrasse?",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-009",
+      "type": "choice",
+      "prompt": "¿Qué signo va al final? «Wo wohnen Sie_»",
+      "answers": [
+        "?"
+      ],
+      "options": [
+        "?",
+        ".",
+        "!"
+      ],
+      "explanation": "Empieza con palabra W (Wo) → es una pregunta → ?.",
+      "speech": "Wo wohnen Sie?",
+      "errorType": "frase",
+      "label": "Signo: Wo wohnen Sie"
+    },
+    {
+      "id": "30-mayusculas-010",
+      "type": "choice",
+      "prompt": "¿Qué signo va al final? «Wir wohnen in Bonn_»",
+      "answers": [
+        "."
+      ],
+      "options": [
+        "?",
+        ".",
+        "!"
+      ],
+      "explanation": "Empieza con el sujeto (Wir) → es una afirmación → punto.",
+      "speech": "Wir wohnen in Bonn.",
+      "errorType": "frase",
+      "label": "Signo: Wir wohnen in Bonn"
+    },
+    {
+      "id": "30-mayusculas-011",
+      "type": "choice",
+      "prompt": "¿Qué signo va al final? «Hast du einen Garten_»",
+      "answers": [
+        "?"
+      ],
+      "options": [
+        "?",
+        ".",
+        "!"
+      ],
+      "explanation": "Empieza con el verbo (Hast) → pregunta sí/no → ?.",
+      "speech": "Hast du einen Garten?",
+      "errorType": "frase",
+      "label": "Signo: Hast du einen Garten"
+    },
+    {
+      "id": "30-mayusculas-012",
+      "type": "choice",
+      "prompt": "¿Qué signo va al final? «Nein, wir haben keinen Garten_»",
+      "answers": [
+        "."
+      ],
+      "options": [
+        "?",
+        ".",
+        "!"
+      ],
+      "explanation": "Es una respuesta con Nein → afirmación → punto.",
+      "speech": "Nein, wir haben keinen Garten.",
+      "errorType": "frase",
+      "label": "Signo: Nein, wir haben keinen Garten"
+    },
+    {
+      "id": "30-mayusculas-013",
+      "type": "text",
+      "prompt": "Corrige: «Wir wohnen im Dritten stock.»",
+      "answers": [
+        "Wir wohnen im dritten Stock."
+      ],
+      "options": [],
+      "explanation": "Al revés: dritten (número) va en minúscula y Stock (sustantivo) en mayúscula.",
+      "speech": "Wir wohnen im dritten Stock.",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-014",
+      "type": "text",
+      "prompt": "Corrige: «Die Wohnnung ist hell.»",
+      "answers": [
+        "Die Wohnung ist hell."
+      ],
+      "options": [],
+      "explanation": "Wohnung lleva una sola n en el medio: Woh-nung (de wohnen).",
+      "speech": "Die Wohnung ist hell.",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-015",
+      "type": "text",
+      "prompt": "Corrige: «sie hat 2-Zimmer.» (hablando de la vivienda)",
+      "answers": [
+        "Sie hat zwei Zimmer.",
+        "Sie hat 2 Zimmer."
+      ],
+      "options": [],
+      "explanation": "Primera palabra con mayúscula. Sin guion: el guion solo va en palabras compuestas como 2-Zimmer-Wohnung.",
+      "speech": "Sie hat zwei Zimmer.",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-016",
+      "type": "text",
+      "prompt": "Corrige: «Die Wohnung hat ein Küche.»",
+      "answers": [
+        "Die Wohnung hat eine Küche."
+      ],
+      "options": [],
+      "explanation": "Küche es die → eine Küche.",
+      "speech": "Die Wohnung hat eine Küche.",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-017",
+      "type": "text",
+      "prompt": "Corrige: «Ich wohne in Bruhl.» (la ciudad es Brühl)",
+      "answers": [
+        "Ich wohne in Brühl.",
+        "Ich wohne in Bruehl."
+      ],
+      "options": [],
+      "explanation": "Brühl lleva ü. Sin la diéresis es otra palabra. Si tu teclado no tiene ü, escribe ue.",
+      "speech": "Ich wohne in Brühl.",
+      "errorType": "frase",
+      "exact": true
+    },
+    {
+      "id": "30-mayusculas-018",
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "answers": [
+        "eine 2-Zimmer-Wohnung"
+      ],
+      "options": [
+        "eine 2-Zimmer-Wohnung",
+        "eine 2 Zimmer Wohnung",
+        "eine 2-zimmer-wohnung",
+        "eine 2 Zimmer-Wohnung"
+      ],
+      "explanation": "Palabra compuesta con número: guiones entre todas las partes y los sustantivos con mayúscula.",
+      "speech": "Wir suchen eine 2-Zimmer-Wohnung.",
+      "errorType": "frase"
+    },
+    {
+      "id": "30-mayusculas-019",
+      "type": "choice",
+      "prompt": "«Wohnen sie in Köln?» ¿A quién pregunta?",
+      "answers": [
+        "a ellos (sie minúscula)"
+      ],
+      "options": [
+        "a ellos (sie minúscula)",
+        "a usted",
+        "a ti",
+        "a nosotros"
+      ],
+      "explanation": "sie en minúscula = ella o ellos. Para preguntar a usted se escribe Sie, con mayúscula: Wohnen Sie in Köln?",
+      "speech": "Wohnen sie in Köln?",
+      "errorType": "frase"
+    }
+  ]
+}
